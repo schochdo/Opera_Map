@@ -143,7 +143,7 @@ export const App: React.FC = () => {
   }
 
   return (
-    <div className="relative h-screen w-screen overflow-hidden bg-[#090f18] font-serif select-none">
+    <div className="relative h-screen h-[100dvh] w-screen overflow-hidden bg-[#090f18] font-serif select-none">
       {/* INITIAL ATLAS MATERIALIZATION INDICATOR */}
       {!isLandLoaded && (
         <div className="pointer-events-none absolute inset-0 z-30 flex items-center justify-center transition-opacity duration-500">

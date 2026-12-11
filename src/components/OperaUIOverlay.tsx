@@ -120,7 +120,7 @@ export const OperaUIOverlay: React.FC = () => {
     if (typeof navigator === 'undefined') return false;
     return (
       /iPad|iPhone|iPod/.test(navigator.userAgent || '') ||
-      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+      ((navigator.platform === 'MacIntel' || /Macintosh/.test(navigator.userAgent || '')) && navigator.maxTouchPoints > 1)
     );
   }, []);
 
@@ -841,8 +841,8 @@ export const OperaUIOverlay: React.FC = () => {
           <aside
             className={`pointer-events-auto flex flex-col border-amber-500/40 p-4 sm:p-5 shadow-2xl backdrop-blur-md min-h-0 overflow-hidden z-30 animate-in fade-in duration-200 ${
               isMobile
-                ? 'fixed inset-x-0 bottom-0 max-h-[72vh] w-full rounded-t-2xl border-t border-x-0 shadow-[0_-12px_36px_rgba(0,0,0,0.85)] pb-[max(1.5rem,env(safe-area-inset-bottom,0px))]'
-                : 'w-[420px] xl:w-[450px] 2xl:w-[480px] border-l h-full'
+                ? 'fixed inset-x-0 bottom-0 max-h-[72dvh] w-full rounded-t-2xl border-t border-x-0 shadow-[0_-12px_36px_rgba(0,0,0,0.85)] pb-[max(1.5rem,env(safe-area-inset-bottom,0px))]'
+                : 'w-[420px] xl:w-[450px] 2xl:w-[480px] border-l h-full pb-[max(1.25rem,env(safe-area-inset-bottom,0px))]'
             }`}
             style={panelBg}
           >
@@ -856,7 +856,7 @@ export const OperaUIOverlay: React.FC = () => {
             )}
 
             {/* BESPOKE OPERA HOUSE PROFILE & HISTORICAL DOSSIER */}
-            <div className="flex flex-col h-full min-h-0 space-y-3">
+            <div className="flex flex-col flex-1 min-h-0 space-y-3">
               {/* Header: Title, City/Country, Tier Badge, Close Button */}
               <div className="relative border-b border-amber-900/60 pb-2.5 shrink-0">
                 <div className="flex items-start justify-between gap-2.5">
