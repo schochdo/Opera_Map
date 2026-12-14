@@ -171,7 +171,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  Opera did not begin as commercial popular entertainment; it originated in late 16th-century <strong className="text-amber-200">Florence</strong> as an intellectual and aesthetic experiment among Renaissance humanists seeking to reconstruct the lost dramatic performance practices of ancient Greece. While Claudio Monteverdi's <em>L'Orfeo</em> (premiered in Mantua in 1607) is celebrated today as the earliest opera to achieve lasting dramatic mastery and remain continuously in the active international repertoire, the theoretical foundations and musical techniques that made it possible were forged decades earlier in the private intellectual circles of Florence.
+                  Opera did not begin as commercial popular entertainment; it originated in late 16th-century <strong className="text-amber-200">Florence</strong> as an intellectual and aesthetic experiment among Renaissance humanists seeking to reconstruct the lost dramatic performance practices of ancient Greece. While Claudio Monteverdi's <em>L'Orfeo</em> (premiered in Mantua in 1607) is widely regarded as the earliest opera to hold a lasting place in the international repertoire, the theoretical foundations and musical techniques that made it possible were forged decades earlier in the private intellectual circles of Florence.
                 </p>
                 <p>
                   <strong className="text-amber-300">The Florentine Camerata (c. 1573–1587):</strong> An informal academy of humanist scholars, poets, and musicians began gathering at the palace of Count Giovanni de' Bardi. Known as the <em className="text-amber-100">Camerata de' Bardi</em>, their goal was not to invent an entirely new genre, but to recover the emotional catharsis of classical Greek tragedy, which ancient treatises documented had been sung or intoned rather than spoken.
@@ -180,7 +180,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                   <strong className="text-amber-300">Classical Theory & The Invention of Monody:</strong> Because surviving ancient Greek musical notation was fragmentary and indecipherable, the Florentines studied philosophical texts by Plato, Aristotle, and musical theorist Aristoxenus. Convinced that dense Renaissance polyphony—where multiple vocal lines overlapped simultaneously—muddled poetic text and obscured its meaning, lutenist and theorist <strong className="text-amber-200">Vincenzo Galilei</strong> (father of astronomer Galileo Galilei) championed <em className="text-amber-100">monody</em>: a single singing voice declaiming verse with natural speech inflections over simple chordal accompaniment. By mirroring the natural contours of speech, monody established the foundational aesthetic for operatic <em className="text-amber-100">recitative</em>.
                 </p>
                 <p>
-                  <strong className="text-amber-300">The First Staged Operas (Dafne & Euridice):</strong> When Count Bardi relocated to Rome in 1592, leadership transitioned to wealthy nobleman Jacopo Corsi. At <strong className="text-amber-200">Palazzo Corsi-Tornabuoni</strong> during Carnival 1598, Corsi, composer Jacopo Peri, and poet Ottavio Rinuccini staged <em>Dafne</em>—the first sung dramatic play (<em>favola in musica</em>) in world history. While <em>Dafne</em>'s score is largely lost, Peri and Rinuccini followed it on 6 October 1600 at the Medici grand ducal <strong className="text-amber-200">Palazzo Pitti</strong> with <em>Euridice</em>, composed for the royal wedding of Marie de' Medici to King Henry IV of France. <em>Euridice</em> survives as the world's earliest complete operatic score, demonstrating to visiting European courts the immense artistic and dynastic prestige of continuous musical drama.
+                  <strong className="text-amber-300">The First Staged Operas (Dafne & Euridice):</strong> When Count Bardi relocated to Rome in 1592, leadership transitioned to wealthy nobleman Jacopo Corsi. At <strong className="text-amber-200">Palazzo Corsi-Tornabuoni</strong> during Carnival 1598, Corsi, composer Jacopo Peri, and poet Ottavio Rinuccini staged <em>Dafne</em>—the earliest surviving concept of a sung dramatic play (<em>favola in musica</em>). While <em>Dafne</em>'s score is largely lost, Peri and Rinuccini followed it on 6 October 1600 at the Medici grand ducal <strong className="text-amber-200">Palazzo Pitti</strong> with <em>Euridice</em>, composed for the wedding of Marie de' Medici to King Henry IV of France. <em>Euridice</em> survives as the earliest complete operatic score, demonstrating to visiting European courts the political and artistic utility of continuous musical drama.
                 </p>
               </div>
 
@@ -197,20 +197,20 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
               <div className="flex items-center justify-between border-b border-amber-500/30 pb-2">
                 <h3 className="font-cinzel text-base md:text-lg font-bold text-amber-300 flex items-center gap-2">
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/50 text-xs font-bold">2</span>
-                  From Experiment to Masterpiece: Mantua, Princely Rivalry, and Monteverdi
+                  Mantua, Princely Rivalry, and Monteverdi
                 </h3>
                 <span className="text-xs font-cinzel text-amber-200/80 uppercase tracking-widest hidden sm:inline">1600s–1610s</span>
               </div>
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  Following the Medici wedding spectacles in Florence, opera quickly transformed from an academic curiosity into the premier instrument of cultural competition among Italy's fragmented northern courts.
+                  Following the Medici wedding spectacles in Florence, opera quickly developed from an academic experiment into a central instrument of cultural competition among Italy's fragmented northern courts.
                 </p>
                 <p>
-                  <strong className="text-amber-300">The Court Prestige Race:</strong> In the early 17th century, Italy was not a unified nation, but a patchwork of competing independent duchies, republics, and papal territories (such as Mantua, Florence, Ferrara, Milan, and Modena). Unable to match vast European empires in military size, regional princes competed aggressively for continental prestige through architectural splendor, humanist culture, and theatrical display.
+                  <strong className="text-amber-300">The Court Prestige Race:</strong> In the early 17th century, Italy was not a unified nation, but a patchwork of competing independent duchies, republics, and papal territories (such as Mantua, Florence, Ferrara, Milan, and Modena). Unable to match larger European kingdoms in military size, regional princes competed for continental standing through architecture, humanist scholarship, and court theatrical display.
                 </p>
                 <p>
-                  <strong className="text-amber-300">Mantua and Claudio Monteverdi's L'Orfeo (1607):</strong> Determined to eclipse the Medici of Florence and the Este of Ferrara, Duke Vincenzo I Gonzaga of Mantua and his sons commissioned their court maestro, <strong className="text-amber-200">Claudio Monteverdi</strong>, to compose a musical drama for the noble Accademia degli Invaghiti. On 24 February 1607, inside the ducal apartments of <strong className="text-amber-200">Palazzo Ducale di Mantova</strong>, Monteverdi premiered <em>L'Orfeo</em>. Where Florence's earlier experiments had relied on austere, speech-like recitation, Monteverdi expanded the musical canvas: he marshaled a colorful 40-piece instrumental ensemble, integrated rich madrigalian choruses and dynamic ritornellos, and infused the characters with genuine psychological depth. <em>L'Orfeo</em> became opera's first enduring, fully realized masterwork—transforming an intellectual experiment into a thrilling, complete theatrical art form.
+                  <strong className="text-amber-300">Mantua and Claudio Monteverdi's L'Orfeo (1607):</strong> Seeking to rival the Medici of Florence and the Este of Ferrara, Duke Vincenzo I Gonzaga of Mantua and his sons commissioned their court maestro, <strong className="text-amber-200">Claudio Monteverdi</strong>, to compose a musical drama for the noble Accademia degli Invaghiti. On 24 February 1607, inside the ducal apartments of <strong className="text-amber-200">Palazzo Ducale di Mantova</strong>, Monteverdi premiered <em>L'Orfeo</em>. Where Florence's earlier works had relied heavily on speech-like recitation, Monteverdi expanded the musical scale: he marshaled a 40-piece instrumental ensemble, integrated madrigalian choruses and recurring instrumental ritornellos, and gave the characters clearer dramatic and psychological definition. <em>L'Orfeo</em> established the genre's viability as a full-scale theatrical form.
                 </p>
                 <p>
                   <strong className="text-amber-300">Strict Aristocratic Exclusivity:</strong> At this foundational stage, opera remained an aristocratic court monopoly funded entirely by the sovereign's treasury. Staged in private palace chambers exclusively for invited nobility, visiting ambassadors, and resident intellectuals, the general public had no access to these performances.
@@ -256,20 +256,20 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
               <div className="flex items-center justify-between border-b border-amber-500/30 pb-2">
                 <h3 className="font-cinzel text-base md:text-lg font-bold text-amber-300 flex items-center gap-2">
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/50 text-xs font-bold">4</span>
-                  Rome and the Papal States: Sacred Grandeur and Stage Illusions
+                  Rome and the Papal States: Papal Patronage and Stage Machinery
                 </h3>
                 <span className="text-xs font-cinzel text-amber-200/80 uppercase tracking-widest hidden sm:inline">1630s–18th Century</span>
               </div>
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  In Rome, the Catholic Church and reigning papal families embraced opera with monumental theatrical ambition, coupled with Counter-Reformation moral scrutiny.
+                  In Rome, the Catholic Church and reigning papal families supported opera on a large theatrical scale, alongside Counter-Reformation moral oversight.
                 </p>
                 <p>
-                  <strong className="text-amber-300">Teatro delle Quattro Fontane & Palazzo Barberini:</strong> Cardinal Francesco Barberini constructed a lavish 3,000-seat theatre inside <strong className="text-amber-200">Palazzo Barberini</strong>. In 1632, Stefano Landi's <em>Il Sant'Alessio</em> (libretto by future Pope Clement IX Giulio Rospigliosi) inaugurated the hall with jaw-dropping stage machinery engineered by <strong className="text-amber-200">Gian Lorenzo Bernini</strong>, featuring flying angels, descending cloud apparitions, and fiery underworlds.
+                  <strong className="text-amber-300">Teatro delle Quattro Fontane & Palazzo Barberini:</strong> Cardinal Francesco Barberini constructed a large 3,000-seat theatre inside <strong className="text-amber-200">Palazzo Barberini</strong>. In 1632, Stefano Landi's <em>Il Sant'Alessio</em> (libretto by future Pope Clement IX Giulio Rospigliosi) inaugurated the hall with elaborate stage machinery engineered by <strong className="text-amber-200">Gian Lorenzo Bernini</strong>, featuring flying angels, descending cloud apparitions, and underworld effects.
                 </p>
                 <p>
-                  <strong className="text-amber-300">The Enlightenment & Bel Canto Public Theatres (Argentina & Valle):</strong> As papal prohibitions relaxed in the 18th century, noble families erected grand public stages. <strong className="text-amber-200">Teatro Valle</strong> (1726) became Rome's intimate temple of <em>opera buffa</em>, premiering Rossini's <em>La Cenerentola</em> (1817). Concurrently, <strong className="text-amber-200">Teatro Argentina</strong> (1732) achieved world immortality with the premiere of Rossini's <em>Il barbiere di Siviglia</em> (1816) and Giuseppe Verdi's patriotic Risorgimento anthems <em>I due Foscari</em> (1844) and <em>La battaglia di Legnano</em> (1849).
+                  <strong className="text-amber-300">The Enlightenment & Bel Canto Public Theatres (Argentina & Valle):</strong> As papal prohibitions relaxed in the 18th century, noble families built large public stages. <strong className="text-amber-200">Teatro Valle</strong> (1726) became a leading Roman venue for <em>opera buffa</em>, premiering Rossini's <em>La Cenerentola</em> (1817). Concurrently, <strong className="text-amber-200">Teatro Argentina</strong> (1732) hosted the premiere of Rossini's <em>Il barbiere di Siviglia</em> (1816) and Giuseppe Verdi's Risorgimento-era operas <em>I due Foscari</em> (1844) and <em>La battaglia di Legnano</em> (1849).
                 </p>
               </div>
 
@@ -294,19 +294,19 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  <strong className="text-amber-300">The French Court (Versailles):</strong> Guided by Cardinal Mazarin and King Louis XIV, France absorbed Italian opera but reshaped it into a distinct royal genre: <em className="text-amber-100">Tragédie en musique</em> (spearheaded by Jean-Baptiste Lully and librettist Philippe Quinault). Centered on court ballet, disciplined French declamation, and grand orchestral overtures, French opera celebrated the Sun King at monuments like the <strong className="text-amber-200">Opéra Royal de Versailles</strong>.
+                  <strong className="text-amber-300">The French Court (Versailles):</strong> Guided by Cardinal Mazarin and King Louis XIV, France absorbed Italian opera but reshaped it into a distinct royal genre: <em className="text-amber-100">Tragédie en musique</em> (spearheaded by Jean-Baptiste Lully and librettist Philippe Quinault). Centered on court ballet, French declamation, and orchestral overtures, French court opera affirmed royal authority under Louis XIV at venues such as the <strong className="text-amber-200">Opéra Royal de Versailles</strong>.
                 </p>
                 <p>
-                  <strong className="text-amber-300">The Neapolitan Vocal Laboratory:</strong> Through its renowned music conservatories, Naples became the vocal capital of 18th-century Europe. The city pioneered both monumental <em>opera seria</em> (Metastasio) and accessible comic <em>opera buffa</em> (Pergolesi, Cimarosa), centered around Europe's oldest continuously operating royal opera house, the <strong className="text-amber-200">Teatro di San Carlo</strong> (1737).
+                  <strong className="text-amber-300">The Neapolitan Vocal Tradition:</strong> Through its four music conservatories, Naples became a major center of vocal and compositional training in 18th-century Europe. The city cultivated both <em>opera seria</em> (librettos by Metastasio) and comic <em>opera buffa</em> (Pergolesi, Cimarosa), centered around Europe's oldest continuously operating public opera house, the <strong className="text-amber-200">Teatro di San Carlo</strong> (1737).
                 </p>
                 <p>
-                  <strong className="text-amber-300">The German Lands & Dynastic Fragmentation (Kleinstaaterei):</strong> Much like Italy, the political fragmentation of the Holy Roman Empire into over 300 sovereign principalities, duchies, and electorates heavily fueled musical patronage. Rulers with independent tax treasuries competed for international prestige through private court Kapellen and theatres (Bayreuth, Schwetzingen, Ludwigsburg, Gotha). This decentralized rivalry culminated in Richard Wagner's revolutionary festival house, the <strong className="text-amber-200">Bayreuther Festspielhaus</strong> (1876), and found its most eccentric absolutist twilight under <strong className="text-amber-200">King Ludwig II of Bavaria</strong>, who commissioned private midnight command performances in darkened Munich halls and built fairy-tale shrines to Wagner at <strong className="text-amber-200">Schloss Neuschwanstein</strong> (the Sängersaal) and Linderhof (the Venus Grotto) as Germany unified under Prussia.
+                  <strong className="text-amber-300">The German Lands & Dynastic Fragmentation (Kleinstaaterei):</strong> Much like Italy, the political fragmentation of the Holy Roman Empire into over 300 principalities, duchies, and electorates fueled musical patronage. Rulers with independent treasuries competed for cultural standing through private court Kapellen and theatres (Bayreuth, Schwetzingen, Ludwigsburg, Gotha). This decentralized tradition later intersected with Richard Wagner's purpose-built festival house, the <strong className="text-amber-200">Bayreuther Festspielhaus</strong> (1876), and found an eccentric late expression under <strong className="text-amber-200">King Ludwig II of Bavaria</strong>, who commissioned private command performances in Munich and built Wagner-themed rooms at <strong className="text-amber-200">Schloss Neuschwanstein</strong> (the Sängersaal) and Linderhof (the Venus Grotto).
                 </p>
                 <p>
-                  <strong className="text-amber-300">London: Puritan Subterfuge & Commercial Patent Houses:</strong> England’s operatic path was shaped by religious revolution. In 1642, the Puritan Commonwealth outlawed all public stage plays as sinful. To circumvent the ban, dramatist Sir William Davenant staged <em>The Siege of Rhodes</em> (1656) behind closed doors at Rutland House by setting dialogue to continuous recitative and music—cleverly presenting it as a sung "moral representation" and giving birth to the first English opera as an anti-censorship loophole. Following the Restoration, England's constitutional monarchy lacked an absolutist crown purse to fund opera. Instead, opera emerged as a commercial joint-stock enterprise: at <strong className="text-amber-200">The King's Theatre in the Haymarket</strong> (now His Majesty's Theatre, 1705), <strong className="text-amber-200">George Frideric Handel</strong> staged masterpieces like <em>Rinaldo</em> (1711) and <em>Giulio Cesare</em> (1724) for paying aristocratic subscribers and the public box office.
+                  <strong className="text-amber-300">London: Puritan Subterfuge & Commercial Patent Houses:</strong> England’s operatic path was shaped by religious upheaval. In 1642, the Puritan Commonwealth outlawed public stage plays. To circumvent the ban, dramatist Sir William Davenant staged <em>The Siege of Rhodes</em> (1656) privately at Rutland House by setting dialogue to continuous recitative and music—presenting it as a sung "moral representation" and producing the first English opera. Following the Restoration, England's constitutional monarchy lacked an absolutist crown purse to fund opera. Instead, opera emerged as a commercial joint-stock enterprise: at <strong className="text-amber-200">The King's Theatre in the Haymarket</strong> (now His Majesty's Theatre, 1705), <strong className="text-amber-200">George Frideric Handel</strong> staged works such as <em>Rinaldo</em> (1711) and <em>Giulio Cesare</em> (1724) for paying aristocratic subscribers and the public box office.
                 </p>
                 <p>
-                  <strong className="text-amber-300">The Habsburg & Princely Courts (Schönbrunn & Eszterháza):</strong> Throughout the 18th century, Central European sovereign courts elevated opera to unmatched private splendor. While the imperial family staged spectacles in Vienna at Schlosstheater Schönbrunn and the Burgtheater, Prince Nikolaus "the Magnificent" Esterházy constructed <strong className="text-amber-200">Eszterháza</strong> in western Hungary—the "Hungarian Versailles". Under resident Kapellmeister <strong className="text-amber-200">Joseph Haydn</strong>, the 400-seat private court opera house staged over a thousand performances and premiered Haydn's entire Italian operatic output (including <em>Lo speziale</em>, <em>Il mondo della luna</em>, and <em>Armida</em>), prompting Empress Maria Theresa to remark: <em>"If I want to hear good opera, I go to Eszterháza."</em>
+                  <strong className="text-amber-300">The Habsburg & Princely Courts (Schönbrunn & Eszterháza):</strong> Throughout the 18th century, Central European sovereign courts invested heavily in private opera production. While the imperial family staged works in Vienna at Schlosstheater Schönbrunn and the Burgtheater, Prince Nikolaus "the Magnificent" Esterházy constructed <strong className="text-amber-200">Eszterháza</strong> in western Hungary. Under resident Kapellmeister <strong className="text-amber-200">Joseph Haydn</strong>, the 400-seat private court opera house staged over a thousand performances and premiered Haydn's Italian operatic output (including <em>Lo speziale</em>, <em>Il mondo della luna</em>, and <em>Armida</em>), prompting Empress Maria Theresa's noted remark: <em>"If I want to hear good opera, I go to Eszterháza."</em>
                 </p>
               </div>
 
@@ -327,25 +327,25 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
               <div className="flex items-center justify-between border-b border-amber-500/30 pb-2">
                 <h3 className="font-cinzel text-base md:text-lg font-bold text-amber-300 flex items-center gap-2">
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/50 text-xs font-bold">6</span>
-                  Late Romanticism, Verismo & Transatlantic Civic Titans
+                  Late Romanticism, Verismo & Transatlantic Civic Houses
                 </h3>
                 <span className="text-xs font-cinzel text-amber-200/80 uppercase tracking-widest hidden sm:inline">1880s–1940s</span>
               </div>
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  <strong className="text-amber-300">Puccini & The Verismo Revolution:</strong> In the wake of Verdi and Wagner, Italian opera turned toward gritty psychological realism (<em className="text-amber-100">verismo</em>), sparked by Pietro Mascagni's <em>Cavalleria rusticana</em> (1890) and Ruggero Leoncavallo's <em>Pagliacci</em> (1892). At the summit stood <strong className="text-amber-200">Giacomo Puccini</strong>, whose melodic genius and theatrical intuition produced the world's most performed canonical masterworks: <em>La bohème</em> (1896), <em>Tosca</em> (1900), <em>Madama Butterfly</em> (1904), and <em>Turandot</em> (1926).
+                  <strong className="text-amber-300">Puccini & The Verismo Movement:</strong> In the wake of Verdi and Wagner, Italian opera turned toward everyday realism (<em className="text-amber-100">verismo</em>), sparked by Pietro Mascagni's <em>Cavalleria rusticana</em> (1890) and Ruggero Leoncavallo's <em>Pagliacci</em> (1892). Among this generation, <strong className="text-amber-200">Giacomo Puccini</strong> combined lyrical melody and stage craft in four of the most frequently performed works in the operatic repertoire: <em>La bohème</em> (1896), <em>Tosca</em> (1900), <em>Madama Butterfly</em> (1904), and <em>Turandot</em> (1926).
                 </p>
                 <p>
-                  <strong className="text-amber-300">Modernist Ruptures & Expressionism:</strong> Across Central Europe, composers pushed tonality to the breaking point. <strong className="text-amber-200">Richard Strauss</strong> electrified audiences with the psychological shock of <em>Salome</em> (1905) and <em>Elektra</em> (1909) before returning to lavish nostalgic splendor in <em>Der Rosenkavalier</em> (1911). <strong className="text-amber-200">Alban Berg</strong> unveiled atonal expressionism with <em>Wozzeck</em> (1925), while Czech master <strong className="text-amber-200">Leoš Janáček</strong> revolutionized vocal pacing by embedding speech-inflected melodic realism (<em>Jenůfa</em>, 1904).
+                  <strong className="text-amber-300">Modernist Ruptures & Expressionism:</strong> Across Central Europe, composers pushed tonality toward its limits. <strong className="text-amber-200">Richard Strauss</strong> provoked sharp critical debate with the psychological intensity of <em>Salome</em> (1905) and <em>Elektra</em> (1909) before turning to a retrospective Viennese idiom in <em>Der Rosenkavalier</em> (1911). <strong className="text-amber-200">Alban Berg</strong> brought atonal expressionism to the stage with <em>Wozzeck</em> (1925), while Moravian composer <strong className="text-amber-200">Leoš Janáček</strong> developed a speech-inflected vocal style in works such as <em>Jenůfa</em> (1904).
                 </p>
                 <p>
-                  <strong className="text-amber-300">The Rise of the Transatlantic Civic Giants:</strong> Spurred by immense industrial growth, grand civic opera companies emerged across the Americas. <strong className="text-amber-200">The Metropolitan Opera</strong> in New York (founded in 1883; moving to Lincoln Center in 1966) rapidly became the largest repertory house in existence, commissioning Puccini's <em>La fanciulla del West</em> (1910) starring Enrico Caruso. In South America, Buenos Aires unveiled the monumental <strong className="text-amber-200">Teatro Colón</strong> (1908), famed for peerless horseshoe acoustics and attracting premier European singers during the Northern Hemisphere's off-season.
+                  <strong className="text-amber-300">The Rise of Transatlantic Civic Houses:</strong> Spurred by industrial growth, large civic opera companies emerged across the Americas. <strong className="text-amber-200">The Metropolitan Opera</strong> in New York (founded in 1883; moving to Lincoln Center in 1966) became one of the largest repertory houses in North America, commissioning Puccini's <em>La fanciulla del West</em> (1910) starring Enrico Caruso. In South America, Buenos Aires opened <strong className="text-amber-200">Teatro Colón</strong> (1908), noted for the acoustics of its horseshoe auditorium and for engaging leading European singers during the Northern Hemisphere's off-season.
                 </p>
                 <div>
                   <strong className="text-amber-300">Divergent Economic Paradigms:</strong> This era solidified the two structural models funding opera today:
                   <ul className="list-disc list-inside mt-1.5 space-y-1 text-slate-300 pl-1">
-                    <li><em className="text-amber-200 font-semibold">The Anglo-American Philanthropic Model:</em> Operating with zero direct federal operational subsidies, American companies (The Met, Chicago Lyric, San Francisco) relied entirely on private donors, corporate boards, ticket subscriptions, and commercial sponsorship—pioneering live nationwide radio broadcasts via Texaco in 1931.</li>
+                    <li><em className="text-amber-200 font-semibold">The Anglo-American Philanthropic Model:</em> Operating with zero direct federal operational subsidies, American companies (The Met, Chicago Lyric, San Francisco) relied on private donors, corporate boards, ticket subscriptions, and commercial sponsorship—initiating live nationwide radio broadcasts via Texaco in 1931.</li>
                     <li><em className="text-amber-200 font-semibold">The European State-Subsidized Model:</em> German, Austrian, and French houses (the *Staatstheater* / *Stadttheater* network) received 60–80% of operating budgets from municipal and federal tax revenues, enabling permanent resident companies, nightly rotating repertory, and affordable ticket prices for the public.</li>
                   </ul>
                 </div>
@@ -376,10 +376,10 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                   Throughout the 18th and 19th centuries, opera was an indoor winter ritual for urban society. The 20th century radically expanded this paradigm through the <strong className="text-amber-200">destination summer festival</strong>, uniting operatic drama with open-air ruins, alpine lakes, and pastoral estates.
                 </p>
                 <p>
-                  <strong className="text-amber-300">European Pioneers (Verona, Salzburg, Glyndebourne, Bregenz, Caracalla):</strong> In 1913, tenor Giovanni Zenatello staged Verdi's <em>Aida</em> inside the 1st-century Roman amphitheatre of <strong className="text-amber-200">Arena di Verona</strong>, inaugurating the world's premier open-air festival before 15,000 nightly spectators. In Rome, the colossal ancient ruins of the <strong className="text-amber-200">Terme di Caracalla</strong> (1937) became the fabled open-air summer home for the Rome Opera and the site of the legendary 1990 original Three Tenors concert. Following the devastation of World War I, Max Reinhardt, Hugo von Hofmannsthal, and Richard Strauss founded the <strong className="text-amber-200">Salzburger Festspiele</strong> (1920) as an intentional cultural pilgrimage of European peace. In England, John Christie and soprano Audrey Mildmay launched <strong className="text-amber-200">Glyndebourne</strong> (1934) on their Sussex estate, blending pristine Mozartian ensemble standards with black-tie countryside picnics. In Austria, the post-war <strong className="text-amber-200">Bregenzer Festspiele</strong> (1946) pioneered the monumental floating stage (<em>Seebühne</em>) anchored directly in Lake Constance.
+                  <strong className="text-amber-300">European Pioneers (Verona, Salzburg, Glyndebourne, Bregenz, Caracalla):</strong> In 1913, tenor Giovanni Zenatello staged Verdi's <em>Aida</em> inside the 1st-century Roman amphitheatre of <strong className="text-amber-200">Arena di Verona</strong>, inaugurating a major open-air festival before roughly 15,000 nightly spectators. In Rome, the imperial ruins of the <strong className="text-amber-200">Terme di Caracalla</strong> (1937) became the open-air summer venue for the Rome Opera and the site of the 1990 Three Tenors concert. Following World War I, Max Reinhardt, Hugo von Hofmannsthal, and Richard Strauss founded the <strong className="text-amber-200">Salzburger Festspiele</strong> (1920) as a cultural initiative intended to foster post-war European reconciliation. In England, John Christie and soprano Audrey Mildmay launched <strong className="text-amber-200">Glyndebourne</strong> (1934) on their Sussex estate, pairing ensemble-focused Mozart productions with countryside intervals. In Austria, the post-war <strong className="text-amber-200">Bregenzer Festspiele</strong> (1946) introduced a large floating stage (<em>Seebühne</em>) anchored in Lake Constance.
                 </p>
                 <p>
-                  <strong className="text-amber-300">American Festivals & The Tanglewood Revolution:</strong> In North America, summer festivals became essential incubators for modern opera and premier orchestral residencies. In Massachusetts, conductor Serge Koussevitzky and the Boston Symphony Orchestra established <strong className="text-amber-200">Tanglewood</strong> (1937/1940); in August 1946, a 27-year-old Leonard Bernstein conducted the historic American premiere of Benjamin Britten's <em>Peter Grimes</em> in the Tanglewood Shed, establishing Britten as a master of post-war English opera. In the high desert of New Mexico, John Crosby founded <strong className="text-amber-200">Santa Fe Opera</strong> (1957), building an iconic open-air pavilion framed by mountain sunsets, championing emerging talent, American premieres, and the stage works of Igor Stravinsky.
+                  <strong className="text-amber-300">American Festivals & Tanglewood:</strong> In North America, summer festivals became important venues for modern opera and orchestral residencies. In Massachusetts, conductor Serge Koussevitzky and the Boston Symphony Orchestra established <strong className="text-amber-200">Tanglewood</strong> (1937/1940); in August 1946, Leonard Bernstein conducted the American premiere of Benjamin Britten's <em>Peter Grimes</em> in the Tanglewood Shed, establishing Britten's standing in North America. In New Mexico, John Crosby founded <strong className="text-amber-200">Santa Fe Opera</strong> (1957), building an open-air theatre oriented toward the Jemez Mountains that specialized in emerging singers, American premieres, and the stage works of Igor Stravinsky.
                 </p>
               </div>
 
@@ -407,16 +407,16 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  <strong className="text-amber-300">The Minimalist Breakthrough (Philip Glass):</strong> By the 1970s, post-war serialism had created an intellectual distance between contemporary composition and opera audiences. <strong className="text-amber-200">Philip Glass</strong> radically redirected the art form with propulsive, hypnotic minimalism. His monumental portrait trilogy—<em>Einstein on the Beach</em> (1976), <em>Satyagraha</em> (1980), and <em>Akhnaten</em> (1984)—proved that contemporary opera could fill major houses and captivate worldwide audiences through meditative repetition, radiant vocal textures, and grand theatrical pageantry.
+                  <strong className="text-amber-300">The Minimalist Turn (Philip Glass):</strong> By the 1970s, post-war serialism had widened the gap between contemporary composition and general opera audiences. <strong className="text-amber-200">Philip Glass</strong> introduced repetitive minimalist procedures to the opera stage. His trilogy of portrait operas—<em>Einstein on the Beach</em> (1976), <em>Satyagraha</em> (1980), and <em>Akhnaten</em> (1984)—demonstrated that contemporary opera could attract wide audiences through repetitive rhythmic structures, sustained vocal writing, and large-scale staging.
                 </p>
                 <p>
-                  <strong className="text-amber-300">Geopolitical Realism & "CNN Opera":</strong> Collaborating with director Peter Sellars, <strong className="text-amber-200">John Adams</strong> embraced contemporary history as operatic myth in <em>Nixon in China</em> (1987) and <em>Doctor Atomic</em> (2005). Concurrently, <strong className="text-amber-200">Jake Heggie</strong> composed <em>Dead Man Walking</em> (2000), which became the most produced modern American opera of the 21st century.
+                  <strong className="text-amber-300">Contemporary History & "CNN Opera":</strong> Collaborating with director Peter Sellars, <strong className="text-amber-200">John Adams</strong> treated recent political history on stage in <em>Nixon in China</em> (1987) and <em>Doctor Atomic</em> (2005). Concurrently, <strong className="text-amber-200">Jake Heggie</strong> composed <em>Dead Man Walking</em> (2000), which became one of the most widely produced American operas of the early 21st century.
                 </p>
                 <p>
-                  <strong className="text-amber-300">21st-Century Acoustic Color & Diverse Voices:</strong> Opera continues to renew itself across cultural boundaries. Finnish master <strong className="text-amber-200">Kaija Saariaho</strong> brought shimmering spectralist orchestration to the stage with <em>L'Amour de loin</em> (2000), while British composers <strong className="text-amber-200">Thomas Adès</strong> (<em>The Tempest</em>) and <strong className="text-amber-200">George Benjamin</strong> (<em>Written on Skin</em>, 2012) created taut modern classics. In September 2021, jazz visionary <strong className="text-amber-200">Terence Blanchard</strong> made history when <em>Fire Shut Up in My Bones</em> became the first opera by a Black composer staged by the Metropolitan Opera, playing to sold-out acclaim.
+                  <strong className="text-amber-300">21st-Century Repertoire & Diverse Voices:</strong> Contemporary opera continues to draw on varied stylistic traditions. Finnish composer <strong className="text-amber-200">Kaija Saariaho</strong> brought spectralist orchestration to the stage with <em>L'Amour de loin</em> (2000), while British composers <strong className="text-amber-200">Thomas Adès</strong> (<em>The Tempest</em>) and <strong className="text-amber-200">George Benjamin</strong> (<em>Written on Skin</em>, 2012) added widely staged works to the repertoire. In September 2021, jazz trumpeter and composer <strong className="text-amber-200">Terence Blanchard</strong>'s <em>Fire Shut Up in My Bones</em> became the first opera by a Black composer staged by the Metropolitan Opera, opening to strong critical and box-office reception.
                 </p>
                 <p>
-                  <strong className="text-amber-300">Sculptural Global Architecture:</strong> Over the last half-century, striking architectural monuments transformed opera into a global civic statement: Jørn Utzon's UNESCO-inscribed <strong className="text-amber-200">Sydney Opera House</strong> (1973), Carlos Ott's democratic <strong className="text-amber-200">Opéra Bastille</strong> (1989) in Paris, and Zaha Hadid's fluid double-pebble <strong className="text-amber-200">Guangzhou Opera House</strong> (2010) in China.
+                  <strong className="text-amber-300">Contemporary Civic Architecture:</strong> Over the past half-century, major civic commissions produced distinctive modern opera buildings, including Jørn Utzon's UNESCO-inscribed <strong className="text-amber-200">Sydney Opera House</strong> (1973), Carlos Ott's <strong className="text-amber-200">Opéra Bastille</strong> (1989) in Paris, and Zaha Hadid's <strong className="text-amber-200">Guangzhou Opera House</strong> (2010) in China.
                 </p>
                 <p>
                   <strong className="text-amber-300">The Digital Broadcast Revolution:</strong> In December 2006, the Met launched <em>The Met: Live in HD</em>, using high-definition satellite transmissions to beam live performances directly to cinema screens worldwide. Now reaching over 2,200 cinemas in 70 nations, live digital streaming has democratized operatic performance, establishing a truly global community of listeners.
@@ -445,7 +445,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                   <Landmark className="h-4 w-4 text-amber-400" /> About The World of Opera
                 </h3>
                 <p className="text-xs md:text-sm text-slate-200 leading-relaxed font-garamond">
-                  An illustrated cartography of historical opera houses, landmark world premieres, and international summer classical festivals spanning antiquity to the modern era across 96 countries and 390 world stages and landmark sites. Every venue is located at its verified geographic coordinates and classified into five distinct architectural and curatorial categories.
+                  An illustrated cartography of historical opera houses, landmark world premieres, and summer classical festivals spanning antiquity to the modern era across {tierCounts[1] + tierCounts[2] + tierCounts[3] + tierCounts[4] + tierCounts[5]} stages and historical sites. Every venue is located at its geographic coordinates and classified into five architectural and institutional categories.
                 </p>
               </div>
 
@@ -485,7 +485,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                     <span>Global Premier Houses ({tierCounts[1]})</span>
                   </div>
                   <p className="text-xs md:text-[13px] text-slate-200 leading-snug font-garamond">
-                    Flagship international institutions with massive global footprints, star rosters, and historic supremacy. These canonical stages shaped the operatic canon with world premieres by Verdi, Puccini, Wagner, Mozart, and Strauss.
+                    Major international opera institutions with large-scale seasonal output, international casts, and extensive premiere histories by composers such as Verdi, Puccini, Wagner, Mozart, and Strauss.
                   </p>
                 </div>
 
@@ -496,7 +496,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                     <span>Major Metropolitan & National ({tierCounts[2]})</span>
                   </div>
                   <p className="text-xs md:text-[13px] text-slate-200 leading-snug font-garamond">
-                    Foremost civic, state, and national opera houses with year-round resident companies, dedicated pit orchestras, and world-class repertory seasons across major cultural capitals.
+                    Principal civic, state, and national opera houses with year-round resident companies, dedicated pit orchestras, and full repertory seasons across major cultural centers.
                   </p>
                 </div>
 
@@ -507,7 +507,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                     <span>Summer Classical Festivals ({tierCounts[3]})</span>
                   </div>
                   <p className="text-xs md:text-[13px] text-slate-200 leading-snug font-garamond">
-                    World-renowned seasonal destination festivals, scenic open-air amphitheatres, and summer opera pavilions—such as the Salzburg Festival, Glyndebourne, Arena di Verona, Santa Fe Opera, Chorégies d'Orange, Bregenzer Festspiele, and Tanglewood.
+                    Seasonal destination festivals, open-air amphitheatres, and summer opera pavilions—such as the Salzburg Festival, Glyndebourne, Arena di Verona, Santa Fe Opera, Chorégies d'Orange, Bregenzer Festspiele, and Tanglewood.
                   </p>
                 </div>
 
@@ -518,7 +518,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                     <span>Regional & Chamber Operas ({tierCounts[4]})</span>
                   </div>
                   <p className="text-xs md:text-[13px] text-slate-200 leading-snug font-garamond">
-                    High-standard civic and regional companies in intimate historic jewel boxes, municipal theatres, and chamber stages—such as Teatro Amazonas in Manaus, Teatro Giuseppe Verdi in Busseto, Apollon Theatre in Syros, Buxton Opera House, and Warsaw Chamber Opera.
+                    Civic and regional companies operating in smaller historic theatres, municipal opera houses, and chamber stages—such as Teatro Amazonas in Manaus, Teatro Giuseppe Verdi in Busseto, Apollon Theatre in Syros, Buxton Opera House, and Warsaw Chamber Opera.
                   </p>
                 </div>
 
@@ -529,7 +529,7 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
                     <span>Historic & Royal Court Theatres ({tierCounts[5]})</span>
                   </div>
                   <p className="text-xs md:text-[13px] text-slate-200 leading-snug font-garamond">
-                    Intact 16th- to 19th-century royal and princely court theatres, sovereign palaces, and foundational historic monuments where opera took root—including fragile museum theatres preserved with original wooden stage machinery (such as Český Krumlov, Drottningholm, and Cuvilliés), royal sanctuaries (Schloss Neuschwanstein, Versailles, Schönbrunn), Renaissance birthplaces (Teatro Olimpico, Palazzo Pitti, Palazzo Ducale di Mantova), and pioneering public monuments (Teatro San Cassiano site, Teatro Malibran).
+                    Intact 16th- to 19th-century royal and princely court theatres, sovereign palaces, and early historical sites—including preserved court theatres with original wooden stage machinery (Český Krumlov, Drottningholm, Cuvilliés), royal residences (Schloss Neuschwanstein, Versailles, Schönbrunn), Renaissance birthplaces (Teatro Olimpico, Palazzo Pitti, Palazzo Ducale di Mantova), and early public stages (Teatro San Cassiano site, Teatro Malibran).
                   </p>
                 </div>
               </div>
@@ -545,62 +545,65 @@ export const AtlasInfoModal: React.FC<AtlasInfoModalProps> = ({
               <div className="flex items-center justify-between border-b border-amber-500/30 pb-2">
                 <h3 className="font-cinzel text-base md:text-lg font-bold text-amber-300 flex items-center gap-2">
                   <Library className="h-5 w-5 text-amber-400" />
-                  Curatorial Provenance & Scholarly Framework
+                  Editorial & Verification Methodology
                 </h3>
-                <span className="text-xs font-cinzel text-amber-200/80 uppercase tracking-widest hidden sm:inline">Reference Standards</span>
+                <span className="text-xs font-cinzel text-amber-200/80 uppercase tracking-widest hidden sm:inline">Documentation Policy</span>
               </div>
 
               <div className="space-y-2.5 text-sm md:text-[15px]">
                 <p>
-                  <strong className="text-amber-300">Original Editorial Synthesis:</strong> Every venue narrative profile, architectural commentary, and historical commission dossier presented in <strong className="text-amber-200">The World of Opera</strong> is an original, scholarly editorial text written specifically for this educational atlas. No descriptions are scraped or copied from third-party promotional brochures or commercial marketing websites.
+                  <strong className="text-amber-300">Reference Compilation:</strong> All venue summaries and historical notes in <strong className="text-amber-200">The World of Opera</strong> are original reference entries compiled from public institutional archives, official theatre and festival histories, UNESCO World Heritage records, and standard musicological reference works.
                 </p>
                 <p>
-                  <strong className="text-amber-300">Public Domain Historical Facts:</strong> Under international copyright law, factual historical milestones—including inauguration dates, architect names, seating capacities, premiere dates, composer and conductor names, libretto credits, and geographic coordinates—are objective historical facts that belong firmly in the public domain.
+                  <strong className="text-amber-300">Buildings vs. Institutional Lineage:</strong> Each entry's <em className="text-amber-100">Inaugurated</em> year records the opening of the listed building or festival stage (while company founding dates appear in the venue description when different). When an active company's landmark premiere took place in an earlier predecessor theatre, that predecessor building is explicitly identified in the premiere notes.
+                </p>
+                <p>
+                  <strong className="text-amber-300">Scope of Quantitative Data:</strong> Seating capacities, dates, and architectural credits reflect published institutional figures and may vary across historical renovations and stage configurations. Unverified attributions are omitted rather than inferred.
                 </p>
               </div>
             </div>
 
-            {/* Authoritative Reference Repositories */}
+            {/* Reference Categories */}
             <div className="bg-[#20324c] border border-slate-700/80 rounded-xl p-4 md:p-5 space-y-3 shadow-md">
               <h3 className="font-cinzel text-base md:text-lg font-bold text-amber-300 flex items-center gap-2 border-b border-slate-700/60 pb-2">
                 <ShieldCheck className="h-5 w-5 text-emerald-400" />
-                Primary Historical & Archival Source Repositories
+                Primary Reference Types Consulted
               </h3>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
                 <div className="bg-[#19273c] border border-slate-700/80 p-3 rounded-lg space-y-1">
                   <div className="font-cinzel font-bold text-amber-300 text-xs uppercase tracking-wider">
-                    Musicological Lexicons & Catalogues
+                    Musicological Dictionaries & Catalogues
                   </div>
                   <p className="text-slate-300 font-garamond leading-snug">
-                    Verified through standard scholarly musicological references including <em>The New Grove Dictionary of Opera</em>, Oxford Music Online, and international composer thematic work catalogues (BWV, Köchel, Hoboken, Deutsch, Verdi Critical Edition).
+                    Premiere dates, composers, and conductors cross-checked against standard musicological reference works and published composer catalogues.
                   </p>
                 </div>
 
                 <div className="bg-[#19273c] border border-slate-700/80 p-3 rounded-lg space-y-1">
                   <div className="font-cinzel font-bold text-amber-300 text-xs uppercase tracking-wider">
-                    Institutional & National Archives
+                    Institutional & Theatre Archives
                   </div>
                   <p className="text-slate-300 font-garamond leading-snug">
-                    Chronologies cross-referenced against public institutional archives including the Metropolitan Opera Historical Archives, Archivio Storico Ricordi (Milan), Wiener Staatsoper Spielplanarchiv, and the Bibliothèque nationale de France.
+                    Building histories, capacities, and house chronologies drawn from official theatre, festival, and public performance archives (including the Metropolitan Opera Archives, Wiener Staatsoper Spielplanarchiv, and Archivio Storico Ricordi).
                   </p>
                 </div>
 
                 <div className="bg-[#19273c] border border-slate-700/80 p-3 rounded-lg space-y-1">
                   <div className="font-cinzel font-bold text-amber-300 text-xs uppercase tracking-wider">
-                    Industry Directories & Associations
+                    Opera Associations & Directories
                   </div>
                   <p className="text-slate-300 font-garamond leading-snug">
-                    Institutional categorization aligned with international professional operatic criteria from <strong className="text-slate-200">OPERA America</strong>, <strong className="text-slate-200">Opera Europa</strong>, and global performance records compiled by <strong className="text-slate-200">Operabase</strong>.
+                    Institutional classifications informed by international operatic directories and professional bodies including <strong className="text-slate-200">OPERA America</strong>, <strong className="text-slate-200">Opera Europa</strong>, and <strong className="text-slate-200">Operabase</strong>.
                   </p>
                 </div>
 
                 <div className="bg-[#19273c] border border-slate-700/80 p-3 rounded-lg space-y-1">
                   <div className="font-cinzel font-bold text-amber-300 text-xs uppercase tracking-wider">
-                    Architectural & Cultural Heritage Registers
+                    Architectural & Heritage Registers
                   </div>
                   <p className="text-slate-300 font-garamond leading-snug">
-                    Building histories, architects, styles, and status verified against national monument inventories (e.g., National Register of Historic Places, UK National Heritage List, Monuments Historiques, UNESCO World Heritage Centre).
+                    Architects, styles, and preservation status cross-checked against national monument inventories (e.g., National Register of Historic Places, UK National Heritage List, Monuments Historiques, UNESCO World Heritage Centre).
                   </p>
                 </div>
               </div>

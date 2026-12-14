@@ -1,11 +1,11 @@
 // ═══════════════════════════════════════════════════════════════════════
-// MASTER COMPREHENSIVE WORLD OPERA & FESTIVAL ATLAS DATASET (390 VERIFIED VENUES ACROSS 96 COUNTRIES)
+// MASTER COMPREHENSIVE WORLD OPERA & FESTIVAL ATLAS DATASET (395 VERIFIED VENUES ACROSS 96 COUNTRIES)
 // Grounded in Global Historical Directories, International Opera Archives & Classical Festivals
 // Categorized by OPERA America & International Standards:
 // • Tier 1: Global Premier Houses (47 venues)
 // • Tier 2: Major Metropolitan & National Houses (168 venues)
 // • Tier 3: Summer Classical Festivals (100 venues)
-// • Tier 4: Regional & Chamber Operas (39 venues)
+// • Tier 4: Regional & Chamber Operas (44 venues)
 // • Tier 5: Historic & Royal Court Theatres (36 venues)
 // ═══════════════════════════════════════════════════════════════════════
 
@@ -23,84 +23,84 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatroallascala.org/en/",
-    "description": "The supreme global temple of Italian opera, inaugurated in 1778 under Empress Maria Theresa. Revered worldwide as the ultimate proving ground for composers, conductors, and legendary vocalists.",
+    "description": "Inaugurated in 1778 under Empress Maria Theresa, Teatro alla Scala is Milan's principal opera house. Its neoclassical horseshoe auditorium, lined with tiers of gilt boxes, hosts the resident Teatro alla Scala company, orchestra, and chorus.",
     "inauguratedYear": 1778,
     "architect": "Giuseppe Piermarini",
     "architecturalStyle": "Neoclassical Horseshoe with Imperial Gilt Boxes",
     "capacity": "2,030 seats",
-    "historicSignificance": "Birthplace of Italian grand opera tradition; premiere venue for Verdi and Puccini masterpieces.",
+    "historicSignificance": "Principal center of 19th-century Italian opera (bel canto, Verdi, and verismo) and premiere venue for major works by Bellini, Verdi, and Puccini.",
     "historicPremieres": [
-            {
-                  "title": "Norma",
-                  "composer": "Vincenzo Bellini",
-                  "premiereYear": 1831,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Alessandro Rolla",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Bel Canto tragic masterpiece featuring the immortal 'Casta diva'.",
-                  "commissionContext": "Commissioned by the box office administration of La Scala for the 1831–1832 Carnival season starring Giuditta Pasta."
-            },
-            {
-                  "title": "Nabucco",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1842,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Eugenio Cavallini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Verdi’s breakthrough triumph; ignited the Italian Risorgimento movement with 'Va, pensiero'.",
-                  "commissionContext": "Impresario Bartolomeo Merelli convinced Verdi to compose the libretto after personal family tragedy. Ignited the Italian Risorgimento with 'Va, pensiero'."
-            },
-            {
-                  "title": "Otello",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1887,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Franco Faccio",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Verdi’s late Shakespearean masterpiece, conducted by Franco Faccio with young Arturo Toscanini in the cello section.",
-                  "commissionContext": "Engineered by music publisher Giulio Ricordi and librettist Arrigo Boito, luring Verdi out of retirement for a monumental commercial and artistic triumph."
-            },
-            {
-                  "title": "Falstaff",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1893,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Edoardo Mascheroni",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Verdi’s crowning comic testament, starring Victor Maurel in the title role.",
-                  "commissionContext": "Verdi's comic farewell to the stage, produced with publisher Giulio Ricordi."
-            },
-            {
-                  "title": "Madama Butterfly",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1904,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Cleofonte Campanini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Famed stormy premiere starring Rosina Storchio, conducted by Cleofonte Campanini.",
-                  "commissionContext": "Premiered under publisher Ricordi's management; rival factions staged an opening-night fiasco, prompting Puccini to withdraw and revise it for Brescia."
-            },
-            {
-                  "title": "Turandot",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1926,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Arturo Toscanini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Conducted by Arturo Toscanini, who lowered his baton where Puccini ceased writing before his death.",
-                  "commissionContext": "Arturo Toscanini famously halted the premiere after Liù's death scene, turning to the audience: 'Here the opera ends, because at this point the Maestro died.' Posthumously finished by Franco Alfano."
-            },
-            {
-                  "title": "Dialogues des Carmélites",
-                  "composer": "Francis Poulenc",
-                  "premiereYear": 1957,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Nino Sanzogno",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere in Italian translation ('I dialoghi delle Carmelitane'), starring Virginia Zeani and Leyla Gencer.",
-                  "commissionContext": "Commissioned by music publisher Ricordi for Teatro alla Scala; Poulenc's profound 20th-century spiritual drama depicting the martyrdom of the Carmelite nuns of Compiègne during the Reign of Terror."
-            }
-      ]
+      {
+        "title": "Norma",
+        "composer": "Vincenzo Bellini",
+        "premiereYear": 1831,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Alessandro Rolla",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Bel canto opera seria; starred Giuditta Pasta in the title role and featured the cavatina 'Casta diva'.",
+        "commissionContext": "Commissioned by the Teatro alla Scala management for the 1831–1832 Carnival season."
+      },
+      {
+        "title": "Nabucco",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1842,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Eugenio Cavallini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Verdi's third opera and first major success; its chorus 'Va, pensiero' became associated with the Italian Risorgimento.",
+        "commissionContext": "Impresario Bartolomeo Merelli persuaded Verdi to set Temistocle Solera's libretto after the failure of Un giorno di regno and Verdi's personal bereavements."
+      },
+      {
+        "title": "Otello",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1887,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Franco Faccio",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Verdi's penultimate opera, conducted by Franco Faccio with Arturo Toscanini playing in the cello section.",
+        "commissionContext": "Initiated by publisher Giulio Ricordi and librettist Arrigo Boito, bringing Verdi back to operatic composition after a sixteen-year hiatus."
+      },
+      {
+        "title": "Falstaff",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1893,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Edoardo Mascheroni",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Verdi's final opera and second Shakespearean collaboration with Arrigo Boito, starring Victor Maurel in the title role.",
+        "commissionContext": "Verdi's final stage work, produced in collaboration with publisher Giulio Ricordi."
+      },
+      {
+        "title": "Madama Butterfly",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1904,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Cleofonte Campanini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Conducted by Cleofonte Campanini with Rosina Storchio in the title role; withdrawn by Puccini after a hostile opening night.",
+        "commissionContext": "Presented under publisher Ricordi's management; negative audience demonstrations prompted Puccini to withdraw the two-act original and revise it (splitting Act II into two parts) for Brescia later that year."
+      },
+      {
+        "title": "Turandot",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1926,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Arturo Toscanini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Conducted by Arturo Toscanini, who stopped the first performance after Liù's death scene where Puccini's manuscript ended.",
+        "commissionContext": "At the premiere, Toscanini halted the performance at the point of Puccini's death; subsequent performances used Franco Alfano's completion of the final duet and closing scene."
+      },
+      {
+        "title": "Dialogues des Carmélites",
+        "composer": "Francis Poulenc",
+        "premiereYear": 1957,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Nino Sanzogno",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere, sung in Italian translation (I dialoghi delle Carmelitane), starring Virginia Zeani and Leyla Gencer.",
+        "commissionContext": "Commissioned by publisher Ricordi for Teatro alla Scala, depicting the execution of the Carmelite nuns of Compiègne during the French Revolution."
+      }
+    ]
   },
   {
     "id": "bayreuther-festspielhaus",
@@ -114,55 +114,55 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.bayreuther-festspiele.de/en/",
-    "description": "Richard Wagner’s consecrated festival theatre, built specifically to realize his Gesamtkunstwerk. Features an invisible sunken mystic orchestra pit and amphitheatre seating yielding unparalleled acoustic blend.",
+    "description": "Festival theatre designed under Richard Wagner's supervision and inaugurated in 1876 specifically for performances of his own stage works. Its fan-shaped, single-tier amphitheatre seating and recessed, covered orchestra pit direct orchestral sound onto the stage before blending it with the singers' voices in the hall.",
     "inauguratedYear": 1876,
     "architect": "Otto Brückwald & Richard Wagner",
     "architecturalStyle": "Greco-Roman Amphitheatre with Timber Acoustic Resonators",
     "venueCategory": "MODERNIST_POSTWAR",
     "capacity": "1,937 seats",
-    "historicSignificance": "Sacred pilgrimage site of the operatic world; the only theatre consecrated to a single composer’s canon.",
+    "historicSignificance": "Built exclusively for the Bayreuth Festival and the staging of Wagner's late music dramas, introducing darkened auditoriums and a concealed, recessed orchestra pit.",
     "historicPremieres": [
-            {
-                  "title": "Der Ring des Nibelungen (Complete Cycle)",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1876,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hans Richter",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "Inaugural festival attended by Franz Liszt, Pyotr Tchaikovsky, Edvard Grieg, and Friedrich Nietzsche.",
-                  "commissionContext": "Wagner's revolutionary conception of an autonomous festival free from commercial repertoire; funded by private subscription certificates from Wagner Societies worldwide and backed by a royal credit guarantee from King Ludwig II of Bavaria."
-            },
-            {
-                  "title": "Siegfried",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1876,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hans Richter",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "First complete performance of the third Ring drama on 16 August 1876.",
-                  "commissionContext": "Composed as the third day of the Ring tetralogy; premiered as part of the historic first Bayreuth Festival."
-            },
-            {
-                  "title": "Götterdämmerung",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1876,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hans Richter",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "First complete performance of the colossal final Ring drama on 17 August 1876.",
-                  "commissionContext": "The monumental culmination of Wagner's 26-year creation of Der Ring des Nibelungen, concluding the inaugural Bayreuth Festival."
-            },
-            {
-                  "title": "Parsifal",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1882,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hermann Levi",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "Wagner’s final stage work, composed explicitly for the acoustic resonance of the Bayreuth auditorium.",
-                  "commissionContext": "Wagner's final masterpiece ('A Festival Play for the Consecration of the Stage'), composed exclusively for the unique acoustic architecture of Bayreuth."
-            }
-      ]
+      {
+        "title": "Der Ring des Nibelungen (Complete Cycle)",
+        "composer": "Richard Wagner",
+        "premiereYear": 1876,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hans Richter",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "First complete performance of the four-opera cycle at the inaugural Bayreuth Festival, attended by Franz Liszt, Pyotr Ilyich Tchaikovsky, Edvard Grieg, and Friedrich Nietzsche.",
+        "commissionContext": "Conceived by Wagner as an independent festival outside the repertory theatre system, financed through subscription certificates from Wagner Societies and a credit guarantee from King Ludwig II of Bavaria."
+      },
+      {
+        "title": "Siegfried",
+        "composer": "Richard Wagner",
+        "premiereYear": 1876,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hans Richter",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "First complete performance of the third opera in the Ring cycle, staged on 16 August 1876.",
+        "commissionContext": "Composed as the third opera of Der Ring des Nibelungen and premiered during the inaugural Bayreuth Festival."
+      },
+      {
+        "title": "Götterdämmerung",
+        "composer": "Richard Wagner",
+        "premiereYear": 1876,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hans Richter",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "First complete performance of the fourth and final Ring opera, staged on 17 August 1876.",
+        "commissionContext": "Concluded the first complete cycle of Der Ring des Nibelungen at the inaugural Bayreuth Festival."
+      },
+      {
+        "title": "Parsifal",
+        "composer": "Richard Wagner",
+        "premiereYear": 1882,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hermann Levi",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "Wagner's final stage work, scored specifically for the acoustics of the Bayreuth auditorium and recessed pit.",
+        "commissionContext": "Written exclusively for Bayreuth as a festival work for the dedication of the stage, where European stage performances remained restricted by copyright until the end of 1913."
+      }
+    ]
   },
   {
     "id": "wiener-staatsoper",
@@ -175,34 +175,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.wiener-staatsoper.at/en/",
-    "description": "The historic Ringstraße opera house and epicentre of the Viennese musical tradition. Its pit orchestra forms the Vienna Philharmonic Orchestra, presenting over 300 performances each season.",
+    "description": "Vienna's main opera house on the Ringstraße, inaugurated in 1869 as the Imperial and Royal Court Opera (k.k. Hofoper) and rebuilt in 1955 after Second World War bombing. Its resident orchestra supplies the players of the Vienna Philharmonic, and the company presents over 300 performances per season.",
     "inauguratedYear": 1869,
     "architect": "August Sicard von Sicardsburg & Eduard van der Nüll",
     "architecturalStyle": "Neo-Renaissance Palace with Loggia Frescoes",
     "capacity": "1,709 seats (+567 standing)",
-    "historicSignificance": "Heart of Central European music; led historically by Gustav Mahler, Richard Strauss, and Herbert von Karajan.",
+    "historicSignificance": "Principal opera institution of Austria; former artistic directorships include Gustav Mahler, Richard Strauss, and Herbert von Karajan.",
     "historicPremieres": [
-            {
-                  "title": "Werther",
-                  "composer": "Jules Massenet",
-                  "premiereYear": 1892,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wilhelm Jahn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "World premiere performed in German translation (Werther) starring Ernest van Dyck.",
-                  "commissionContext": "Produced at the Imperial Court Opera (K.K. Hofoper) after the Paris Opéra-Comique rejected it as too gloomy."
-            },
-            {
-                  "title": "Die Frau ohne Schatten",
-                  "composer": "Richard Strauss",
-                  "premiereYear": 1919,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Franz Schalk",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Conducted by Franz Schalk, starring Lotte Lehmann as the Dyer’s Wife.",
-                  "commissionContext": "First major premiere at the Vienna State Opera after the fall of the Habsburg Monarchy, under the First Austrian Republic."
-            }
-      ]
+      {
+        "title": "Werther",
+        "composer": "Jules Massenet",
+        "premiereYear": 1892,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wilhelm Jahn",
+        "patronageType": "ROYAL_COURT",
+        "details": "World premiere, performed in German translation as Werther with Ernest van Dyck in the title role.",
+        "commissionContext": "Staged at the Vienna Court Opera after the Paris Opéra-Comique declined the score."
+      },
+      {
+        "title": "Die Frau ohne Schatten",
+        "composer": "Richard Strauss",
+        "premiereYear": 1919,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Franz Schalk",
+        "patronageType": "CIVIC_STATE",
+        "details": "Conducted by Franz Schalk, with Lotte Lehmann singing the Dyer's Wife.",
+        "commissionContext": "First major premiere at the newly renamed Vienna State Opera following the dissolution of the Habsburg Monarchy in 1918."
+      }
+    ]
   },
   {
     "id": "metropolitan-opera",
@@ -215,44 +215,44 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.metopera.org",
-    "description": "The largest classical repertory opera house in the world, anchoring Lincoln Center. Renowned for massive stage machinery, iconic Swarovski crystal chandeliers, and international Live in HD broadcasts.",
+    "description": "Opened in 1966 at Lincoln Center as the successor to the 1883 Metropolitan Opera House on Broadway, seating approximately 3,800 listeners. Known for large-scale mechanical stage equipment, motorized crystal chandeliers, and international radio and cinema broadcasts.",
     "inauguratedYear": 1966,
     "architect": "Wallace K. Harrison",
-    "architecturalStyle": "Modernist Travertine Monument with Chagall Murals",
-    "capacity": "3,850 seats",
-    "historicSignificance": "Premier opera institution of the Americas; budget of ~$300M, home to the greatest vocal stars for over a century.",
+    "architecturalStyle": "Modernist Travertine Structure with Chagall Murals",
+    "capacity": "3,800 seats",
+    "historicSignificance": "Largest repertory opera house in North America and principal United States opera company since the late 19th century.",
     "historicPremieres": [
-            {
-                  "title": "La Fanciulla del West",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1910,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Arturo Toscanini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Conducted by Arturo Toscanini, starring Enrico Caruso and Emmy Destinn.",
-                  "commissionContext": "Commissioned directly by Met General Manager Giulio Gatti-Casazza for the Met subscription audience; Puccini supervised rehearsals in New York starring Enrico Caruso."
-            },
-            {
-                  "title": "Il trittico (Il tabarro, Suor Angelica, Gianni Schicchi)",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1918,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Roberto Moranzoni",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere of Puccini's three one-act operas.",
-                  "commissionContext": "World premiere of Puccini's triptych under Met box-office contract during wartime European travel restrictions."
-            },
-            {
-                  "title": "Vanessa",
-                  "composer": "Samuel Barber",
-                  "premiereYear": 1958,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Dimitri Mitropoulos",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Winner of the 1958 Pulitzer Prize for Music, libretto by Gian Carlo Menotti, starring Eleanor Steber, Rosalind Elias, and Nicolai Gedda.",
-                  "commissionContext": "Commissioned by Met General Manager Rudolf Bing; celebrated as the crowning traditional grand opera in American classical music."
-            }
-      ]
+      {
+        "title": "La Fanciulla del West",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1910,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Arturo Toscanini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the 1883 Metropolitan Opera House on Broadway (predecessor house); conducted by Arturo Toscanini, with Emmy Destinn and Enrico Caruso in the leading roles.",
+        "commissionContext": "Commissioned by Metropolitan Opera general manager Giulio Gatti-Casazza; Puccini attended rehearsals in New York."
+      },
+      {
+        "title": "Il trittico (Il tabarro, Suor Angelica, Gianni Schicchi)",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1918,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Roberto Moranzoni",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the 1883 Metropolitan Opera House on Broadway (predecessor house); world premiere of Puccini's set of three contrasting one-act operas.",
+        "commissionContext": "Staged in New York under contract with the Metropolitan Opera while wartime conditions disrupted European theatre schedules."
+      },
+      {
+        "title": "Vanessa",
+        "composer": "Samuel Barber",
+        "premiereYear": 1958,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Dimitri Mitropoulos",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the 1883 Metropolitan Opera House on Broadway (predecessor house); awarded the 1958 Pulitzer Prize for Music; libretto by Gian Carlo Menotti, with Eleanor Steber, Rosalind Elias, and Nicolai Gedda.",
+        "commissionContext": "Commissioned under Metropolitan Opera general manager Rudolf Bing."
+      }
+    ]
   },
   {
     "id": "new-york-city-opera",
@@ -265,21 +265,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.nycopera.com",
-    "description": "Dubbed 'The People's Opera' by Mayor Fiorello La Guardia at its 1943 founding, NYCO served as the vibrant populist counterpart to the Met for over 70 years, championing accessible pricing, American works, and launching legendary careers including Beverly Sills and Plácido Domingo.",
-    "inauguratedYear": 1943,
-    "architect": "Philip Johnson (New York State Theater)",
+    "description": "Founded in 1943 with the support of Mayor Fiorello La Guardia as an accessible counterpart to the Metropolitan Opera, New York City Opera performed at New York City Center before moving in 1966 to Lincoln Center's New York State Theater (now the David H. Koch Theater, opened 1964). The company emphasized affordable ticket prices, American repertory, and the development of singers including Beverly Sills and Plácido Domingo.",
+    "inauguratedYear": 1964,
+    "architect": "Philip Johnson & Richard Foster (New York State Theater)",
     "architecturalStyle": "Mid-Century Modernist Lincoln Center Colonnade & Gilded Promenade",
     "capacity": "2,586 seats",
-    "historicSignificance": "America's premier laboratory for American opera and emerging talent; launched Beverly Sills into global superstardom and gave world premieres to dozens of American masterworks.",
+    "historicSignificance": "Principal American company dedicated to 20th-century American opera and emerging vocalists, presenting world premieres of numerous native works and launching Beverly Sills's international career.",
     "historicPremieres": [
-            {
-                  "title": "The Crucible",
-                  "composer": "Robert Ward",
-                  "premiereYear": 1961,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Based on Arthur Miller's play; won the 1962 Pulitzer Prize for Music."
-            }
-      ]
+      {
+        "title": "The Crucible",
+        "composer": "Robert Ward",
+        "premiereYear": 1961,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at New York City Center (predecessor house); based on Arthur Miller's play, winning the 1962 Pulitzer Prize for Music."
+      }
+    ]
   },
   {
     "id": "carnegie-hall-opera",
@@ -292,29 +292,13 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.carnegiehall.org",
-    "description": "One of the most prestigious venues in the world for classical music and opera in concert. Since 1891, Carnegie Hall has hosted legendary opera stagings, historic concert performances by the world's greatest singers, and landmark opera broadcasts under Arturo Toscanini.",
+    "description": "Opened in 1891 in Midtown Manhattan, Carnegie Hall's Isaac Stern Auditorium is a concert hall that has regularly hosted opera in concert and semi-staged productions. Over more than a century it has presented major international singers and orchestra-led opera performances, including radio broadcasts under Arturo Toscanini.",
     "inauguratedYear": 1891,
     "architect": "William Burnet Tuthill",
     "architecturalStyle": "Italian Renaissance Revival in Roman Brick and Terracotta",
     "venueCategory": "MODERNIST_POSTWAR",
     "capacity": "2,804 seats",
-    "historicSignificance": "World benchmark for vocal and orchestral acoustics; site of legendary opera debuts and Toscanini's landmark NBC opera recordings.",
-    "historicPremieres": [
-            {
-                  "title": "The Medium & The Telephone",
-                  "composer": "Gian Carlo Menotti",
-                  "premiereYear": 1947,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Chamber opera world premiere sensation staged at Carnegie Hall (Weill Recital Hall)."
-            },
-            {
-                  "title": "The Good Soldier Schweik",
-                  "composer": "Robert Kurka",
-                  "premiereYear": 1958,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Satirical anti-war opera world premiere presented by New York City Opera at Carnegie Hall."
-            }
-      ]
+    "historicSignificance": "Concert hall noted for its vocal and orchestral acoustics, hosting major concert opera performances and Arturo Toscanini's NBC opera broadcasts and recordings."
   },
   {
     "id": "royal-opera-house",
@@ -327,38 +311,38 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.rbo.org.uk",
-    "description": "The premier opera house of the United Kingdom, standing on Bow Street in Covent Garden since 1858. Home to The Royal Opera and The Royal Ballet.",
+    "description": "Third theatre on the Bow Street site in Covent Garden, opened in 1858 and extensively reconstructed in the late 1990s. It serves as the permanent home of The Royal Opera and The Royal Ballet.",
     "inauguratedYear": 1858,
     "architect": "Edward Middleton Barry",
     "architecturalStyle": "Classical Corinthian Proscenium with Iron Glass Floral Hall",
     "capacity": "2,256 seats",
-    "historicSignificance": "National opera theatre of Great Britain; historic site of Handel’s earliest London opera seasons and modern world premieres.",
+    "historicSignificance": "National opera house of the United Kingdom; site of Handel's early London seasons at the first Covent Garden theatre (1732) and of major postwar British premieres.",
     "historicPremieres": [
-            {
-                  "title": "Billy Budd",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1951,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Conducted by Benjamin Britten, libretto by E.M. Forster and Eric Crozier starring Peter Pears."
-            },
-            {
-                  "title": "Gloriana",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1953,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "John Pritchard",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Commissioned to celebrate the coronation of Queen Elizabeth II, starring Joan Cross as Elizabeth I and Peter Pears.",
-                  "commissionContext": "Direct royal commission for the coronation gala of Queen Elizabeth II at Covent Garden; Britten's grand historical chronicle of Tudor court politics."
-            },
-            {
-                  "title": "The Midsummer Marriage",
-                  "composer": "Michael Tippett",
-                  "premiereYear": 1955,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Conducted by John Pritchard with set designs by Barbara Hepworth starring Joan Sutherland."
-            }
-      ]
+      {
+        "title": "Billy Budd",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1951,
+        "type": "WORLD_PREMIERE",
+        "details": "Conducted by the composer; libretto by E. M. Forster and Eric Crozier, with Peter Pears as Captain Vere."
+      },
+      {
+        "title": "Gloriana",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1953,
+        "type": "WORLD_PREMIERE",
+        "conductor": "John Pritchard",
+        "patronageType": "ROYAL_COURT",
+        "details": "Composed for the coronation of Queen Elizabeth II, with Joan Cross as Elizabeth I and Peter Pears as the Earl of Essex.",
+        "commissionContext": "Commissioned for the 1953 coronation gala at Covent Garden, depicting the later reign of Elizabeth I."
+      },
+      {
+        "title": "The Midsummer Marriage",
+        "composer": "Michael Tippett",
+        "premiereYear": 1955,
+        "type": "WORLD_PREMIERE",
+        "details": "Conducted by John Pritchard, with stage designs by Barbara Hepworth and Joan Sutherland in the cast."
+      }
+    ]
   },
   {
     "id": "palais-garnier",
@@ -371,56 +355,56 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operadeparis.fr/en",
-    "description": "The opulent Beaux-Arts jewel of Paris, renowned for its Grand Staircase of white marble, seven-ton bronze chandelier, and ceiling painted by Marc Chagall.",
+    "description": "Designed by Charles Garnier and opened in 1875 as the principal house of the Paris Opéra. Notable for its polychrome marble Grand Staircase, seven-ton bronze chandelier, and 1964 auditorium ceiling painted by Marc Chagall.",
     "inauguratedYear": 1875,
     "architect": "Charles Garnier",
     "architecturalStyle": "Second Empire Beaux-Arts with Polychrome Marble",
     "capacity": "1,979 seats",
-    "historicSignificance": "The ultimate symbol of Parisian Belle Époque grandeur and historical seat of the Académie Royale de Musique.",
+    "historicSignificance": "Major Second Empire civic building and historical seat of the Paris Opéra (formerly Académie Royale de Musique).",
     "historicPremieres": [
-            {
-                  "title": "Guillaume Tell",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1829,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "François-Antoine Habeneck",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Rossini's final operatic masterpiece and the founding pinnacle of French Grand Opera.",
-                  "commissionContext": "Commissioned under the royal Bourbon Restoration court of King Charles X of France with a lifelong royal pension granted to Rossini."
-            },
-            {
-                  "title": "Don Carlos",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1867,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "François George-Hainl",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Monumental 5-act French Grand Opera premiere at the Paris Opéra (Salle Le Peletier) with ballet.",
-                  "commissionContext": "Commissioned by the Paris Opéra under the imperial patronage of Emperor Napoleon III for the 1867 Paris Universal Exposition, demanding an immense grand opera with five acts, massive choruses, and an obligatory third-act ballet."
-            },
-            {
-                  "title": "Le Cid",
-                  "composer": "Jules Massenet",
-                  "premiereYear": 1885,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Ernest Altès",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Grand opera spectacle starring Jean de Reszke in the title role.",
-                  "commissionContext": "State-subsidized commercial production produced by the Paris Opéra national theatre administration."
-            },
-            {
-                  "title": "Thaïs",
-                  "composer": "Jules Massenet",
-                  "premiereYear": 1894,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Paul Taffanel",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Composed for and starring American soprano Sybil Sanderson; featuring the famous 'Méditation'.",
-                  "commissionContext": "Commissioned for the Paris Opéra starring American soprano Sybil Sanderson."
-            }
-      ],
+      {
+        "title": "Guillaume Tell",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1829,
+        "type": "WORLD_PREMIERE",
+        "conductor": "François-Antoine Habeneck",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered at Salle Le Peletier (predecessor house); Rossini's final opera and a foundational work of French grand opéra.",
+        "commissionContext": "Composed under a contract with the Restoration government of King Charles X, which provided Rossini with an annuity."
+      },
+      {
+        "title": "Don Carlos",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1867,
+        "type": "WORLD_PREMIERE",
+        "conductor": "François George-Hainl",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered at Salle Le Peletier (predecessor house); five-act French grand opéra with ballet.",
+        "commissionContext": "Commissioned by the Paris Opéra during the Second Empire for the 1867 Exposition Universelle, following the five-act grand opéra format with an obligatory third-act ballet."
+      },
+      {
+        "title": "Le Cid",
+        "composer": "Jules Massenet",
+        "premiereYear": 1885,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Ernest Altès",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Four-act opera with Jean de Reszke in the title role.",
+        "commissionContext": "Produced by the state-subsidized Paris Opéra administration at the Palais Garnier."
+      },
+      {
+        "title": "Thaïs",
+        "composer": "Jules Massenet",
+        "premiereYear": 1894,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Paul Taffanel",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Written for American soprano Sybil Sanderson; includes the violin solo 'Méditation'.",
+        "commissionContext": "Commissioned for the Paris Opéra as a vehicle for soprano Sybil Sanderson."
+      }
+    ],
     "predecessorVenue": "Salle Le Peletier (Paris Opéra 1821–1873)",
-    "historicalLineage": "Direct successor to the Salle Le Peletier, the Paris Opéra's main home from 1821 until destroyed by fire in October 1873. Following the 1858 assassination attempt against Emperor Napoleon III outside the Salle Le Peletier, the Emperor commissioned Charles Garnier to design the monumentally secure and opulent Palais Garnier."
+    "historicalLineage": "Succeeded the Salle Le Peletier, which served as the Paris Opéra's main venue from 1821 until its destruction by fire in October 1873. Following an 1858 assassination attempt on Napoleon III outside the Salle Le Peletier, the Emperor commissioned Garnier to design a freestanding opera house with a dedicated imperial entrance."
   },
   {
     "id": "opera-bastille",
@@ -433,24 +417,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operadeparis.fr/en",
-    "description": "The monumental modern opera palace of France, commissioned by President François Mitterrand for the bicentennial of the French Revolution in 1989. Features giant rotating multi-level stage elevators.",
+    "description": "Designed by Carlos Ott and inaugurated in 1989 to mark the bicentennial of the French Revolution. Equipped with modular sliding and elevating stage wagons behind a 2,700-seat main auditorium, it functions as the primary large-scale opera house of the Opéra National de Paris.",
     "inauguratedYear": 1989,
     "architect": "Carlos Ott",
-    "architecturalStyle": "Late Modernist Curved Glass & Blue Granite Colossus",
+    "architecturalStyle": "Late Modernist Curved Glass & Blue Granite Theatre",
     "capacity": "2,745 seats",
-    "historicSignificance": "Primary grand-scale production house of the Paris Opera; one of the largest acoustic theatre volumes in Europe.",
+    "historicSignificance": "Primary production house of the Opéra National de Paris since 1989, providing one of the largest stage and auditorium capacities in Europe.",
     "historicPremieres": [
-            {
-                  "title": "Adriana Mater",
-                  "composer": "Kaija Saariaho",
-                  "premiereYear": 2006,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Esa-Pekka Salonen",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Conducted by Esa-Pekka Salonen, directed by Peter Sellars; exploring motherhood and memory amid wartime.",
-                  "commissionContext": "Commissioned by Gerard Mortier for the Opéra National de Paris following Saariaho's international acclaim for L'Amour de loin."
-            }
-      ]
+      {
+        "title": "Adriana Mater",
+        "composer": "Kaija Saariaho",
+        "premiereYear": 2006,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Esa-Pekka Salonen",
+        "patronageType": "CIVIC_STATE",
+        "details": "Conducted by Esa-Pekka Salonen and directed by Peter Sellars, addressing themes of motherhood and memory in wartime.",
+        "commissionContext": "Commissioned by Opéra National de Paris director Gerard Mortier following the reception of Saariaho's L'Amour de loin."
+      }
+    ]
   },
   {
     "id": "sydney-opera-house",
@@ -463,34 +447,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.sydneyoperahouse.com",
-    "description": "UNESCO World Heritage masterpiece on Bennelong Point in Sydney Harbour. Its iconic precast concrete shell roofs make it one of the most recognizable structures on Earth; home to Opera Australia.",
+    "description": "Designed by Jørn Utzon on Bennelong Point in Sydney Harbour and opened in 1973, later inscribed as a UNESCO World Heritage site. Its precast concrete sail-like roof shells house multiple performance spaces, including the Joan Sutherland Theatre, home to Opera Australia.",
     "inauguratedYear": 1973,
     "architect": "Jørn Utzon & Peter Hall",
     "architecturalStyle": "Expressionist Sculptural Shell Vaults",
     "capacity": "1,507 seats (Opera Theatre)",
-    "historicSignificance": "Architectural wonder of the 20th century; the preeminent cultural temple of the Southern Hemisphere.",
+    "historicSignificance": "Twentieth-century architectural work and the principal opera and concert complex in Australia.",
     "historicPremieres": [
-            {
-                  "title": "Voss",
-                  "composer": "Richard Meale",
-                  "premiereYear": 1986,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Stuart Challender",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "The definitive Australian grand opera, adapted by David Malouf from Patrick White's Nobel Prize-winning novel.",
-                  "commissionContext": "Commissioned by The Australian Opera to create a monumental indigenous Australian operatic masterpiece for the Sydney stage."
-            },
-            {
-                  "title": "The Eighth Wonder",
-                  "composer": "Alan John",
-                  "premiereYear": 1995,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Richard Gill",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Opera chronicling the architectural triumph, political heartbreak, and creation of the Sydney Opera House itself and Danish architect Jørn Utzon.",
-                  "commissionContext": "Commissioned by The Australian Opera specifically exploring the dramatic history of the building's creation on Bennelong Point."
-            }
-      ]
+      {
+        "title": "Voss",
+        "composer": "Richard Meale",
+        "premiereYear": 1986,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Stuart Challender",
+        "patronageType": "CIVIC_STATE",
+        "details": "Libretto by David Malouf adapted from Patrick White's novel about 19th-century Australian exploration.",
+        "commissionContext": "Commissioned by The Australian Opera as a large-scale Australian work for the Sydney stage."
+      },
+      {
+        "title": "The Eighth Wonder",
+        "composer": "Alan John",
+        "premiereYear": 1995,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Richard Gill",
+        "patronageType": "CIVIC_STATE",
+        "details": "Opera dramatizing the design, political disputes, and construction of the Sydney Opera House and its architect Jørn Utzon.",
+        "commissionContext": "Commissioned by The Australian Opera on the history of the building on Bennelong Point."
+      }
+    ]
   },
   {
     "id": "teatro-colon",
@@ -503,34 +487,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://teatrocolon.org.ar/en",
-    "description": "The undisputed grand palace of South American opera. Celebrated by acousticians worldwide alongside the Vienna Musikverein and Boston Symphony Hall for having among the finest acoustics on planet Earth.",
+    "description": "Opened in 1908 in central Buenos Aires after designs by Francesco Tamburini, Vittorio Meano, and Julio Dormal. Its seven-tier horseshoe auditorium seats approximately 2,500 and is widely cited in acoustic studies for its clarity and reverberation balance.",
     "inauguratedYear": 1908,
     "architect": "Francesco Tamburini, Vittorio Meano & Julio Dormal",
     "architecturalStyle": "Italian Renaissance Eclectic Horseshoe with French Stucco",
     "capacity": "2,487 seats",
-    "historicSignificance": "The Southern Hemisphere’s greatest opera palace; regular host to Toscanini, Callas, Caruso, and Pavarotti.",
+    "historicSignificance": "Principal opera house of Argentina and South America, hosting major international conductors and singers since 1908.",
     "historicPremieres": [
-            {
-                  "title": "Aurora",
-                  "composer": "Héctor Panizza",
-                  "premiereYear": 1908,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Luigi Mancinelli",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Inaugural season commission; its aria 'Canción a la Bandera' became Argentina’s official national patriotic salute to the flag.",
-                  "commissionContext": "Commissioned by the Argentine national government to celebrate the opening of the new Teatro Colón building."
-            },
-            {
-                  "title": "Don Rodrigo",
-                  "composer": "Alberto Ginastera",
-                  "premiereYear": 1964,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Bruno Bartoletti",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Monumental expressionist premiere starring a 23-year-old Plácido Domingo, launching Domingo onto the global operatic stage.",
-                  "commissionContext": "Commissioned by the Municipality of Buenos Aires for the Teatro Colón; one of Latin America's landmark 20th-century operatic achievements."
-            }
-      ]
+      {
+        "title": "Aurora",
+        "composer": "Héctor Panizza",
+        "premiereYear": 1908,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Luigi Mancinelli",
+        "patronageType": "CIVIC_STATE",
+        "details": "Inaugural-season commission; its aria 'Canción a la Bandera' ('Alta en el cielo') became a widely sung patriotic flag song in Argentina.",
+        "commissionContext": "Commissioned by the Argentine national government to mark the opening of the new Teatro Colón."
+      },
+      {
+        "title": "Don Rodrigo",
+        "composer": "Alberto Ginastera",
+        "premiereYear": 1964,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Bruno Bartoletti",
+        "patronageType": "CIVIC_STATE",
+        "details": "Expressionist opera in nine scenes, starring Carlo Cossutta in the title role (Plácido Domingo later sang the 1966 US premiere in New York).",
+        "commissionContext": "Commissioned by the Municipality of Buenos Aires for Teatro Colón."
+      }
+    ]
   },
   {
     "id": "cincinnati-opera",
@@ -543,21 +527,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.cincinnatiopera.org",
-    "description": "The second-oldest opera company in the United States (founded 1920), performing in the colossal High Victorian Gothic Cincinnati Music Hall (1878), a National Historic Landmark famed for acoustic brilliance.",
+    "description": "Founded in 1920, Cincinnati Opera is the second-oldest opera company in the United States. It performs in Cincinnati Music Hall (opened 1878), a National Historic Landmark designed by Samuel Hannaford in High Victorian Gothic style.",
     "inauguratedYear": 1878,
     "architect": "Samuel Hannaford",
     "architecturalStyle": "High Victorian Gothic Red Brick & Carved Sandstone",
     "capacity": "2,289 seats (Springer Auditorium; historic 3,518)",
-    "historicSignificance": "America’s second-oldest opera institution; pioneer of American summer opera seasons with the Cincinnati Symphony.",
+    "historicSignificance": "Second-oldest continuously operating opera company in the United States, noted for summer festival seasons performed with the Cincinnati Symphony Orchestra.",
     "historicPremieres": [
-            {
-                  "title": "Fellow Travelers",
-                  "composer": "Gregory Spears",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Critically acclaimed world premiere opera based on Thomas Mallon’s novel on the 1950s Lavender Scare."
-            }
-      ]
+      {
+        "title": "Fellow Travelers",
+        "composer": "Gregory Spears",
+        "premiereYear": 2016,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere presented by Cincinnati Opera at the Aronoff Center (Jarson-Kaplan Theater) during Music Hall's renovation; adapted by Greg Pierce from Thomas Mallon's novel about the 1950s Lavender Scare."
+      }
+    ]
   },
   {
     "id": "lyric-opera-chicago",
@@ -570,30 +554,30 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.lyricopera.org",
-    "description": "Anchoring the monumental 45-story Art Deco Civic Opera Building on the Chicago River. Celebrated for grand-scale casting; was the launchpad for Maria Callas’s American debut in 1954.",
+    "description": "Housed in the 1929 Civic Opera House inside the 45-story Civic Opera Building along the Chicago River. Lyric Opera of Chicago opened there in 1954 with Maria Callas's United States debut in Norma.",
     "inauguratedYear": 1929,
     "architect": "Graham, Anderson, Probst & White",
     "architecturalStyle": "Art Deco & French Renaissance Theatrical Hall",
     "capacity": "3,563 seats",
-    "historicSignificance": "One of the powerhouse Big Three opera companies of the United States alongside the Met and San Francisco.",
+    "historicSignificance": "One of the three largest opera companies in the United States by budget and season length, alongside the Metropolitan Opera and San Francisco Opera.",
     "historicPremieres": [
-            {
-                  "title": "McTeague",
-                  "composer": "William Bolcom",
-                  "premiereYear": 1992,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Dennis Russell Davies",
-                  "details": "World premiere directed by Robert Altman, starring Ben Heppner and Catherine Malfitano."
-            },
-            {
-                  "title": "A View from the Bridge",
-                  "composer": "William Bolcom",
-                  "premiereYear": 1999,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Dennis Russell Davies",
-                  "details": "Commissioned for Lyric's 45th anniversary, libretto by Arnold Weinstein and Arthur Miller."
-            }
-      ]
+      {
+        "title": "McTeague",
+        "composer": "William Bolcom",
+        "premiereYear": 1992,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Dennis Russell Davies",
+        "details": "World premiere directed by Robert Altman, with Ben Heppner and Catherine Malfitano."
+      },
+      {
+        "title": "A View from the Bridge",
+        "composer": "William Bolcom",
+        "premiereYear": 1999,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Dennis Russell Davies",
+        "details": "Commissioned for Lyric Opera's 45th anniversary; libretto by Arnold Weinstein and Arthur Miller."
+      }
+    ]
   },
   {
     "id": "san-francisco-opera",
@@ -606,36 +590,36 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.sfopera.com",
-    "description": "The crown jewel of the American West, standing in San Francisco’s Civic Center. Historic site of the 1945 founding conference of the United Nations, and home to the second-largest opera company in North America.",
+    "description": "Performing in the War Memorial Opera House (opened 1932) in San Francisco's Civic Center, which also hosted the 1945 founding conference of the United Nations. San Francisco Opera is the second-largest opera company in North America.",
     "inauguratedYear": 1932,
     "architect": "Arthur Brown Jr.",
     "architecturalStyle": "Beaux-Arts Classical with Grand Barrel Vaults",
     "capacity": "3,146 seats",
-    "historicSignificance": "Third oldest major opera company in the US; premier American gateway for European stars and new American masterworks.",
+    "historicSignificance": "Third-oldest continuously active major opera company in the United States (founded 1923), notable for American debuts of European singers and new American commissions.",
     "historicPremieres": [
-            {
-                  "title": "A Streetcar Named Desire",
-                  "composer": "André Previn",
-                  "premiereYear": 1998,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "André Previn",
-                  "details": "Historic world premiere starring Renée Fleming as Blanche DuBois and Rodney Gilfry as Stanley Kowalski."
-            },
-            {
-                  "title": "Doctor Atomic",
-                  "composer": "John Adams",
-                  "premiereYear": 2005,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historical drama on J. Robert Oppenheimer and the Manhattan Project, directed by Peter Sellars."
-            },
-            {
-                  "title": "Appomattox",
-                  "composer": "Philip Glass",
-                  "premiereYear": 2007,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Civil War opera commissioned by SFO, conducted by Dennis Russell Davies."
-            }
-      ]
+      {
+        "title": "A Streetcar Named Desire",
+        "composer": "André Previn",
+        "premiereYear": 1998,
+        "type": "WORLD_PREMIERE",
+        "conductor": "André Previn",
+        "details": "World premiere with Renée Fleming as Blanche DuBois and Rodney Gilfry as Stanley Kowalski."
+      },
+      {
+        "title": "Doctor Atomic",
+        "composer": "John Adams",
+        "premiereYear": 2005,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera on J. Robert Oppenheimer and the Trinity nuclear test, directed by Peter Sellars."
+      },
+      {
+        "title": "Appomattox",
+        "composer": "Philip Glass",
+        "premiereYear": 2007,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera on the American Civil War commissioned by San Francisco Opera, conducted by Dennis Russell Davies."
+      }
+    ]
   },
   {
     "id": "bayerische-staatsoper",
@@ -648,54 +632,54 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatsoper.de/en",
-    "description": "One of the world’s preeminent opera houses, dominating Max-Joseph-Platz. Renowned for its resident Bayerisches Staatsorchester and its pivotal historical association with Mozart, Wagner, and Strauss.",
+    "description": "Seated in the Nationaltheater on Max-Joseph-Platz, originally opened in 1818 and rebuilt in 1963 after Second World War destruction. Home to the Bayerische Staatsoper and the Bayerisches Staatsorchester, with historical ties to Mozart, Wagner, and Richard Strauss.",
     "inauguratedYear": 1818,
     "architect": "Karl von Fischer & Leo von Klenze",
     "architecturalStyle": "Neoclassical Corinthian Portico with Crimson & Gold Hall",
     "capacity": "2,101 seats",
-    "historicSignificance": "Premier German opera palace; premiered four fundamental Wagner masterworks commissioned by King Ludwig II.",
+    "historicSignificance": "Principal opera house of Bavaria and premiere venue for four Richard Wagner operas supported by King Ludwig II.",
     "historicPremieres": [
-            {
-                  "title": "Tristan und Isolde",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1865,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hans von Bülow",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Conducted by Hans von Bülow, starring Ludwig Schnorr von Carolsfeld and Malvina Garrigues.",
-                  "commissionContext": "Personally commissioned, financed, and championed by King Ludwig II of Bavaria when all other German opera houses deemed it unplayable."
-            },
-            {
-                  "title": "Die Meistersinger von Nürnberg",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1868,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hans von Bülow",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Conducted by Hans von Bülow in the presence of King Ludwig II and Richard Wagner.",
-                  "commissionContext": "Lavishly underwritten by King Ludwig II for the Royal Court and National Theatre in Munich."
-            },
-            {
-                  "title": "Das Rheingold",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1869,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Franz Wüllner",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "First staged performance of the Ring cycle prologue, conducted by Franz Wüllner.",
-                  "commissionContext": "Ordered directly by King Ludwig II against Wagner's wishes, who wanted the Ring performed only as a complete cycle."
-            },
-            {
-                  "title": "Die Walküre",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1870,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Franz Wüllner",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "First staged performance of Die Walküre, conducted by Franz Wüllner.",
-                  "commissionContext": "Ordered directly by King Ludwig II at the Munich Court Theatre."
-            }
-      ]
+      {
+        "title": "Tristan und Isolde",
+        "composer": "Richard Wagner",
+        "premiereYear": 1865,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hans von Bülow",
+        "patronageType": "ROYAL_COURT",
+        "details": "Conducted by Hans von Bülow, with Ludwig Schnorr von Carolsfeld and Malvina Schnorr von Carolsfeld in the title roles.",
+        "commissionContext": "Financed and championed by King Ludwig II of Bavaria after earlier plans for a Vienna premiere were abandoned."
+      },
+      {
+        "title": "Die Meistersinger von Nürnberg",
+        "composer": "Richard Wagner",
+        "premiereYear": 1868,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hans von Bülow",
+        "patronageType": "ROYAL_COURT",
+        "details": "Conducted by Hans von Bülow with King Ludwig II and Richard Wagner attending.",
+        "commissionContext": "Financed by King Ludwig II for the Munich Royal Court and National Theatre."
+      },
+      {
+        "title": "Das Rheingold",
+        "composer": "Richard Wagner",
+        "premiereYear": 1869,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Franz Wüllner",
+        "patronageType": "ROYAL_COURT",
+        "details": "First staged performance of the Ring cycle's preliminary evening, conducted by Franz Wüllner.",
+        "commissionContext": "Ordered staged by King Ludwig II despite Wagner's preference to withhold the work until the complete cycle was ready."
+      },
+      {
+        "title": "Die Walküre",
+        "composer": "Richard Wagner",
+        "premiereYear": 1870,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Franz Wüllner",
+        "patronageType": "ROYAL_COURT",
+        "details": "First staged performance of the second Ring drama, conducted by Franz Wüllner.",
+        "commissionContext": "Ordered staged by King Ludwig II at the Munich Court Theatre ahead of the complete Bayreuth cycle."
+      }
+    ]
   },
   {
     "id": "staatsoper-unter-den-linden",
@@ -708,28 +692,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatsoper-berlin.de/en/",
-    "description": "The historic Prussian Royal Opera on Bebelplatz in Berlin, commissioned by King Frederick the Great in 1742. Home to the Staatskapelle Berlin, historically led by Felix Mendelssohn, Richard Strauss, and Daniel Barenboim.",
+    "description": "Former Prussian Royal Opera on Bebelplatz in Berlin, commissioned by King Frederick II (Frederick the Great) and opened in 1742. Its resident orchestra, the Staatskapelle Berlin, has been led by Felix Mendelssohn, Richard Strauss, and Daniel Barenboim.",
     "inauguratedYear": 1742,
     "architect": "Georg Wenzeslaus von Knobelsdorff",
     "architecturalStyle": "Prussian Palladian Classical with Rococo Interior",
     "capacity": "1,396 seats",
-    "historicSignificance": "Germany’s premier royal music institution; birthplace of modern German romantic opera.",
+    "historicSignificance": "Central Prussian royal opera institution and premiere venue for foundational works of German Romantic and modernist opera.",
     "historicPremieres": [
-            {
-                  "title": "Der Freischütz",
-                  "composer": "Carl Maria von Weber",
-                  "premiereYear": 1821,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational masterpiece of German Romantic Opera; sparked national sensation."
-            },
-            {
-                  "title": "Wozzeck",
-                  "composer": "Alban Berg",
-                  "premiereYear": 1925,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Conducted by Erich Kleiber after 137 rehearsals; landmark of 20th-century modernist expressionism."
-            }
-      ]
+      {
+        "title": "Der Freischütz",
+        "composer": "Carl Maria von Weber",
+        "premiereYear": 1821,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Berlin Court Opera company at the Königliches Schauspielhaus on Gendarmenmarkt, conducted by the composer; rapidly entered the standard German repertory."
+      },
+      {
+        "title": "Wozzeck",
+        "composer": "Alban Berg",
+        "premiereYear": 1925,
+        "type": "WORLD_PREMIERE",
+        "details": "Conducted by Erich Kleiber after 137 rehearsals; a central work of 20th-century expressionist opera."
+      }
+    ]
   },
   {
     "id": "semperoper-dresden",
@@ -742,74 +726,74 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.semperoper.de/en/",
-    "description": "Gottfried Semper’s High Renaissance architectural triumph on the banks of the Elbe River. Home to the legendary Sächsische Staatskapelle Dresden, one of the oldest orchestras in the world (founded 1548).",
+    "description": "Designed by Gottfried Semper on Theaterplatz beside the Elbe; the second Semperoper opened in 1878 (replacing the 1841 theatre destroyed by fire) and was rebuilt again in 1985 after Second World War bombing. Home to the Sächsische Staatskapelle Dresden, founded in 1548.",
     "inauguratedYear": 1878,
     "architect": "Gottfried Semper",
     "architecturalStyle": "Neo-Renaissance / Neo-Baroque Portal with Corinthian Rotunda",
     "capacity": "1,300 seats",
-    "historicSignificance": "Primary historical premiere venue for Richard Wagner’s early operas and nine operas by Richard Strauss.",
+    "historicSignificance": "Principal premiere theatre for the early operas of Richard Wagner (in the first Semperoper) and nine operas by Richard Strauss.",
     "historicPremieres": [
-            {
-                  "title": "Rienzi",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1842,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Carl Gottlieb Reissiger",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Wagner’s first monumental success; led immediately to his appointment as Royal Saxon Kapellmeister.",
-                  "commissionContext": "Royal Court Theatre of Saxony; Wagner's breakthrough success that secured his royal appointment as Royal Saxon Kapellmeister."
-            },
-            {
-                  "title": "Der fliegende Holländer",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1843,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Richard Wagner",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Wagner’s ghostly romantic sea legend conducted by the composer.",
-                  "commissionContext": "Produced under Wagner's direction as Royal Saxon Kapellmeister to King Frederick Augustus II."
-            },
-            {
-                  "title": "Tannhäuser",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1845,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Richard Wagner",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Original Dresden version conducted by Richard Wagner.",
-                  "commissionContext": "Produced at the Royal Court Theatre with royal court budget under Wagner's baton."
-            },
-            {
-                  "title": "Salome",
-                  "composer": "Richard Strauss",
-                  "premiereYear": 1905,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Ernst von Schuch",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Conducted by Ernst von Schuch, starring Marie Wittich; shocked and revolutionized modern opera.",
-                  "commissionContext": "Royal Opera of Saxony; revolutionary modernist shockwave, rejected by Vienna censors but championed in Dresden by Ernst von Schuch."
-            },
-            {
-                  "title": "Elektra",
-                  "composer": "Richard Strauss",
-                  "premiereYear": 1909,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Ernst von Schuch",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "First collaboration between Richard Strauss and librettist Hugo von Hofmannsthal.",
-                  "commissionContext": "First collaboration between Strauss and Hugo von Hofmannsthal; pushed tonality to the brink of modern expressionism."
-            },
-            {
-                  "title": "Der Rosenkavalier",
-                  "composer": "Richard Strauss",
-                  "premiereYear": 1911,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Ernst von Schuch",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Strauss’s supreme comedy; special trains were chartered from Berlin to Dresden for performances.",
-                  "commissionContext": "Sensational international triumph; special 'Rosenkavalier express trains' were arranged from Berlin to Dresden to satisfy ticket demand."
-            }
-      ]
+      {
+        "title": "Rienzi",
+        "composer": "Richard Wagner",
+        "premiereYear": 1842,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Carl Gottlieb Reissiger",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered at the first Semperoper (1841 Dresden Court Theatre, predecessor house); Wagner's first widely successful five-act grand opera, leading to his appointment as Royal Saxon Kapellmeister.",
+        "commissionContext": "Staged at the Dresden Court Theatre; its success secured Wagner's post as Royal Saxon Kapellmeister."
+      },
+      {
+        "title": "Der fliegende Holländer",
+        "composer": "Richard Wagner",
+        "premiereYear": 1843,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Richard Wagner",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered at the first Semperoper (1841 Dresden Court Theatre, predecessor house); Romantic opera in three acts conducted by the composer.",
+        "commissionContext": "Produced under Wagner's direction as Royal Saxon Kapellmeister to King Frederick Augustus II."
+      },
+      {
+        "title": "Tannhäuser",
+        "composer": "Richard Wagner",
+        "premiereYear": 1845,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Richard Wagner",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered at the first Semperoper (1841 Dresden Court Theatre, predecessor house); original 1845 Dresden version conducted by Richard Wagner.",
+        "commissionContext": "Produced at the Dresden Court Theatre under Wagner's musical direction."
+      },
+      {
+        "title": "Salome",
+        "composer": "Richard Strauss",
+        "premiereYear": 1905,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Ernst von Schuch",
+        "patronageType": "ROYAL_COURT",
+        "details": "Conducted by Ernst von Schuch, with Marie Wittich in the title role.",
+        "commissionContext": "Championed in Dresden by conductor Ernst von Schuch after Vienna censors withheld approval."
+      },
+      {
+        "title": "Elektra",
+        "composer": "Richard Strauss",
+        "premiereYear": 1909,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Ernst von Schuch",
+        "patronageType": "ROYAL_COURT",
+        "details": "First operatic collaboration between Richard Strauss and librettist Hugo von Hofmannsthal.",
+        "commissionContext": "Initiated the long artistic partnership between Strauss and Hofmannsthal, extending harmonic dissonance within a single-act orchestral framework."
+      },
+      {
+        "title": "Der Rosenkavalier",
+        "composer": "Richard Strauss",
+        "premiereYear": 1911,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Ernst von Schuch",
+        "patronageType": "ROYAL_COURT",
+        "details": "Three-act comic opera by Strauss and Hofmannsthal; high ticket demand prompted special trains from Berlin to Dresden.",
+        "commissionContext": "Immediate commercial success, with special express trains scheduled from Berlin to accommodate audiences."
+      }
+    ]
   },
   {
     "id": "opernhaus-zurich",
@@ -822,37 +806,37 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opernhaus.ch/en/",
-    "description": "The leading opera palace of Switzerland, standing gracefully on Sechseläutenplatz near Lake Zurich. Known internationally for high production density and frequent international awards.",
+    "description": "Opened in 1891 as the Stadttheater on Sechseläutenplatz near Lake Zurich and designed by Fellner & Helmer. Known for a dense annual performance schedule and international co-productions.",
     "inauguratedYear": 1891,
     "architect": "Fellner & Helmer",
-    "architecturalStyle": "Neo-Rococo Theatrical Jewel Box with White Marble Facade",
+    "architecturalStyle": "Neo-Rococo Theatre with White Marble Facade",
     "capacity": "1,100 seats",
-    "historicSignificance": "Sanctuary for exiled 20th-century composers during wartime; premier venue for Alban Berg and Paul Hindemith.",
+    "historicSignificance": "Venue for key 20th-century modernist premieres during the mid-century period, including works by Alban Berg, Paul Hindemith, and Arnold Schoenberg.",
     "historicPremieres": [
-            {
-                  "title": "Lulu",
-                  "composer": "Alban Berg",
-                  "premiereYear": 1937,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere of the two-act version, conducted by Robert Denzler after Berg’s death."
-            },
-            {
-                  "title": "Mathis der Maler",
-                  "composer": "Paul Hindemith",
-                  "premiereYear": 1938,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Premiered in neutral Zurich after being banned by the Nazi regime in Germany."
-            },
-            {
-                  "title": "Moses und Aron",
-                  "composer": "Arnold Schoenberg",
-                  "premiereYear": 1957,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hans Rosbaud",
-                  "details": "First staged world premiere of Schoenberg’s unfinished 12-tone theological masterpiece.",
-                  "commissionContext": "Landmark staged production in Zurich conducted by Hans Rosbaud, proving that Schoenberg's complex serialist masterwork could triumph on the operatic stage."
-            }
-      ]
+      {
+        "title": "Lulu",
+        "composer": "Alban Berg",
+        "premiereYear": 1937,
+        "type": "WORLD_PREMIERE",
+        "details": "Posthumous world premiere of the unfinished two-act version, conducted by Robert Denzler."
+      },
+      {
+        "title": "Mathis der Maler",
+        "composer": "Paul Hindemith",
+        "premiereYear": 1938,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered in neutral Switzerland after performances in Germany were prohibited by the Nazi regime."
+      },
+      {
+        "title": "Moses und Aron",
+        "composer": "Arnold Schoenberg",
+        "premiereYear": 1957,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hans Rosbaud",
+        "details": "First staged performance of Schoenberg's unfinished twelve-tone opera.",
+        "commissionContext": "Conducted by Hans Rosbaud in Zurich, following the 1954 concert premiere in Hamburg."
+      }
+    ]
   },
   {
     "id": "teatro-real-madrid",
@@ -865,42 +849,32 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatroreal.es/en",
-    "description": "The royal opera house of Spain, directly facing the Royal Palace across the Plaza de Oriente. Named Opera Company of the Year at the International Opera Awards, celebrated for visionary stagings.",
+    "description": "Inaugurated in 1850 opposite the Royal Palace on the Plaza de Oriente in Madrid, and reopened as an opera house in 1997 after extensive reconstruction. Serves as Spain's national opera theatre.",
     "inauguratedYear": 1850,
     "architect": "Antonio López Aguado & Custodio Moreno",
-    "architecturalStyle": "Neoclassical Hexagonal Citadel with Royal Balconies",
+    "architecturalStyle": "Neoclassical Hexagonal Theatre with Royal Balconies",
     "capacity": "1,746 seats",
-    "historicSignificance": "National opera theatre of Spain; visited historically by Verdi for the staging of La forza del destino.",
+    "historicSignificance": "National opera house of Spain; visited by Giuseppe Verdi in 1863 for the Madrid staging of La forza del destino.",
     "historicPremieres": [
-            {
-                  "title": "La Dolores",
-                  "composer": "Tomás Bretón",
-                  "premiereYear": 1895,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Tomás Bretón",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Landmark Spanish opera triumph featuring the famous Jota aragonesa, establishing a serious Spanish national opera tradition on the royal stage.",
-                  "commissionContext": "Premiered at the Teatro Real under the composer's baton to ecstatic public acclaim, proving Spanish opera could rival Italian verismo."
-            },
-            {
-                  "title": "The Perfect American",
-                  "composer": "Philip Glass",
-                  "premiereYear": 2013,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Dennis Russell Davies",
-                  "details": "Commissioned by intendant Gerard Mortier for Teatro Real, exploring the mythic and troubled final months of Walt Disney.",
-                  "commissionContext": "Co-commissioned by Teatro Real Madrid and English National Opera under Gerard Mortier's artistic directorship."
-            },
-            {
-                  "title": "Brokeback Mountain",
-                  "composer": "Charles Wuorinen",
-                  "premiereYear": 2014,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Tito Ceccherini",
-                  "details": "World premiere based on Annie Proulx's short story, directed by Ivo van Hove; attracted global media attention to Madrid.",
-                  "commissionContext": "Commissioned by Gerard Mortier for Teatro Real Madrid; a major international artistic statement."
-            }
-      ]
+      {
+        "title": "The Perfect American",
+        "composer": "Philip Glass",
+        "premiereYear": 2013,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Dennis Russell Davies",
+        "details": "Opera examining the final months of Walt Disney, commissioned under artistic director Gerard Mortier.",
+        "commissionContext": "Co-commissioned by Teatro Real Madrid and English National Opera."
+      },
+      {
+        "title": "Brokeback Mountain",
+        "composer": "Charles Wuorinen",
+        "premiereYear": 2014,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Titus Engel",
+        "details": "Adapted from Annie Proulx's short story and directed by Ivo van Hove.",
+        "commissionContext": "Commissioned under Gerard Mortier's artistic directorship for Teatro Real."
+      }
+    ]
   },
   {
     "id": "gran-teatre-del-liceu",
@@ -913,32 +887,23 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.liceubarcelona.cat/en",
-    "description": "Standing proudly on La Rambla, the Liceu is Catalonia’s premier cultural institution. Built by private citizen shareholders rather than royalty, giving it a unique democratic civic identity.",
+    "description": "Opened in 1847 on La Rambla in Barcelona and rebuilt after a 1994 fire to reopen in 1999. Originally financed by private citizen shareholders rather than royal patronage, giving it a distinct civic governance.",
     "inauguratedYear": 1847,
     "architect": "Miquel Garriga i Roca & Josep Oriol Mestres",
-    "architecturalStyle": "Italianate Horseshoe with Sumptuous Gold Foil Stucco",
+    "architecturalStyle": "Italianate Horseshoe with Gold-Leaf Stucco",
     "capacity": "2,292 seats",
-    "historicSignificance": "Largest opera house in Europe when built; historic launchpad for Catalan vocalists Montserrat Caballé and José Carreras.",
+    "historicSignificance": "Among the largest opera houses in Europe by seating capacity when built; early career stage for Catalan singers including Montserrat Caballé and José Carreras.",
     "historicPremieres": [
-            {
-                  "title": "María del Carmen",
-                  "composer": "Enrique Granados",
-                  "premiereYear": 1898,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Enrique Granados",
-                  "details": "Granados's lyrical Catalan masterwork set in the orchards of Murcia; received royal honors from Queen Regent Maria Christina.",
-                  "commissionContext": "Premiered at the Liceu to triumphant acclaim, establishing Granados alongside Albéniz as a giant of Spanish music."
-            },
-            {
-                  "title": "Cristóbal Colón",
-                  "composer": "Leonardo Balada",
-                  "premiereYear": 1989,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Theo Alcántara",
-                  "details": "World premiere starring Catalan legends José Carreras in the title role and Montserrat Caballé as Queen Isabella I.",
-                  "commissionContext": "Commissioned by the Gran Teatre del Liceu to celebrate the historic 500th anniversary of Columbus's voyage, uniting Catalonia's two greatest living vocalists."
-            }
-      ]
+      {
+        "title": "Cristóbal Colón",
+        "composer": "Leonardo Balada",
+        "premiereYear": 1989,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Theo Alcántara",
+        "details": "World premiere featuring José Carreras in the title role and Montserrat Caballé as Queen Isabella I.",
+        "commissionContext": "Commissioned by the Gran Teatre del Liceu ahead of the 500th anniversary of Columbus's 1492 voyage."
+      }
+    ]
   },
   {
     "id": "teatro-di-san-carlo",
@@ -951,44 +916,43 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatrosancarlo.it/en/",
-    "description": "Inaugurated in 1737 by Bourbon King Charles VII, San Carlo is the oldest continuously active opera house in the world—predating La Scala by 41 years and La Fenice by 55 years.",
+    "description": "Inaugurated in 1737 under Bourbon King Charles VII (later Charles III of Spain), Teatro di San Carlo is the oldest continuously operating public opera house in Europe, predating La Scala by 41 years and La Fenice by 55 years.",
     "inauguratedYear": 1737,
     "architect": "Giovanni Antonio Medrano & Angelo Carasale",
     "architecturalStyle": "Bourbon Royal Red & Gold with Frescoed Acoustic Ceiling",
     "capacity": "1,386 seats",
-    "historicSignificance": "Oldest opera house in continuous existence; home to the Golden Age of Neapolitan opera, Rossini, and Donizetti.",
+    "historicSignificance": "Oldest continuously active opera house in Europe; central institution of 18th-century Neapolitan opera and early 19th-century bel canto works by Rossini and Donizetti.",
     "historicPremieres": [
-            {
-                  "title": "Mosè in Egitto",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1818,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gioachino Rossini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Sacred opera featuring the celebrated choral prayer 'Dal tuo stellato soglio'.",
-                  "commissionContext": "Commissioned by legendary impresario Domenico Barbaja during Rossini's celebrated tenure as music director of the Royal Neapolitan Theatres."
-            },
-            {
-                  "title": "Lucia di Lammermoor",
-                  "composer": "Gaetano Donizetti",
-                  "premiereYear": 1835,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gaetano Donizetti",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Donizetti’s Scottish Bel Canto tragedy; starred Fanny Tacchinardi Persiani in the famous Mad Scene.",
-                  "commissionContext": "Commissioned by the royal theatrical concession of San Carlo under Domenico Barbaja's successor management."
-            },
-            {
-                  "title": "Alzira",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1845,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Giuseppe Verdi",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Verdi’s opera based on Voltaire’s play, conducted by the composer.",
-                  "commissionContext": "Commissioned by the San Carlo management during Verdi's prolific 'galley years' ('anni di galera')."
-            }
-      ]
+      {
+        "title": "Mosè in Egitto",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1818,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Nicola Festa",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Azione tragico-sacra featuring the ensemble prayer 'Dal tuo stellato soglio'.",
+        "commissionContext": "Commissioned by impresario Domenico Barbaja during Rossini's tenure as music director of the Naples royal theatres."
+      },
+      {
+        "title": "Lucia di Lammermoor",
+        "composer": "Gaetano Donizetti",
+        "premiereYear": 1835,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Gaetano Donizetti",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Three-act bel canto tragedy starring Fanny Tacchinardi Persiani in the title role.",
+        "commissionContext": "Commissioned by the Teatro di San Carlo management under the royal theatrical concession."
+      },
+      {
+        "title": "Alzira",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1845,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Two-act opera based on Voltaire's play; Verdi supervised rehearsals and directed the opening performances from the keyboard.",
+        "commissionContext": "Commissioned by San Carlo management during Verdi's prolific mid-1840s period."
+      }
+    ]
   },
   {
     "id": "teatro-la-fenice",
@@ -1001,94 +965,92 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatrolafenice.it/en/",
-    "description": "The legendary \"Phoenix\" of Venice, which rose repeatedly from catastrophic fires in 1774, 1836, and 1996. Accessible by gondola along the Venetian canals; famed for sublime Bel Canto acoustics.",
+    "description": "Inaugurated in 1792 to replace the Teatro San Benedetto after the latter burned in 1774, Teatro La Fenice ('The Phoenix') was itself rebuilt following major fires in 1836 and 1996. Situated on Campo San Fantin with canal access, its auditorium is noted for its bel canto acoustics.",
     "inauguratedYear": 1792,
     "architect": "Giannantonio Selva (Rebuilt by Aldo Rossi)",
     "architecturalStyle": "Venetian Rococo & Neoclassical Pastel Gilt Boxes",
     "capacity": "1,000 seats",
-    "historicSignificance": "Birthplace of five of Giuseppe Verdi’s greatest masterworks, including Rigoletto and La Traviata.",
+    "historicSignificance": "Premiere venue for five operas by Giuseppe Verdi, including Rigoletto and La traviata, as well as major 19th-century bel canto and 20th-century works.",
     "historicPremieres": [
-            {
-                  "title": "Tancredi",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1813,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gioachino Rossini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Rossini's international breakthrough at age 20, containing the sensational hit aria 'Di tanti palpiti'.",
-                  "commissionContext": "Commissioned by Teatro La Fenice for the Carnival season; launched Rossini's pan-European celebrity."
-            },
-            {
-                  "title": "Semiramide",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1823,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gioachino Rossini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Rossini's crowning Italian Bel Canto tragic masterpiece, composed for his prima donna wife Isabella Colbran.",
-                  "commissionContext": "Rossini's final opera composed for Italy before his move to Paris; marked the summit of monumental 19th-century Bel Canto vocal architecture."
-            },
-            {
-                  "title": "I Capuleti e i Montecchi",
-                  "composer": "Vincenzo Bellini",
-                  "premiereYear": 1830,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gaetano Mares",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Bellini’s Romeo and Juliet Bel Canto masterpiece, written in 45 days.",
-                  "commissionContext": "Commissioned in emergency by La Fenice after another composer failed to deliver; composed by Bellini in only 45 days."
-            },
-            {
-                  "title": "Rigoletto",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1851,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Giuseppe Verdi",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Triumphant world premiere; Verdi kept 'La donna è mobile' top-secret until the final rehearsal.",
-                  "commissionContext": "Commissioned by the management of La Fenice; Verdi battled Austrian military censors who objected to depicting a licentious monarch and an assassination attempt."
-            },
-            {
-                  "title": "La Traviata",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1853,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gaetano Mares",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Controversial premiere starring Fanny Salvini-Donatelli as Violetta.",
-                  "commissionContext": "Commissioned by La Fenice for the Carnival season; opening night was controversial due to cast mismatches, but quickly became one of the greatest box-office triumphs in opera history."
-            },
-            {
-                  "title": "Simon Boccanegra",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1857,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Giuseppe Verdi",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Original version premiered at La Fenice on 12 March 1857.",
-                  "commissionContext": "Commissioned for La Fenice's spring 1857 season."
-            },
-            {
-                  "title": "The Rake's Progress",
-                  "composer": "Igor Stravinsky",
-                  "premiereYear": 1951,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Igor Stravinsky",
-                  "patronageType": "FESTIVAL_COMMISSION",
-                  "details": "Conducted by Igor Stravinsky, libretto by W. H. Auden and Chester Kallman, starring Elisabeth Schwarzkopf.",
-                  "commissionContext": "Commissioned by the Venice Biennale International Contemporary Music Festival; the crowning neoclassical opera of the 20th century."
-            },
-            {
-                  "title": "The Turn of the Screw",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1954,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Benjamin Britten",
-                  "patronageType": "FESTIVAL_COMMISSION",
-                  "details": "Britten's chilling chamber opera masterpiece starring Peter Pears as Peter Quint.",
-                  "commissionContext": "Commissioned by the Venice Biennale International Festival of Contemporary Music for the English Opera Group."
-            }
-      ]
+      {
+        "title": "Tancredi",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1813,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Early international success for the 20-year-old Rossini, featuring the cavatina 'Di tanti palpiti'.",
+        "commissionContext": "Commissioned by Teatro La Fenice for the 1813 Carnival season, establishing Rossini's European reputation."
+      },
+      {
+        "title": "Semiramide",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1823,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Antonio Cammerra",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Two-act opera seria written for soprano Isabella Colbran.",
+        "commissionContext": "Rossini's final opera composed for an Italian theatre prior to his move to Paris, summarizing his mature bel canto style."
+      },
+      {
+        "title": "I Capuleti e i Montecchi",
+        "composer": "Vincenzo Bellini",
+        "premiereYear": 1830,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Pietro Tonassi",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Two-act tragedy on the Romeo and Juliet subject, composed in approximately six weeks.",
+        "commissionContext": "Commissioned at short notice by La Fenice after Giovanni Pacini withdrew from the season's contract."
+      },
+      {
+        "title": "Rigoletto",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1851,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Gaetano Mares",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Three-act opera; Verdi withheld the score of 'La donna è mobile' from rehearsals until shortly before the premiere to prevent premature circulation.",
+        "commissionContext": "Commissioned by La Fenice; Verdi and librettist Francesco Maria Piave revised the setting and characters to satisfy Austrian censorship."
+      },
+      {
+        "title": "La Traviata",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1853,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Gaetano Mares",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiere with Fanny Salvini-Donatelli as Violetta; poorly received on opening night before succeeding in a revised 1854 staging at Venice's Teatro San Benedetto.",
+        "commissionContext": "Commissioned by La Fenice for the 1853 Carnival season; initial audience resistance gave way to wide repertory adoption after subsequent revisions."
+      },
+      {
+        "title": "Simon Boccanegra",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1857,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Original three-act version premiered on 12 March 1857 (later revised with Arrigo Boito for La Scala in 1881).",
+        "commissionContext": "Commissioned for La Fenice's spring 1857 season."
+      },
+      {
+        "title": "The Rake's Progress",
+        "composer": "Igor Stravinsky",
+        "premiereYear": 1951,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Igor Stravinsky",
+        "patronageType": "FESTIVAL_COMMISSION",
+        "details": "Conducted by the composer; English libretto by W. H. Auden and Chester Kallman, with Elisabeth Schwarzkopf as Anne Trulove.",
+        "commissionContext": "Commissioned through the Venice Biennale International Festival of Contemporary Music; principal neoclassical opera of Stravinsky's late tonal period."
+      },
+      {
+        "title": "The Turn of the Screw",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1954,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Benjamin Britten",
+        "patronageType": "FESTIVAL_COMMISSION",
+        "details": "Chamber opera adapted from Henry James's novella, with Peter Pears as Peter Quint.",
+        "commissionContext": "Commissioned by the Venice Biennale International Festival of Contemporary Music for the English Opera Group."
+      }
+    ]
   },
   {
     "id": "teatro-dell-opera-roma",
@@ -1101,34 +1063,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operaroma.it/en/",
-    "description": "The historic opera house of the Eternal City, opened in 1880 as the Teatro Costanzi. Famed for supreme acoustic resonance and for premiering Puccini’s Tosca and Mascagni’s Cavalleria Rusticana.",
+    "description": "Opened in 1880 as the Teatro Costanzi and later remodeled by Marcello Piacentini in the 1920s. Known for its resonant acoustics and its role in late 19th-century Italian verismo.",
     "inauguratedYear": 1880,
     "architect": "Achille Sfondrini",
     "architecturalStyle": "Neo-Renaissance Dome with Murano Crystal Chandelier",
     "capacity": "1,600 seats",
-    "historicSignificance": "Rome’s national opera house; cradle of Italian Verismo opera.",
+    "historicSignificance": "Principal opera house of Rome and early center of Italian verismo opera.",
     "historicPremieres": [
-            {
-                  "title": "Cavalleria Rusticana",
-                  "composer": "Pietro Mascagni",
-                  "premiereYear": 1890,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Leopoldo Mugnone",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Sensational overnight triumph that launched the Verismo (realism) movement in opera.",
-                  "commissionContext": "Won publisher Edoardo Sonzogno's national one-act opera competition, catapulting the unknown Mascagni to overnight world fame and launching the Verismo movement."
-            },
-            {
-                  "title": "Tosca",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1900,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Leopoldo Mugnone",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Conducted by Leopoldo Mugnone amid political tension and bomb threats in Rome.",
-                  "commissionContext": "Produced by publisher Ricordi amidst political turbulence and false bomb threats in Rome; sensational Verismo box-office success."
-            }
-      ]
+      {
+        "title": "Cavalleria Rusticana",
+        "composer": "Pietro Mascagni",
+        "premiereYear": 1890,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Leopoldo Mugnone",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "One-act opera whose immediate success inaugurated the verismo movement in Italian opera.",
+        "commissionContext": "Winner of publisher Edoardo Sonzogno's national one-act opera competition, bringing Mascagni rapid international recognition."
+      },
+      {
+        "title": "Tosca",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1900,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Leopoldo Mugnone",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Conducted by Leopoldo Mugnone during a period of political unrest and security threats in Rome.",
+        "commissionContext": "Produced by publisher Ricordi; quickly entered the international repertory despite mixed critical notices."
+      }
+    ]
   },
   {
     "id": "teatr-wielki-warsaw",
@@ -1141,28 +1103,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://teatrwielki.pl/en/",
-    "description": "One of the most monumental theatre complexes in Europe, dominating Theatre Square in Warsaw. Features an immense 1,150-square-metre stage and stands as the heart of Polish operatic culture.",
+    "description": "Inaugurated in 1833 on Theatre Square in Warsaw after designs by Antonio Corazzi and rebuilt following Second World War destruction. Houses one of the largest stages in Europe (1,150 square metres) and serves as the home of Polish National Opera.",
     "inauguratedYear": 1833,
     "architect": "Antonio Corazzi",
-    "architecturalStyle": "Neoclassical Colonnaded Monument with Quadriga",
+    "architecturalStyle": "Neoclassical Colonnaded Facade with Quadriga",
     "capacity": "1,828 seats (Moniuszko Auditorium)",
-    "historicSignificance": "National opera house of Poland; historical home of Stanisław Moniuszko’s national operas.",
+    "historicSignificance": "National opera house of Poland and primary premiere venue for Stanisław Moniuszko's Polish national operas.",
     "historicPremieres": [
-            {
-                  "title": "Halka",
-                  "composer": "Stanisław Moniuszko",
-                  "premiereYear": 1858,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Premiere of the definitive four-act version; recognized as Poland’s national opera."
-            },
-            {
-                  "title": "The Haunted Manor (Straszny Dwór)",
-                  "composer": "Stanisław Moniuszko",
-                  "premiereYear": 1865,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Patriotic masterwork premiered following the January Uprising."
-            }
-      ]
+      {
+        "title": "Halka",
+        "composer": "Stanisław Moniuszko",
+        "premiereYear": 1858,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiere of the expanded four-act version, regarded as the foundational Polish national opera."
+      },
+      {
+        "title": "The Haunted Manor (Straszny Dwór)",
+        "composer": "Stanisław Moniuszko",
+        "premiereYear": 1865,
+        "type": "WORLD_PREMIERE",
+        "details": "Four-act comic opera with patriotic themes, premiered following the 1863 January Uprising."
+      }
+    ]
   },
   {
     "id": "hungarian-state-opera",
@@ -1175,21 +1137,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.hu/en/",
-    "description": "Miklós Ybl’s Neo-Renaissance masterpiece on Andrássy Avenue in Budapest. Famed for near-perfect acoustics and its storied directorship under Gustav Mahler (1888–1891).",
+    "description": "Designed by Miklós Ybl on Andrássy Avenue in Budapest and opened in 1884. Noted for its acoustic clarity and for Gustav Mahler's tenure as music director from 1888 to 1891.",
     "inauguratedYear": 1884,
     "architect": "Miklós Ybl",
     "architecturalStyle": "Neo-Renaissance Palace with Murals by Bertalan Székely",
     "capacity": "1,261 seats",
-    "historicSignificance": "Crown jewel of Hungarian performing arts; historical proving ground for Gustav Mahler’s visionary operatic reforms.",
+    "historicSignificance": "National opera house of Hungary; site of Gustav Mahler's early artistic reforms and Béla Bartók's operatic premiere.",
     "historicPremieres": [
-            {
-                  "title": "Bluebeard’s Castle",
-                  "composer": "Béla Bartók",
-                  "premiereYear": 1918,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Bartók’s single psychological opera, conducted by Egisto Tango."
-            }
-      ]
+      {
+        "title": "Bluebeard’s Castle",
+        "composer": "Béla Bartók",
+        "premiereYear": 1918,
+        "type": "WORLD_PREMIERE",
+        "details": "Bartók's only opera, conducted by Egisto Tango."
+      }
+    ]
   },
   {
     "id": "oper-leipzig",
@@ -1202,28 +1164,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.oper-leipzig.de/en/",
-    "description": "The third oldest civic opera house in Europe (founded 1693 after Venice and Hamburg). Located on Augustusplatz facing the Gewandhaus, its pit orchestra is the world-renowned Gewandhausorchester.",
+    "description": "Oper Leipzig traces its civic opera tradition to 1693, making it the third-oldest civic opera institution in Europe after Venice and Hamburg. Located on Augustusplatz opposite the Gewandhaus in its 1960 building, the company is accompanied in the pit by the Gewandhausorchester.",
     "inauguratedYear": 1960,
     "architect": "Kunz Nierade & Kurt Hemmerling",
     "architecturalStyle": "Post-War Modernist Classical with Hand-Cut Brass Chandeliers",
     "capacity": "1,267 seats",
-    "historicSignificance": "Birthplace of Richard Wagner; 330+ years of uninterrupted operatic tradition with the Gewandhausorchester in the pit.",
+    "historicSignificance": "Opera company in the birth city of Richard Wagner, maintaining more than three centuries of civic operatic performance with the Gewandhausorchester.",
     "historicPremieres": [
-            {
-                  "title": "Genoveva",
-                  "composer": "Robert Schumann",
-                  "premiereYear": 1850,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Schumann’s only completed opera, conducted by the composer at the historic Leipzig theatre."
-            },
-            {
-                  "title": "Rise and Fall of the City of Mahagonny",
-                  "composer": "Kurt Weill",
-                  "premiereYear": 1930,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Weill & Brecht’s political satirical masterpiece; premiere caused major cultural uproar."
-            }
-      ]
+      {
+        "title": "Genoveva",
+        "composer": "Robert Schumann",
+        "premiereYear": 1850,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Stadttheater (Altes Theater, predecessor house); Schumann's only completed opera, conducted by the composer in Leipzig."
+      },
+      {
+        "title": "Rise and Fall of the City of Mahagonny",
+        "composer": "Kurt Weill",
+        "premiereYear": 1930,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Neues Theater (predecessor house); political satirical opera by Weill and Bertolt Brecht whose premiere provoked a public disturbance."
+      }
+    ]
   },
   {
     "id": "opera-philadelphia",
@@ -1236,21 +1198,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operaphila.org",
-    "description": "The \"Grand Old Lady of Locust Street\", opened in 1857 modeled directly on La Scala in Milan. It is the oldest continuously operating opera house in the United States; home to Opera Philadelphia and its renowned Festival O.",
+    "description": "Opened in 1857 on Locust Street and modeled on Teatro alla Scala in Milan, the Academy of Music is the oldest continuously operating opera house in the United States. It serves as the home of Opera Philadelphia and its annual Festival O.",
     "inauguratedYear": 1857,
     "architect": "Napoleon LeBrun & Gustavus Runge",
     "architecturalStyle": "Neoclassical Brownstone with Milanese Horseshoe Interior",
-    "capacity": "2,507 seats",
-    "historicSignificance": "Oldest active grand opera house in the United States; National Historic Landmark.",
+    "capacity": "2,509 seats",
+    "historicSignificance": "Oldest continuously operating opera house in the United States and a National Historic Landmark.",
     "historicPremieres": [
-            {
-                  "title": "Breaking the Waves",
-                  "composer": "Missy Mazzoli",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Opera Philadelphia commission; named Best New Opera by Music Critics Association of North America."
-            }
-      ]
+      {
+        "title": "Breaking the Waves",
+        "composer": "Missy Mazzoli",
+        "premiereYear": 2016,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned by Opera Philadelphia and premiered at the Perelman Theater (Kimmel Center); named Best New Opera by the Music Critics Association of North America."
+      }
+    ]
   },
   {
     "id": "washington-national-opera",
@@ -1263,21 +1225,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.kennedy-center.org/wno",
-    "description": "The resident opera company of the John F. Kennedy Center for the Performing Arts on the Potomac River. Led for 15 years by Plácido Domingo; stages major world repertory and the American Ring cycle.",
+    "description": "Washington National Opera is the resident opera company of the John F. Kennedy Center for the Performing Arts on the Potomac River, opened in 1971. Directed for 15 years by Plácido Domingo, the company performs standard international repertory alongside American productions including Der Ring des Nibelungen.",
     "inauguratedYear": 1971,
     "architect": "Edward Durell Stone",
-    "architecturalStyle": "Modernist Monumental Carrara Marble Pavilion",
-    "capacity": "2,362 seats",
-    "historicSignificance": "National opera company of the United States capital; official national memorial to President John F. Kennedy.",
+    "architecturalStyle": "Modernist Carrara Marble Pavilion",
+    "capacity": "2,347 seats",
+    "historicSignificance": "Resident opera company of the United States capital, housed within the national memorial to President John F. Kennedy.",
     "historicPremieres": [
-            {
-                  "title": "Beatrix Cenci",
-                  "composer": "Alberto Ginastera",
-                  "premiereYear": 1971,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural commission for the opening of the Kennedy Center Opera House."
-            }
-      ]
+      {
+        "title": "Beatrix Cenci",
+        "composer": "Alberto Ginastera",
+        "premiereYear": 1971,
+        "type": "WORLD_PREMIERE",
+        "details": "Inaugural commission for the opening of the Kennedy Center Opera House."
+      }
+    ]
   },
   {
     "id": "opera-colorado",
@@ -1290,21 +1252,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operacolorado.org",
-    "description": "The premier grand opera institution of the Rocky Mountain West. Performs in the state-of-the-art lyric Ellie Caulkins Opera House, built inside the historic 1908 Denver Municipal Auditorium shell at the Denver Performing Arts Complex.",
+    "description": "Opera Colorado performs in the Ellie Caulkins Opera House, opened in 2005 inside the 1908 Denver Municipal Auditorium shell at the Denver Performing Arts Complex. It serves as the principal professional opera company of the Rocky Mountain region.",
     "inauguratedYear": 2005,
     "architect": "Peter Lucking & Semple Brown Design",
     "architecturalStyle": "Contemporary Lyric Horseshoe within Historic 1908 Shell",
     "capacity": "2,225 seats",
-    "historicSignificance": "Flagship professional grand opera company of Colorado; acclaimed acoustic brilliance and custom seatback subtitles.",
+    "historicSignificance": "Principal professional opera company of Colorado, housed in a lyric auditorium equipped with individual seatback title screens.",
     "historicPremieres": [
-            {
-                  "title": "Scarlet Letter",
-                  "composer": "Lori Laitman",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Full professional grand opera world premiere commissioned by Opera Colorado."
-            }
-      ]
+      {
+        "title": "The Scarlet Letter",
+        "composer": "Lori Laitman",
+        "premiereYear": 2016,
+        "type": "WORLD_PREMIERE",
+        "details": "Full-scale opera world premiere commissioned by Opera Colorado."
+      }
+    ]
   },
   {
     "id": "minnesota-opera",
@@ -1317,28 +1279,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://mnopera.org",
-    "description": "Performing in the Ordway Music Theater in St. Paul across the Mississippi from Minneapolis. Known throughout the classical world as one of America’s most courageous and prolific commissioners of new opera.",
+    "description": "Minnesota Opera performs at the Ordway Center for the Performing Arts in St. Paul, opened in 1985 across the Mississippi River from Minneapolis. The company is noted for an active commissioning program devoted to new American operas.",
     "inauguratedYear": 1985,
     "architect": "Benjamin Thompson",
-    "architecturalStyle": "Modernist Curved Glass & Acoustic Mahagony Shell",
+    "architecturalStyle": "Modernist Curved Glass & Acoustic Mahogany Shell",
     "capacity": "1,900 seats",
-    "historicSignificance": "Pioneer of the New Works Initiative; commissioner of multiple Pulitzer Prize-winning American masterworks.",
+    "historicSignificance": "Founder of the New Works Initiative and commissioner of the Pulitzer Prize-winning opera Silent Night.",
     "historicPremieres": [
-            {
-                  "title": "Silent Night",
-                  "composer": "Kevin Puts",
-                  "premiereYear": 2011,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Based on the 1914 World War I Christmas Truce; won the 2012 Pulitzer Prize for Music."
-            },
-            {
-                  "title": "The Shining",
-                  "composer": "Paul Moravec",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Record-breaking sellout world premiere based on Stephen King’s novel."
-            }
-      ]
+      {
+        "title": "Silent Night",
+        "composer": "Kevin Puts",
+        "premiereYear": 2011,
+        "type": "WORLD_PREMIERE",
+        "details": "Based on the 1914 World War I Christmas Truce; won the 2012 Pulitzer Prize for Music."
+      },
+      {
+        "title": "The Shining",
+        "composer": "Paul Moravec",
+        "premiereYear": 2016,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere based on Stephen King's novel, performed to sold-out houses."
+      }
+    ]
   },
   {
     "id": "houston-grand-opera",
@@ -1351,28 +1313,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.houstongrandopera.org",
-    "description": "One of America’s largest opera companies, performing in the Brown Theater at Wortham Theater Center. The only opera company to have won a Tony, an Emmy, and a Grammy Award.",
+    "description": "Houston Grand Opera performs in the Brown Theater at the Wortham Theater Center, inaugurated in 1987. It is one of the largest opera companies in the United States and the only one to have received Tony, Emmy, and Grammy awards.",
     "inauguratedYear": 1987,
     "architect": "Morris Architects",
-    "architecturalStyle": "Postmodern Red Granite Theatrical Palace",
+    "architecturalStyle": "Postmodern Red Granite Theatre",
     "capacity": "2,405 seats (Brown Theater)",
-    "historicSignificance": "World-renowned for championing modern American opera; has commissioned over 75 world premieres.",
+    "historicSignificance": "Major commissioner of contemporary American opera, with more than 75 world premieres.",
     "historicPremieres": [
-            {
-                  "title": "Nixon in China",
-                  "composer": "John Adams",
-                  "premiereYear": 1987,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark American opera directed by Peter Sellars; revolutionized contemporary opera history."
-            },
-            {
-                  "title": "Florencia en el Amazonas",
-                  "composer": "Daniel Catán",
-                  "premiereYear": 1996,
-                  "type": "WORLD_PREMIERE",
-                  "details": "First Spanish-language opera commissioned by major US companies, inspired by Gabriel García Márquez."
-            }
-      ]
+      {
+        "title": "Nixon in China",
+        "composer": "John Adams",
+        "premiereYear": 1987,
+        "type": "WORLD_PREMIERE",
+        "details": "Contemporary opera directed by Peter Sellars, examining the 1972 United States presidential visit to China."
+      },
+      {
+        "title": "Florencia en el Amazonas",
+        "composer": "Daniel Catán",
+        "premiereYear": 1996,
+        "type": "WORLD_PREMIERE",
+        "details": "First Spanish-language opera commissioned by major United States opera companies, inspired by the writings of Gabriel García Márquez."
+      }
+    ]
   },
   {
     "id": "seattle-opera",
@@ -1385,21 +1347,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.seattleopera.org",
-    "description": "Renowned as the Wagnerian epicentre of North America, having mounted the complete Der Ring des Nibelungen for four decades. Performs at McCaw Hall at Seattle Center with the Seattle Symphony.",
+    "description": "Performing at Marion Oliver McCaw Hall at Seattle Center (opened 2003) alongside the Seattle Symphony, Seattle Opera has staged complete cycles of Wagner's Der Ring des Nibelungen for four decades.",
     "inauguratedYear": 2003,
     "architect": "LMN Architects",
     "architecturalStyle": "Modernist Glass Serpent Wall with Acoustic Timber",
-    "capacity": "2,967 seats",
-    "historicSignificance": "America’s premier pilgrimage house for Wagner’s Ring cycle under Speight Jenkins.",
+    "capacity": "2,900 seats",
+    "historicSignificance": "Principal North American presenter of Wagner's Der Ring des Nibelungen, developed under general director Speight Jenkins.",
     "historicPremieres": [
-            {
-                  "title": "Amelia",
-                  "composer": "Daron Hagen",
-                  "premiereYear": 2010,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Major full-scale grand opera world premiere commissioned and staged by Seattle Opera."
-            }
-      ]
+      {
+        "title": "Amelia",
+        "composer": "Daron Hagen",
+        "premiereYear": 2010,
+        "type": "WORLD_PREMIERE",
+        "details": "Full-scale opera world premiere commissioned and staged by Seattle Opera."
+      }
+    ]
   },
   {
     "id": "florida-grand-opera",
@@ -1412,12 +1374,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.fgo.org",
-    "description": "Founded in 1941 as the Greater Miami Opera, FGO is the 7th-oldest opera company in the United States. Performs in the Ziff Ballet Opera House at the Adrienne Arsht Center, designed by César Pelli.",
+    "description": "Tracing its origins to 1941 as the Opera Guild of Greater Miami (merged in 1994 with the Opera Guild of Fort Lauderdale), Florida Grand Opera is the oldest performing arts organization in Florida. Since 2006 it has performed in the Ziff Ballet Opera House at the Adrienne Arsht Center, designed by César Pelli.",
     "inauguratedYear": 2006,
     "architect": "César Pelli",
     "architecturalStyle": "Contemporary Sculptural Glass & White Granite",
     "capacity": "2,400 seats",
-    "historicSignificance": "Historic cultural anchor of South Florida; launchpad for Luciano Pavarotti’s American operatic debut in 1965 opposite Joan Sutherland."
+    "historicSignificance": "Long-standing opera institution of South Florida and host of Luciano Pavarotti's 1965 United States operatic debut opposite Joan Sutherland."
   },
   {
     "id": "pittsburgh-opera",
@@ -1430,21 +1392,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.pittsburghopera.org",
-    "description": "The 7th oldest professional opera company in the United States (founded 1939). Performs in the lavishly restored Benedum Center for the Performing Arts (originally the Stanley Theatre, 1928) in the Cultural District.",
+    "description": "Founded in 1939, Pittsburgh Opera is one of the oldest professional opera companies in the United States. It performs in the restored Benedum Center for the Performing Arts in Pittsburgh's Cultural District, originally opened in 1928 as the Stanley Theatre.",
     "inauguratedYear": 1928,
-    "architect": "Rapp & Rapp",
-    "architecturalStyle": "French Renaissance Palatial Movie Palace Restoration",
-    "capacity": "2,800 seats",
-    "historicSignificance": "Historic anchor of Pennsylvania classical performance; major training ground for American resident artists.",
+    "architect": "Hoffman & Henon",
+    "architecturalStyle": "French Renaissance Former Cinema Restoration",
+    "capacity": "2,885 seats",
+    "historicSignificance": "Regional opera company of western Pennsylvania and training institution through its resident artist program.",
     "historicPremieres": [
-            {
-                  "title": "The Summer King",
-                  "composer": "Daniel Sonenberg",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere opera on the life of legendary Negro League baseball star Josh Gibson."
-            }
-      ]
+      {
+        "title": "The Summer King",
+        "composer": "Daniel Sonenberg",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere opera on the life of Negro League baseball player Josh Gibson."
+      }
+    ]
   },
   {
     "id": "los-angeles-opera",
@@ -1457,28 +1419,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.laopera.org",
-    "description": "The fourth largest opera company in the United States, performing at the Music Center in Downtown Los Angeles. Led for years by Plácido Domingo and James Conlon; famed for cinematic, visually daring productions.",
+    "description": "Los Angeles Opera performs at the Dorothy Chandler Pavilion (opened 1964) in the Music Center of Downtown Los Angeles and ranks as the fourth-largest opera company in the United States. Under the leadership of Plácido Domingo and James Conlon, the company has emphasized large-scale stagings and collaborations with film and theatre directors.",
     "inauguratedYear": 1964,
     "architect": "Welton Becket",
     "architecturalStyle": "New Formalist Curved Quartz & Black Granite Pavilion",
-    "capacity": "3,197 seats",
-    "historicSignificance": "Premier opera company of Southern California; multiple Grammy Award-winning productions.",
+    "capacity": "3,156 seats",
+    "historicSignificance": "Principal opera company of Southern California, recipient of multiple Grammy Awards for its recordings.",
     "historicPremieres": [
-            {
-                  "title": "Grendel",
-                  "composer": "Elliot Goldenthal",
-                  "premiereYear": 2006,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Directed by Julie Taymor, starring Eric Owens in the title role."
-            },
-            {
-                  "title": "Il Postino",
-                  "composer": "Daniel Catán",
-                  "premiereYear": 2010,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Starring Plácido Domingo as poet Pablo Neruda."
-            }
-      ]
+      {
+        "title": "Grendel",
+        "composer": "Elliot Goldenthal",
+        "premiereYear": 2006,
+        "type": "WORLD_PREMIERE",
+        "details": "Directed by Julie Taymor, with Eric Owens in the title role."
+      },
+      {
+        "title": "Il Postino",
+        "composer": "Daniel Catán",
+        "premiereYear": 2010,
+        "type": "WORLD_PREMIERE",
+        "details": "Starring Plácido Domingo as the poet Pablo Neruda."
+      }
+    ]
   },
   {
     "id": "long-beach-opera",
@@ -1491,21 +1453,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.longbeachopera.org",
-    "description": "The oldest continuously operating professional opera company in Southern California (founded 1979). World-renowned for its fearless, avant-garde artistic vision, unconventional venue adaptations (parking structures, Olympic pools, ships), and cutting-edge contemporary repertoire.",
-    "inauguratedYear": 1979,
-    "architect": "Welton Becket and Associates (Long Beach Performing Arts Center)",
+    "description": "Founded in 1979, Long Beach Opera is the oldest continuously operating professional opera company in Southern California, performing at the 1978 Terrace Theater and site-specific venues across the region. Its programming focuses on twentieth- and twenty-first-century repertoire and unconventional staging locations, including parking structures, swimming pools, and ships.",
+    "inauguratedYear": 1978,
+    "architect": "Allied Architects",
     "architecturalStyle": "Modernist Coastal Performing Arts Complex with Sunken Plaza",
-    "capacity": "3,056 seats (Terrace Theater) & 825 seats (Beverly O'Neill)",
-    "historicSignificance": "Southern California's artistic vanguard; renowned for fearless site-specific productions and landmark contemporary premieres.",
+    "capacity": "3,051 seats (Terrace Theater) & 825 seats (Beverly O'Neill)",
+    "historicSignificance": "Southern California's longest-operating professional opera company, noted for site-specific productions and contemporary commissions.",
     "historicPremieres": [
-            {
-                  "title": "The Central Park Five",
-                  "composer": "Anthony Davis",
-                  "premiereYear": 2019,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned and premiered by LBO; won the 2020 Pulitzer Prize for Music."
-            }
-      ]
+      {
+        "title": "The Central Park Five",
+        "composer": "Anthony Davis",
+        "premiereYear": 2019,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned and premiered by Long Beach Opera at the Warner Grand Theatre in San Pedro, Los Angeles; awarded the 2020 Pulitzer Prize for Music."
+      }
+    ]
   },
   {
     "id": "pacific-opera-project",
@@ -1518,21 +1480,20 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.pacificoperaproject.com",
-    "description": "Founded in 2011, Pacific Opera Project is celebrated as one of the most innovative and entertaining opera disruptors in the United States. Famous for immersive, high-energy productions, retro pop-culture adaptations, and diverse community engagements across Los Angeles.",
-    "inauguratedYear": 2011,
-    "architect": "Historic Theatres of Los Angeles (Aratani Theatre / El Portal Theatre)",
+    "description": "Founded in 2011 in Los Angeles, Pacific Opera Project is an independent company staging repertory and contemporary adaptations across historic proscenium theatres and courtyard spaces, including the 1983 Aratani Theatre and the 1926 El Portal Theatre. Its productions emphasize accessible translations, chamber-scale ensembles, and community outreach.",
+    "inauguratedYear": 1983,
     "architecturalStyle": "Historic Los Angeles Proscenium & Intimate Courtyard Spaces",
     "capacity": "880 seats (Aratani) & 360 seats (El Portal)",
-    "historicSignificance": "Lauded by the LA Times and Opera News for redefining accessible opera in America; celebrated for groundbreaking cross-cultural productions.",
+    "historicSignificance": "Independent Los Angeles company noted for bilingual stagings and accessible small-scale opera productions.",
     "historicPremieres": [
-            {
-                  "title": "Madama Butterfly (Bilingual Japanese/English Premiere)",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 2019,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Groundbreaking bilingual adaptation performed with Japanese-American artists at the Aratani Theatre in Little Tokyo."
-            }
-      ]
+      {
+        "title": "Madama Butterfly (Bilingual Japanese/English Premiere)",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 2019,
+        "type": "HISTORIC_STAGING",
+        "details": "Bilingual Japanese and English adaptation co-produced with Opera in the Heights and performed at the Aratani Theatre in Little Tokyo."
+      }
+    ]
   },
   {
     "id": "dallas-opera",
@@ -1545,21 +1506,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://dallasopera.org",
-    "description": "Performing in the Margot and Bill Winspear Opera House in the Dallas Arts District. Designed by Foster + Partners with a 21st-century crimson glass drum under an expansive solar canopy.",
+    "description": "The Dallas Opera performs in the Margot and Bill Winspear Opera House in the Dallas Arts District, opened in 2009. Designed by Foster + Partners, the building encloses a crimson glass drum beneath a wide exterior solar canopy.",
     "inauguratedYear": 2009,
     "architect": "Norman Foster (Foster + Partners)",
     "architecturalStyle": "High-Tech Modernist Crimson Glass Drum with Solar Canopy",
     "capacity": "2,200 seats",
-    "historicSignificance": "Legendary historical venue where Maria Callas gave her famed 1957 Dallas concerts; host to the Hart Institute for Women Conductors.",
+    "historicSignificance": "Company associated with Maria Callas's 1957 Dallas appearances and founder of the Hart Institute for Women Conductors.",
     "historicPremieres": [
-            {
-                  "title": "Moby-Dick",
-                  "composer": "Jake Heggie",
-                  "premiereYear": 2010,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Spectacular world premiere based on Herman Melville’s novel, starring Ben Heppner and Stephen Costello."
-            }
-      ]
+      {
+        "title": "Moby-Dick",
+        "composer": "Jake Heggie",
+        "premiereYear": 2010,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere based on Herman Melville's novel, featuring Ben Heppner and Stephen Costello."
+      }
+    ]
   },
   {
     "id": "new-orleans-opera",
@@ -1572,12 +1533,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://neworleansopera.org",
-    "description": "New Orleans was the first city of opera in America, hosting regular seasons since 1796 at the Théâtre de la Rue Saint-Pierre and later the French Opera House. Today performs at the Mahalia Jackson Theater.",
+    "description": "New Orleans hosted regular opera seasons from 1796 at the Théâtre de la Rue Saint-Pierre and later the French Opera House, establishing the earliest continuous operatic tradition in the United States. The New Orleans Opera Association now performs at the Mahalia Jackson Theater, opened in 1973.",
     "inauguratedYear": 1973,
     "architect": "August Perez & Associates",
     "architecturalStyle": "Modernist Municipal Auditorium in Louis Armstrong Park",
     "capacity": "2,243 seats",
-    "historicSignificance": "America’s first opera capital; introduced grand opera to North America long before New York or Philadelphia."
+    "historicSignificance": "Earliest center of regular opera performance in North America, predating New York and Philadelphia."
   },
   {
     "id": "detroit-opera",
@@ -1590,21 +1551,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://detroitopera.org",
-    "description": "Founded by David DiChiera as Michigan Opera Theatre, now led by artistic director Yuval Sharon. Performs in the opulent 1922 Grand Circus Park theatre, pioneering experimental immersive opera.",
+    "description": "Founded by David DiChiera as Michigan Opera Theatre and later led by artistic director Yuval Sharon, Detroit Opera performs in the restored 1922 Grand Circus Park theatre. In recent seasons the company has focused on site-specific and experimental stagings.",
     "inauguratedYear": 1922,
     "architect": "C. Howard Crane",
-    "architecturalStyle": "Italian Renaissance Vaudeville Palace Restoration",
+    "architecturalStyle": "Italian Renaissance Vaudeville Theatre Restoration",
     "capacity": "2,700 seats",
-    "historicSignificance": "Midwest opera powerhouse and national pioneer of radical site-specific and accessible staging.",
+    "historicSignificance": "Major Midwest opera company noted for site-specific productions and community-accessible programming.",
     "historicPremieres": [
-            {
-                  "title": "Cyrano",
-                  "composer": "David DiChiera",
-                  "premiereYear": 2007,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Romantic grand opera composed by the company’s founder, libretto by Bernard Uzan."
-            }
-      ]
+      {
+        "title": "Cyrano",
+        "composer": "David DiChiera",
+        "premiereYear": 2007,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera composed by the company's founder, with a libretto by Bernard Uzan."
+      }
+    ]
   },
   {
     "id": "teatro-regio-torino",
@@ -1617,34 +1578,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatroregio.torino.it/en",
-    "description": "Historic royal opera theatre on Piazza Castello in Turin. Rebuilt by Carlo Mollino in 1973 with a famed acoustic ceiling of hanging stalactites; historical launchpad of Puccini’s greatest operas.",
+    "description": "Royal opera house on Piazza Castello in Turin, inaugurated in 1740 and rebuilt by Carlo Mollino in 1973 with a suspended acoustic ceiling. Historically it served as the premiere venue for Giacomo Puccini's Manon Lescaut and La Bohème.",
     "inauguratedYear": 1740,
     "architect": "Benedetto Alfieri (Rebuilt 1973 by Carlo Mollino)",
     "architecturalStyle": "Expressionist Postmodern Shell within Royal Baroque Portico",
     "capacity": "1,592 seats",
-    "historicSignificance": "Birthplace of Puccini’s La Bohème and Manon Lescaut; one of Italy’s premier recording houses.",
+    "historicSignificance": "Premiere venue for Puccini's Manon Lescaut and La Bohème and a major Italian operatic recording house.",
     "historicPremieres": [
-            {
-                  "title": "Manon Lescaut",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1893,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Alessandro Pomé",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Puccini's breakthrough international success.",
-                  "commissionContext": "Puccini's first undisputed masterwork, restoring the house's fortunes and establishing Puccini as Verdi's true heir."
-            },
-            {
-                  "title": "La Bohème",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1896,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Arturo Toscanini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Conducted by 28-year-old Arturo Toscanini, starring Cesira Ferrani and Evan Gorga.",
-                  "commissionContext": "Conducted by 28-year-old Arturo Toscanini; initially met with mixed reviews by local critics before becoming the most beloved opera in the worldwide repertoire."
-            }
-      ]
+      {
+        "title": "Manon Lescaut",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1893,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Alessandro Pomé",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Puccini's first major international success.",
+        "commissionContext": "Established Puccini's commercial and critical standing in Italy and helped restore the theatre's repertoire."
+      },
+      {
+        "title": "La Bohème",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1896,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Arturo Toscanini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Conducted by the 28-year-old Arturo Toscanini, with Cesira Ferrani and Evan Gorga.",
+        "commissionContext": "Conducted by 28-year-old Arturo Toscanini; initially received mixed reviews from Turin critics before entering the standard international repertory."
+      }
+    ]
   },
   {
     "id": "teatro-regio-parma",
@@ -1657,21 +1618,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatroregioparma.it/en/",
-    "description": "The world’s consecrated capital of the Giuseppe Verdi tradition, located in Verdi’s home province of Parma. Famed for having the most passionately demanding vocal audience (the \"loggionisti\") in Italy.",
+    "description": "Inaugurated in 1829 in Giuseppe Verdi's home province, Teatro Regio di Parma is the principal venue for the annual Festival Verdi. The theatre is noted for its vocal connoisseur audience in the upper gallery (the loggionisti).",
     "inauguratedYear": 1829,
     "architect": "Nicola Bettoli",
     "architecturalStyle": "Neoclassical Colonnade with Yellow & Gold Interior",
-    "capacity": "1,200 seats",
-    "historicSignificance": "Home of the annual Festival Verdi; international benchmark for authentic Verdi vocal interpretation.",
+    "capacity": "1,092 seats",
+    "historicSignificance": "Home of the annual Festival Verdi and a focal point of the Verdi vocal performance tradition.",
     "historicPremieres": [
-            {
-                  "title": "Zaira",
-                  "composer": "Vincenzo Bellini",
-                  "premiereYear": 1829,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural opera composed by Bellini explicitly to open the new ducal theatre."
-            }
-      ]
+      {
+        "title": "Zaira",
+        "composer": "Vincenzo Bellini",
+        "premiereYear": 1829,
+        "type": "WORLD_PREMIERE",
+        "details": "Inaugural opera composed by Bellini for the opening of the new ducal theatre."
+      }
+    ]
   },
   {
     "id": "teatro-carlo-felice",
@@ -1684,23 +1645,23 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.carlofelice.it/en/",
-    "description": "Standing on Piazza De Ferrari in Genoa. Reconstructed by Aldo Rossi after WWII with an indoor covered piazza concept; closely tied historically to Giuseppe Verdi, who wintered in Genoa.",
+    "description": "Located on Piazza De Ferrari in Genoa and opened in 1828, Teatro Carlo Felice was reconstructed after World War II by Aldo Rossi around an indoor covered-piazza design. The theatre maintained close ties to Giuseppe Verdi, who spent his winters in Genoa.",
     "inauguratedYear": 1828,
     "architect": "Carlo Barabino (Reconstructed 1991 by Aldo Rossi)",
     "architecturalStyle": "Neoclassical Doric Portico with Postmodern Amphitheatre",
     "capacity": "2,000 seats",
-    "historicSignificance": "Major North Italian opera house; winter artistic home of Giuseppe Verdi for decades.",
+    "historicSignificance": "Principal opera house of Genoa and Liguria, closely associated with Giuseppe Verdi during his winter residences in the city.",
     "historicPremieres": [
-            {
-                  "title": "Bianca e Fernando",
-                  "composer": "Vincenzo Bellini",
-                  "premiereYear": 1828,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Inaugural opera extensively recomposed by Bellini specifically for the grand opening of Genoa's Carlo Felice on 7 April 1828.",
-                  "commissionContext": "Commissioned by royal authorities to inaugurate Carlo Barabino's magnificent new theatre, starring Henriette Méric-Lalande."
-            }
-      ]
+      {
+        "title": "Bianca e Fernando",
+        "composer": "Vincenzo Bellini",
+        "premiereYear": 1828,
+        "type": "INAUGURAL_STAGING",
+        "patronageType": "ROYAL_COURT",
+        "details": "Inaugural opera substantially revised by Bellini (from his 1826 Naples opera Bianca e Gernando) for the opening of Teatro Carlo Felice on 7 April 1828.",
+        "commissionContext": "Commissioned by royal authorities to inaugurate Carlo Barabino's new theatre, starring Adelaide Tosi."
+      }
+    ]
   },
   {
     "id": "teatro-comunale-bologna",
@@ -1713,24 +1674,23 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.tcbo.it/en/",
-    "description": "Designed by Baroque theatre architect Antonio Galli da Bibiena, opened in 1763. Historic pioneer of German opera in Italy, staging the Italian premieres of Wagner’s Lohengrin, Tannhäuser, and Tristan.",
+    "description": "Designed by Antonio Galli da Bibiena and opened in 1763, Teatro Comunale di Bologna features a bell-shaped auditorium and masonry vaults. In the late 19th century it introduced several of Richard Wagner's operas to Italy, including Lohengrin, Tannhäuser, and Tristan und Isolde.",
     "inauguratedYear": 1763,
     "architect": "Antonio Galli da Bibiena",
     "architecturalStyle": "Baroque Bell-Shaped Hall with Masonry Vaults",
     "capacity": "1,034 seats",
-    "historicSignificance": "The premier Wagnerian hub of Italy; first Italian theatre to embrace modern German music drama.",
+    "historicSignificance": "First Italian opera house to stage major works by Richard Wagner, introducing German music drama to Italian audiences.",
     "historicPremieres": [
-            {
-                  "title": "Il trionfo di Clelia",
-                  "composer": "Christoph Willibald Gluck",
-                  "premiereYear": 1763,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Christoph Willibald Gluck",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Inaugural opera composed by Gluck to Pietro Metastasio's libretto, opening the new Bibiena-designed theatre on 14 May 1763.",
-                  "commissionContext": "Commissioned by the Senate of Bologna to inaugurate Antonio Galli da Bibiena's revolutionary masonry opera house."
-            }
-      ]
+      {
+        "title": "Il trionfo di Clelia",
+        "composer": "Christoph Willibald Gluck",
+        "premiereYear": 1763,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "CIVIC_STATE",
+        "details": "Inaugural opera seria by Gluck to a libretto by Pietro Metastasio, opening the Bibiena theatre on 14 May 1763.",
+        "commissionContext": "Commissioned by the Senate of Bologna to inaugurate Antonio Galli da Bibiena's masonry opera house."
+      }
+    ]
   },
   {
     "id": "teatro-massimo-palermo",
@@ -1743,12 +1703,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatromassimo.it/en/",
-    "description": "The third-largest opera house in Europe (after Paris Garnier and Vienna Staatsoper), dominating Piazza Verdi in Palermo. Famous for its monumental staircase and the inscription \"Art renews the people\".",
+    "description": "Opened in 1897 on Piazza Verdi in Palermo, Teatro Massimo is the third-largest opera house in Europe by area after the Palais Garnier in Paris and the Vienna Staatsoper. Its exterior is marked by a broad entrance staircase and the facade inscription 'Art renews the people'.",
     "inauguratedYear": 1897,
     "architect": "Giovanni Battista Filippo Basile & Ernesto Basile",
-    "architecturalStyle": "Neoclassical Corinthian Temple with Vast Bronze Cupola",
+    "architecturalStyle": "Neoclassical Corinthian Portico with Bronze Cupola",
     "capacity": "1,387 seats",
-    "historicSignificance": "The supreme operatic monument of Sicily; setting of the climax of The Godfather Part III."
+    "historicSignificance": "Largest opera house in Italy and the principal lyric theatre of Sicily; filming location for the final sequence of The Godfather Part III."
   },
   {
     "id": "teatro-donizetti",
@@ -1761,12 +1721,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatrodonizetti.it/en/",
-    "description": "Dedicated to native son Gaetano Donizetti, standing in the heart of Bergamo Lower City. Home of the international Donizetti Opera Festival, rediscovering rare Bel Canto masterworks.",
+    "description": "Inaugurated in 1791 in the lower city of Bergamo and later named after native composer Gaetano Donizetti, the theatre hosts the annual Donizetti Opera Festival. The festival focuses on critical editions and revivals of rare 19th-century bel canto works.",
     "inauguratedYear": 1791,
     "architect": "Giovanni Francesco Lucchini",
     "architecturalStyle": "Italianate Neoclassical with Gilt Frescoed Boxes",
     "capacity": "1,154 seats",
-    "historicSignificance": "Global center for Gaetano Donizetti research, period performance, and Bel Canto revival."
+    "historicSignificance": "Center for Gaetano Donizetti scholarship, critical-edition performances, and bel canto repertoire revivals."
   },
   {
     "id": "teatro-verdi-trieste",
@@ -1779,28 +1739,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatroverdi-trieste.com/en/",
-    "description": "Overlooking the Adriatic harbor in Trieste, designed by Matteo Pertsch and Giannantonio Selva. Named in Verdi’s honor on the day of the composer’s death in 1901.",
+    "description": "Opened in 1801 overlooking the Adriatic harbor in Trieste, the theatre was designed by Matteo Pertsch and Giannantonio Selva. It was renamed in honor of Giuseppe Verdi on the day of the composer's death in 1901.",
     "inauguratedYear": 1801,
     "architect": "Matteo Pertsch & Giannantonio Selva",
     "architecturalStyle": "Neoclassical Facade reminiscent of La Scala",
     "capacity": "1,300 seats",
-    "historicSignificance": "Habsburg Adriatic cultural gateway; site of two Verdi world premieres.",
+    "historicSignificance": "Principal Habsburg Adriatic opera house of the 19th century and premiere venue for two Verdi operas.",
     "historicPremieres": [
-            {
-                  "title": "Il corsaro",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1848,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Verdi’s Byron-inspired opera premiered on 25 October 1848."
-            },
-            {
-                  "title": "Stiffelio",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1850,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Verdi’s daring psychological drama on Protestant marital forgiveness."
-            }
-      ]
+      {
+        "title": "Il corsaro",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1848,
+        "type": "WORLD_PREMIERE",
+        "details": "Verdi's opera after Byron, premiered on 25 October 1848."
+      },
+      {
+        "title": "Stiffelio",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1850,
+        "type": "WORLD_PREMIERE",
+        "details": "Verdi's domestic drama centered on a Protestant pastor and marital forgiveness."
+      }
+    ]
   },
   {
     "id": "teatro-massimo-bellini",
@@ -1813,12 +1773,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatromassimobellini.it",
-    "description": "Dedicated to Bel Canto master Vincenzo Bellini in his Sicilian birthplace of Catania. Famed throughout Italy for exceptional natural acoustics in its curved red-and-gold hall.",
+    "description": "Opened in 1890 in Catania, the birthplace of Vincenzo Bellini, the theatre features a red-and-gold tiered auditorium noted for its natural acoustics. It serves as the primary opera house of eastern Sicily.",
     "inauguratedYear": 1890,
-    "architect": "Carlo Sada",
+    "architect": "Andrea Scala & Carlo Sada",
     "architecturalStyle": "Sicilian Neo-Baroque with Bellini Apotheosis Frescoes",
     "capacity": "1,200 seats",
-    "historicSignificance": "The world’s home of Vincenzo Bellini performance tradition."
+    "historicSignificance": "Principal institution dedicated to the performance tradition of Vincenzo Bellini in his native city."
   },
   {
     "id": "teatro-municipale-valli",
@@ -1831,12 +1791,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.iteatri.re.it",
-    "description": "The monumental neoclassical theatre of Reggio Emilia, renowned in operatic history as the exact venue where Luciano Pavarotti made his professional operatic debut as Rodolfo in 1961.",
+    "description": "Inaugurated in 1857, the municipal theatre of Reggio Emilia is a neoclassical civic opera house. In 1961 Luciano Pavarotti won the Concorso Internazionale here and made his professional operatic debut as Rodolfo.",
     "inauguratedYear": 1857,
     "architect": "Cesare Costa",
     "architecturalStyle": "Neoclassical Colonnade with Ionic Portico",
     "capacity": "1,150 seats",
-    "historicSignificance": "Where Luciano Pavarotti won the Concorso Internazionale and made his professional operatic debut."
+    "historicSignificance": "Site of Luciano Pavarotti's 1961 competition victory and professional operatic debut."
   },
   {
     "id": "oper-frankfurt",
@@ -1849,21 +1809,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://oper-frankfurt.de/en/",
-    "description": "Voted \"Opera House of the Year\" multiple times by international critics in Opernwelt. Celebrated for pioneering dramaturgical vision, exceptional ensemble singing, and the Frankfurter Opern- und Museumsorchester.",
+    "description": "Oper Frankfurt performs in its 1963 post-war theatre accompanied by the Frankfurter Opern- und Museumsorchester. The company has been repeatedly named Opera House of the Year by the magazine Opernwelt for its ensemble singing and dramaturgical programming.",
     "inauguratedYear": 1963,
-    "architect": "Gerhard Weber",
-    "architecturalStyle": "Post-War Modernist Glass Pavilion with Vast Foyer Murals",
+    "architect": "Otto Apel (ABB Architekten)",
+    "architecturalStyle": "Post-War Modernist Glass Pavilion with Foyer Murals",
     "capacity": "1,369 seats",
-    "historicSignificance": "One of Europe’s most critically acclaimed modern opera houses; led historically by Solti and Gielen.",
+    "historicSignificance": "Major German repertory house noted for contemporary directorial work; its past music directors include Georg Solti and Michael Gielen.",
     "historicPremieres": [
-            {
-                  "title": "Carmina Burana",
-                  "composer": "Carl Orff",
-                  "premiereYear": 1937,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Premiered at the Old Frankfurt Opera house, conducted by Bertil Wetzelsberger."
-            }
-      ]
+      {
+        "title": "Carmina Burana",
+        "composer": "Carl Orff",
+        "premiereYear": 1937,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the old Frankfurt Opernhaus (now Alte Oper, predecessor house); conducted by Bertil Wetzelsberger."
+      }
+    ]
   },
   {
     "id": "hamburgische-staatsoper",
@@ -1876,21 +1836,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.die-hamburgische-staatsoper.de/de",
-    "description": "Founded in 1678 as the first public civic opera house in Germany. Historically employed young George Frideric Handel in the violin section, and was led by Gustav Mahler as first Kapellmeister.",
+    "description": "Founded in 1678 as the first public civic opera house in Germany, the company now performs in a 1955 post-war building. Historically it employed the young George Frideric Handel in its orchestra and later engaged Gustav Mahler as first Kapellmeister.",
     "inauguratedYear": 1955,
     "architect": "Gerhard Weber (Original site 1678)",
     "architecturalStyle": "Mid-Century Modernist Proscenium with Tiered Balconies",
     "capacity": "1,690 seats",
-    "historicSignificance": "Germany’s oldest civic opera tradition; premier launchpad of Handel and Telemann operas.",
+    "historicSignificance": "Germany's oldest public opera tradition and early premiere venue for works by Handel and Georg Philipp Telemann.",
     "historicPremieres": [
-            {
-                  "title": "Almira",
-                  "composer": "George Frideric Handel",
-                  "premiereYear": 1705,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Handel’s very first opera, composed in Hamburg at age 19."
-            }
-      ]
+      {
+        "title": "Almira",
+        "composer": "George Frideric Handel",
+        "premiereYear": 1705,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Oper am Gänsemarkt (predecessor house); Handel's first opera, composed in Hamburg at age 19."
+      }
+    ]
   },
   {
     "id": "staatsoper-stuttgart",
@@ -1903,32 +1863,32 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatsoper-stuttgart.de/en/",
-    "description": "Max Littmann’s magnificent historic theatre in the Schlossgarten, one of the few German opera houses to survive World War II bombing intact. Named \"Opera House of the Year\" a record six times.",
+    "description": "Designed by Max Littmann and opened in 1912 in the Schlossgarten, the Stuttgart opera house is one of the few major German theatres to survive World War II bombing intact. Its company has been named Opera House of the Year six times by Opernwelt.",
     "inauguratedYear": 1912,
     "architect": "Max Littmann",
-    "architecturalStyle": "Neo-Classical / Jugendstil with Monumental Ionic Portico",
+    "architecturalStyle": "Neo-Classical / Jugendstil with Ionic Portico",
     "capacity": "1,404 seats",
-    "historicSignificance": "One of Europe’s most decorated opera houses for innovative stage direction and resident choral power.",
+    "historicSignificance": "German state opera house noted for directorial innovation, choral work, and major 20th-century premieres.",
     "historicPremieres": [
-            {
-                  "title": "Ariadne auf Naxos",
-                  "composer": "Richard Strauss",
-                  "premiereYear": 1912,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Richard Strauss",
-                  "details": "Original version conducted by Richard Strauss, directed by Max Reinhardt."
-            },
-            {
-                  "title": "Akhnaten",
-                  "composer": "Philip Glass",
-                  "premiereYear": 1984,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Dennis Russell Davies",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Conducted by Dennis Russell Davies, directed by Achim Freyer; concluding Glass's groundbreaking 'Portrait Trilogy' of operas.",
-                  "commissionContext": "Commissioned by the Staatsoper Stuttgart; celebrated as one of the most influential and widely performed minimalist operas in world history."
-            }
-      ]
+      {
+        "title": "Ariadne auf Naxos",
+        "composer": "Richard Strauss",
+        "premiereYear": 1912,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Richard Strauss",
+        "details": "Original version conducted by Richard Strauss and directed by Max Reinhardt."
+      },
+      {
+        "title": "Akhnaten",
+        "composer": "Philip Glass",
+        "premiereYear": 1984,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Dennis Russell Davies",
+        "patronageType": "CIVIC_STATE",
+        "details": "Conducted by Dennis Russell Davies and directed by Achim Freyer, concluding Glass's trilogy of portrait operas.",
+        "commissionContext": "Commissioned by Staatsoper Stuttgart; became one of the most widely performed minimalist operas."
+      }
+    ]
   },
   {
     "id": "deutsche-oper-berlin",
@@ -1941,34 +1901,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://deutscheoperberlin.de/en_EN/home",
-    "description": "Berlin’s largest opera house, situated in Charlottenburg. Built post-war as the cultural showcase of West Berlin, renowned for pure democratic sightlines (no sight-obscuring columns) and superb acoustics.",
+    "description": "Located in Charlottenburg and opened in 1961, Deutsche Oper Berlin is the largest opera house in Berlin. Built as West Berlin's post-war opera theatre, its auditorium eliminates sight-obstructing columns and prioritizes direct acoustics and clear sightlines.",
     "inauguratedYear": 1961,
     "architect": "Fritz Bornemann",
     "architecturalStyle": "Brutalist / Modernist Concrete Acoustic Hall",
     "capacity": "1,859 seats",
-    "historicSignificance": "West Berlin’s premier grand opera house; stage of legendary Wagner and Verdi productions with Dietrich Fischer-Dieskau.",
+    "historicSignificance": "Principal opera house of post-war West Berlin, closely associated with 20th-century premieres and baritone Dietrich Fischer-Dieskau.",
     "historicPremieres": [
-            {
-                  "title": "Der junge Lord",
-                  "composer": "Hans Werner Henze",
-                  "premiereYear": 1965,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Christoph von Dohnányi",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Comic opera satire conducted by Christoph von Dohnányi, directed by Gustav Rudolf Sellner; one of post-war Germany's most celebrated premieres.",
-                  "commissionContext": "Commissioned by the Deutsche Oper Berlin as West Berlin's cultural showcase during the height of the Cold War."
-            },
-            {
-                  "title": "Lear",
-                  "composer": "Aribert Reimann",
-                  "premiereYear": 1978,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gerd Albrecht",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Searing Shakespearean expressionist masterwork composed specifically for legendary baritone Dietrich Fischer-Dieskau.",
-                  "commissionContext": "Dietrich Fischer-Dieskau personally suggested the Shakespearean subject to Reimann; commissioned and produced by the Deutsche Oper Berlin to worldwide critical acclaim."
-            }
-      ]
+      {
+        "title": "Der junge Lord",
+        "composer": "Hans Werner Henze",
+        "premiereYear": 1965,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Christoph von Dohnányi",
+        "patronageType": "CIVIC_STATE",
+        "details": "Comic opera satire conducted by Christoph von Dohnányi and directed by Gustav Rudolf Sellner.",
+        "commissionContext": "Commissioned by Deutsche Oper Berlin during the Cold War division of the city."
+      }
+    ]
   },
   {
     "id": "theater-an-der-wien",
@@ -1981,46 +1931,36 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.theater-wien.at/en/",
-    "description": "Founded in 1801 by Mozart’s librettist Emanuel Schikaneder (the first Papageno). Ludwig van Beethoven lived in the theatre while composing his only opera, Fidelio, and his 5th and 6th symphonies.",
+    "description": "Opened in 1801 by librettist and actor-impresario Emanuel Schikaneder, Theater an der Wien stands in Vienna. Ludwig van Beethoven lived in the theatre while composing his opera Fidelio as well as his Fifth and Sixth symphonies.",
     "inauguratedYear": 1801,
     "architect": "Franz Jäger & Emanuel Schikaneder",
     "architecturalStyle": "Empire Classical Theatre with Papageno Gate Portal",
     "capacity": "1,129 seats",
-    "historicSignificance": "Birthplace of Beethoven’s Fidelio and legendary 19th-century operetta; today Vienna’s premier Stagione opera house.",
+    "historicSignificance": "Premiere venue of Beethoven's Fidelio and major 19th-century Viennese operettas; now operates as a stagione-system opera house.",
     "historicPremieres": [
-            {
-                  "title": "Die Zauberflöte (The Magic Flute)",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1791,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "SUBURBAN_POPULAR",
-                  "details": "Premiered at the Freihaustheater auf der Wieden with Emanuel Schikaneder creating the role of Papageno.",
-                  "commissionContext": "Commissioned and produced by actor-impresario Emanuel Schikaneder for his popular suburban theatre troupe. Unlike court operas, this was an entrepreneurial commercial venture for everyday Viennese citizens, blending accessible fairy-tale Singspiel comedy with profound Enlightenment Masonic allegory."
-            },
-            {
-                  "title": "Fidelio (Leonore)",
-                  "composer": "Ludwig van Beethoven",
-                  "premiereYear": 1805,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Ignaz von Seyfried",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Beethoven's only opera premiered during French military occupation of Vienna.",
-                  "commissionContext": "Commissioned by Baron Peter von Braun and Emanuel Schikaneder for Theater an der Wien; Beethoven was resident composer living inside the theatre."
-            },
-            {
-                  "title": "Die Fledermaus",
-                  "composer": "Johann Strauss II",
-                  "premiereYear": 1874,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Johann Strauss II",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "The crowning golden age Viennese operetta masterpiece.",
-                  "commissionContext": "Golden Age Viennese commercial operetta production produced by theatre director Maximilian Steiner."
-            }
-      ],
+      {
+        "title": "Fidelio (Leonore)",
+        "composer": "Ludwig van Beethoven",
+        "premiereYear": 1805,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Ignaz von Seyfried",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Beethoven's only opera, premiered during the French military occupation of Vienna.",
+        "commissionContext": "Commissioned by Baron Peter von Braun and Emanuel Schikaneder for Theater an der Wien while Beethoven was resident composer there."
+      },
+      {
+        "title": "Die Fledermaus",
+        "composer": "Johann Strauss II",
+        "premiereYear": 1874,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Johann Strauss II",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Three-act operetta that became a central work of the late 19th-century Viennese repertory.",
+        "commissionContext": "Commercial operetta production presented under theatre director Maximilian Steiner."
+      }
+    ],
     "predecessorVenue": "Freihaustheater auf der Wieden (1787–1801)",
-    "historicalLineage": "Direct artistic successor to Emanuel Schikaneder's suburban Freihaustheater auf der Wieden, where Mozart's Die Zauberflöte premiered in 1791. Impresario Schikaneder built the Theater an der Wien across the Wien River in 1801 as a grand permanent successor, where Beethoven subsequently premiered Fidelio."
+    "historicalLineage": "Successor to Emanuel Schikaneder's suburban Freihaustheater auf der Wieden, where Mozart's Die Zauberflöte premiered in 1791. Schikaneder built Theater an der Wien across the Wien River in 1801 as a permanent venue, where Beethoven later premiered Fidelio."
   },
   {
     "id": "estates-theatre-prague",
@@ -2033,34 +1973,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.narodni-divadlo.cz/en",
-    "description": "The historic jewel of Prague, standing in the Old Town since 1783. World-famous as the only surviving theatre on Earth where Wolfgang Amadeus Mozart conducted his own operatic world premieres.",
+    "description": "Opened in 1783 in Prague's Old Town, the Estates Theatre features a neoclassical turquoise-and-gold horseshoe auditorium. It is the only surviving theatre where Wolfgang Amadeus Mozart conducted premieres of his own operas.",
     "inauguratedYear": 1783,
     "architect": "Anton Haffenecker",
     "architecturalStyle": "Neoclassical Turquoise & Gold Italian Horseshoe",
     "capacity": "659 seats",
-    "historicSignificance": "Where Mozart personally conducted the world premiere of Don Giovanni and La clemenza di Tito; filming location of Miloš Forman’s Amadeus.",
+    "historicSignificance": "Venue where Mozart conducted the world premieres of Don Giovanni and La clemenza di Tito; also used as a filming location for Miloš Forman's Amadeus.",
     "historicPremieres": [
-            {
-                  "title": "Don Giovanni",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1787,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Conducted by Mozart on 29 October 1787; Prague's beloved masterpiece.",
-                  "commissionContext": "Commissioned by Italian theatre impresario Pasquale Bondini following Prague's ecstatic public reception of Figaro: 'Meine Prager verstehen mich' ('My Praguers understand me')."
-            },
-            {
-                  "title": "La clemenza di Tito",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1791,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Mozart's final opera seria, premiered for the royal coronation of Emperor Leopold II.",
-                  "commissionContext": "Commissioned by the Estates of Bohemia to celebrate the royal coronation of Emperor Leopold II as King of Bohemia."
-            }
-      ]
+      {
+        "title": "Don Giovanni",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1787,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wolfgang Amadeus Mozart",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Conducted by Mozart on 29 October 1787.",
+        "commissionContext": "Commissioned by impresario Pasquale Bondini following the favorable Prague reception of Le nozze di Figaro."
+      },
+      {
+        "title": "La clemenza di Tito",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1791,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wolfgang Amadeus Mozart",
+        "patronageType": "ROYAL_COURT",
+        "details": "Mozart's final opera seria, premiered for the coronation of Emperor Leopold II.",
+        "commissionContext": "Commissioned by the Estates of Bohemia to mark the coronation of Emperor Leopold II as King of Bohemia."
+      }
+    ]
   },
   {
     "id": "opera-national-lyon",
@@ -2073,21 +2013,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera-lyon.com/en",
-    "description": "Renowned for Jean Nouvel’s striking modern barrel-vaulted glass dome crowning the historic 1831 neoclassical facade. Named Opera Company of the Year for adventurous festival programming.",
+    "description": "Reopened in 1993 following Jean Nouvel's reconstruction, Opéra National de Lyon places a translucent barrel-vaulted glass roof above its 1831 neoclassical facade. The company is noted for international festival programming and contemporary repertory.",
     "inauguratedYear": 1993,
     "architect": "Jean Nouvel (Original 1831 by Antoine-Marie Chenavard)",
-    "architecturalStyle": "Radical Translucent Glass Barrel Vault within Neoclassical Walls",
+    "architecturalStyle": "Translucent Glass Barrel Vault within Neoclassical Walls",
     "capacity": "1,100 seats",
-    "historicSignificance": "One of the most daring and critically rewarded opera houses in France.",
+    "historicSignificance": "Major French regional opera company recognized for contemporary programming and architectural reconstruction by Jean Nouvel.",
     "historicPremieres": [
-            {
-                  "title": "Rodrigue et Chimène",
-                  "composer": "Claude Debussy",
-                  "premiereYear": 1993,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Completed by Edison Denisov; inaugurating the newly reconstructed Jean Nouvel opera house."
-            }
-      ]
+      {
+        "title": "Rodrigue et Chimène",
+        "composer": "Claude Debussy",
+        "premiereYear": 1993,
+        "type": "WORLD_PREMIERE",
+        "details": "Completed by Edison Denisov; performed to inaugurate Jean Nouvel's reconstructed opera house."
+      }
+    ]
   },
   {
     "id": "grand-theatre-bordeaux",
@@ -2100,12 +2040,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera-bordeaux.com/en",
-    "description": "Victor Louis’s 1780 Enlightenment masterpiece, with its monumental portico of 12 Corinthian columns supporting statues of the nine Muses and three goddesses. Served as the direct architectural model for Charles Garnier’s Paris Opéra.",
+    "description": "Designed by Victor Louis and inaugurated in 1780, the Grand-Théâtre de Bordeaux is fronted by a portico of 12 Corinthian columns crowned by statues of the nine Muses and three goddesses. Its interior layout and grand staircase served as a direct model for Charles Garnier's Paris Opéra.",
     "inauguratedYear": 1780,
     "architect": "Victor Louis",
-    "architecturalStyle": "Pure French Enlightenment Neoclassical with Colonnaded Peristyle",
+    "architecturalStyle": "French Enlightenment Neoclassical with Colonnaded Peristyle",
     "capacity": "1,114 seats",
-    "historicSignificance": "One of the oldest surviving wooden-framed opera houses in Europe; inspiration for the Paris Opéra Garnier."
+    "historicSignificance": "One of the oldest surviving wooden-framed opera houses in Europe and the direct architectural precedent for the Palais Garnier in Paris."
   },
   {
     "id": "opera-monte-carlo",
@@ -2118,38 +2058,38 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.mc/en",
-    "description": "Designed by Charles Garnier (architect of the Paris Opéra) overlooking the Mediterranean in Monaco. Famed for its gilded Belle Époque miniature hall, long artistic directorship under Raoul Gunsbourg, and Cecilia Bartoli.",
+    "description": "Designed by Charles Garnier and opened in 1879 overlooking the Mediterranean, the Salle Garnier houses Opéra de Monte-Carlo. The theatre is associated with Raoul Gunsbourg's long artistic directorship and, more recently, with Cecilia Bartoli.",
     "inauguratedYear": 1879,
     "architect": "Charles Garnier",
-    "architecturalStyle": "Belle Époque Oceanfront Palace with Golden Carved Loggias",
+    "architecturalStyle": "Belle Époque Oceanfront Theatre with Gilded Loggias",
     "capacity": "524 seats",
-    "historicSignificance": "Premier venue of the French Riviera; historical premiere site of 45 world premieres by Massenet and Ravel.",
+    "historicSignificance": "Principal opera venue of Monaco, site of 45 world premieres including works by Massenet and Ravel.",
     "historicPremieres": [
-            {
-                  "title": "Le jongleur de Notre-Dame",
-                  "composer": "Jules Massenet",
-                  "premiereYear": 1902,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Miracle opera world premiere starring Lucien Fugère."
-            },
-            {
-                  "title": "La rondine",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1917,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gino Marinuzzi",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Puccini's lyrical comedy featuring the immortal 'Chi il bel sogno di Doretta', starring Gilda Dalla Rizza and Tito Schipa.",
-                  "commissionContext": "Commissioned by the Carltheater in Vienna; due to WWI hostilities between Italy and Austria, the world premiere was safely relocated to neutral Monaco under Raoul Gunsbourg."
-            },
-            {
-                  "title": "L’enfant et les sortilèges",
-                  "composer": "Maurice Ravel",
-                  "premiereYear": 1925,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Choreographed by George Balanchine with libretto by Colette; conducted by Victor de Sabata."
-            }
-      ]
+      {
+        "title": "Le jongleur de Notre-Dame",
+        "composer": "Jules Massenet",
+        "premiereYear": 1902,
+        "type": "WORLD_PREMIERE",
+        "details": "Miracle opera world premiere featuring Lucien Fugère."
+      },
+      {
+        "title": "La rondine",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1917,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Gino Marinuzzi",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Puccini's lyrical comedy featuring the aria 'Chi il bel sogno di Doretta', starring Gilda Dalla Rizza and Tito Schipa.",
+        "commissionContext": "Commissioned by the Carltheater in Vienna; due to World War I hostilities between Italy and Austria, the premiere was relocated to neutral Monaco under Raoul Gunsbourg."
+      },
+      {
+        "title": "L’enfant et les sortilèges",
+        "composer": "Maurice Ravel",
+        "premiereYear": 1925,
+        "type": "WORLD_PREMIERE",
+        "details": "Choreographed by George Balanchine to a libretto by Colette, conducted by Victor de Sabata."
+      }
+    ]
   },
   {
     "id": "palau-les-arts-valencia",
@@ -2162,12 +2102,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.lesarts.com/en/home.html",
-    "description": "Santiago Calatrava’s breathtaking futuristic opera monument in the City of Arts and Sciences. Rising like a giant curved helmet 75 meters above the Turia riverbed with four separate acoustic halls.",
+    "description": "Designed by Santiago Calatrava and opened in 2005 within Valencia's City of Arts and Sciences, the Palau de les Arts Reina Sofía rises 75 meters above the former Turia riverbed. The complex contains four separate auditoriums clad in white trencadís ceramic mosaic.",
     "inauguratedYear": 2005,
     "architect": "Santiago Calatrava",
     "architecturalStyle": "Futuristic Organic Calatrava Shell with White Trencadís Mosaic",
     "capacity": "1,412 seats (Main Hall)",
-    "historicSignificance": "One of the most architecturally striking opera complexes in the world; led by Zubin Mehta and Lorin Maazel."
+    "historicSignificance": "Major 21st-century Spanish opera complex whose early musical leadership included Zubin Mehta and Lorin Maazel."
   },
   {
     "id": "royal-swedish-opera",
@@ -2180,21 +2120,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operan.se/en/",
-    "description": "Founded in 1773 by King Gustav III (the \"Opera King\"). Standing on Gustav Adolfs torg, it is the home of Swedish vocal legends Jussi Björling, Birgit Nilsson, and Nina Stemme.",
+    "description": "Founded in 1773 by King Gustav III and occupying its 1898 building on Gustav Adolfs torg in Stockholm, the Royal Swedish Opera is Sweden's national opera company. It has been closely associated with Swedish singers including Jussi Björling, Birgit Nilsson, and Nina Stemme.",
     "inauguratedYear": 1898,
     "architect": "Axel Anderberg",
     "architecturalStyle": "Neo-Classical / Neo-Baroque with Gilded Foyer",
     "capacity": "1,200 seats",
-    "historicSignificance": "Where King Gustav III was fatally shot at a masquerade ball in 1792 (the real-life inspiration for Verdi’s Un ballo in maschera).",
+    "historicSignificance": "Institution whose 18th-century predecessor was the site of King Gustav III's assassination at a 1792 masquerade ball, the historical basis for Verdi's Un ballo in maschera.",
     "historicPremieres": [
-            {
-                  "title": "Aniara",
-                  "composer": "Karl-Birger Blomdahl",
-                  "premiereYear": 1959,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Famed Swedish science-fiction space opera based on the epic poem by Nobel laureate Harry Martinson."
-            }
-      ]
+      {
+        "title": "Aniara",
+        "composer": "Karl-Birger Blomdahl",
+        "premiereYear": 1959,
+        "type": "WORLD_PREMIERE",
+        "details": "Swedish science-fiction opera based on the poem by Harry Martinson."
+      }
+    ]
   },
   {
     "id": "oslo-opera-house",
@@ -2207,21 +2147,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operaen.no/en/",
-    "description": "Snøhetta’s iconic white Carrara marble and granite iceberg rising from Oslofjord. Visitors can walk up its sloping roof directly from the water’s edge to the panoramic harbor summit.",
+    "description": "Designed by Snøhetta and opened in 2008 on the Oslofjord waterfront, the Oslo Opera House is clad in white Carrara marble and granite. Its angled roof descends to the water's edge, functioning as a public walkway to the upper terrace.",
     "inauguratedYear": 2008,
     "architect": "Snøhetta",
-    "architecturalStyle": "Deconstructivist White Marble Sloping Roof Iceberg",
+    "architecturalStyle": "Deconstructivist White Marble Sloping Roof Structure",
     "capacity": "1,364 seats (Main Auditorium)",
-    "historicSignificance": "Winner of the World Architecture Festival and Mies van der Rohe Prize; revolutionized democratic opera architecture.",
+    "historicSignificance": "Recipient of the World Architecture Festival award and the European Union Prize for Contemporary Architecture (Mies van der Rohe Prize).",
     "historicPremieres": [
-            {
-                  "title": "Jorden rundt på 80 dager",
-                  "composer": "Gisle Kverndokk",
-                  "premiereYear": 2008,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural commission for the opening of the new waterfront opera house."
-            }
-      ]
+      {
+        "title": "Jorden rundt på 80 dager",
+        "composer": "Gisle Kverndokk",
+        "premiereYear": 2010,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned for the 2008 opening of the waterfront opera house; after technical delays, its world premiere took place in May 2010."
+      }
+    ]
   },
   {
     "id": "copenhagen-opera-house",
@@ -2234,34 +2174,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://kglteater.dk/en/",
-    "description": "Henning Larsen’s dramatic waterfront opera palace on Holmen island in Copenhagen Harbour, perfectly aligned across the water with Amalienborg Palace. Features a monumental floating roof canopy and 105,000 sheets of gold leaf.",
+    "description": "Designed by Henning Larsen and inaugurated in 2005 on Holmen island in Copenhagen Harbour, the Copenhagen Opera House sits directly opposite Amalienborg Palace across the water. Its architecture is characterized by an overhanging roof canopy and an auditorium lined in maple and 105,000 sheets of gold leaf.",
     "inauguratedYear": 2005,
     "architect": "Henning Larsen",
-    "architecturalStyle": "Monumental Waterfront Canopy with Maple Acoustic Shell",
+    "architecturalStyle": "Waterfront Canopy with Maple Acoustic Shell",
     "capacity": "1,703 seats",
-    "historicSignificance": "One of the most modern and technically advanced opera houses in the world, gifted by the A.P. Møller Foundation.",
+    "historicSignificance": "Modern national opera house of Denmark, funded and gifted to the state by the A.P. Møller Foundation.",
     "historicPremieres": [
-            {
-                  "title": "The Handmaid's Tale (Tjenerindens fortælling)",
-                  "composer": "Poul Ruders",
-                  "premiereYear": 2000,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Michael Schønwandt",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Acclaimed dystopian masterpiece adapted from Margaret Atwood's novel, premiered by the Royal Danish Opera.",
-                  "commissionContext": "Commissioned by the Royal Danish Theatre; became one of the most internationally performed Scandinavian contemporary operas."
-            },
-            {
-                  "title": "Kafka's Trial (Proces)",
-                  "composer": "Poul Ruders",
-                  "premiereYear": 2005,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Thomas Søndergård",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Inaugural commission composed specifically for the opening season of the new Henning Larsen Operaen on Holmen.",
-                  "commissionContext": "Commissioned by the Royal Danish Opera to celebrate the opening of Copenhagen's new waterfront opera house."
-            }
-      ]
+      {
+        "title": "The Handmaid's Tale (Tjenerindens fortælling)",
+        "composer": "Poul Ruders",
+        "premiereYear": 2000,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Michael Schønwandt",
+        "patronageType": "CIVIC_STATE",
+        "details": "Premiered at the Royal Danish Theatre (Gamle Scene, predecessor house); dystopian opera adapted from Margaret Atwood's novel, premiered by the Royal Danish Opera.",
+        "commissionContext": "Commissioned by the Royal Danish Theatre; subsequently staged internationally."
+      },
+      {
+        "title": "Kafka's Trial (Proces Kafka)",
+        "composer": "Poul Ruders",
+        "premiereYear": 2005,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Thomas Søndergård",
+        "patronageType": "CIVIC_STATE",
+        "details": "Inaugural commission composed for the opening season of Henning Larsen's Operaen on Holmen.",
+        "commissionContext": "Commissioned by the Royal Danish Opera to mark the opening of Copenhagen's waterfront opera house."
+      }
+    ]
   },
   {
     "id": "english-national-opera",
@@ -2274,21 +2214,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.eno.org",
-    "description": "Frank Matcham’s Roman-themed theatrical extravaganza on St Martin’s Lane, crowned by a revolving globe. Renowned for performing operas sung entirely in English and championing visionary theatrical directors.",
+    "description": "Opened in 1904 to designs by Frank Matcham on St Martin's Lane, the London Coliseum is crowned by a revolving globe and serves as the home of English National Opera. The company performs its repertory entirely in English translation.",
     "inauguratedYear": 1904,
     "architect": "Frank Matcham",
-    "architecturalStyle": "Edwardian Baroque Extravaganza with Roman Chariots",
+    "architecturalStyle": "Edwardian Baroque Theatre with Roofline Chariot Sculpture",
     "capacity": "2,359 seats",
-    "historicSignificance": "Largest theatre in London’s West End; historical home of opera in English and groundbreaking accessible productions.",
+    "historicSignificance": "Largest theatre in London's West End and principal home of English-language repertory opera.",
     "historicPremieres": [
-            {
-                  "title": "The Mask of Orpheus",
-                  "composer": "Harrison Birtwistle",
-                  "premiereYear": 1986,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Monumental contemporary British opera conducted by Elgar Howarth."
-            }
-      ]
+      {
+        "title": "The Mask of Orpheus",
+        "composer": "Harrison Birtwistle",
+        "premiereYear": 1986,
+        "type": "WORLD_PREMIERE",
+        "details": "Large-scale contemporary British opera conducted by Elgar Howarth."
+      }
+    ]
   },
   {
     "id": "welsh-national-opera",
@@ -2301,21 +2241,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://wno.org.uk",
-    "description": "Performing in the iconic Wales Millennium Centre (the \"Armadillo\") in Cardiff Bay, constructed from Welsh slate, metal, and wood with Celtic poetic inscriptions on its copper-bronze dome.",
+    "description": "Welsh National Opera performs at the Wales Millennium Centre, opened in 2004 in Cardiff Bay. The building is constructed from Welsh slate, metal, and wood, with bilingual Celtic poetic inscriptions set across its copper-bronze dome.",
     "inauguratedYear": 2004,
     "architect": "Jonathan Adams (Percy Thomas Architects)",
     "architecturalStyle": "Welsh Slate, Steel & Bronze Celtic Vault with Poetic Inscriptions",
     "capacity": "1,897 seats (Donald Gordon Theatre)",
-    "historicSignificance": "Home of one of the greatest touring opera choruses in the world; Wales’s national cultural flagship.",
+    "historicSignificance": "National opera company of Wales, noted for its full-time chorus and extensive touring history.",
     "historicPremieres": [
-            {
-                  "title": "The Doctor of Myddfai",
-                  "composer": "Peter Maxwell Davies",
-                  "premiereYear": 1996,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Welsh mythological opera commissioned for the 50th anniversary of WNO."
-            }
-      ]
+      {
+        "title": "The Doctor of Myddfai",
+        "composer": "Peter Maxwell Davies",
+        "premiereYear": 1996,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the New Theatre, Cardiff (predecessor house); opera based on Welsh mythology commissioned for the 50th anniversary of Welsh National Opera."
+      }
+    ]
   },
   {
     "id": "scottish-opera",
@@ -2328,21 +2268,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.scottishopera.org.uk",
-    "description": "Scotland’s national opera company, performing in the historic Theatre Royal Glasgow (the oldest theatre in Glasgow, 1867) with a striking contemporary 2014 spiraling glass foyer.",
+    "description": "Scotland's national opera company performs in the Theatre Royal Glasgow, opened in 1867 and the city's oldest surviving theatre. A 2014 renovation added a spiraling elliptical glass foyer tower to the Victorian auditorium.",
     "inauguratedYear": 1867,
     "architect": "Charles J. Phipps (Foyer 2014 by Page\\Park)",
     "architecturalStyle": "Victorian Classic Horseshoe with Spiraling Elliptical Glass Tower",
     "capacity": "1,541 seats",
-    "historicSignificance": "National opera company of Scotland, founded in 1962 by Sir Alexander Gibson.",
+    "historicSignificance": "National opera company of Scotland, founded in 1962 by conductor Sir Alexander Gibson.",
     "historicPremieres": [
-            {
-                  "title": "Mary, Queen of Scots",
-                  "composer": "Thea Musgrave",
-                  "premiereYear": 1977,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned for the Edinburgh International Festival and Scottish Opera, conducted by the composer."
-            }
-      ]
+      {
+        "title": "Mary, Queen of Scots",
+        "composer": "Thea Musgrave",
+        "premiereYear": 1977,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned by Scottish Opera and premiered at the King's Theatre, Edinburgh (Edinburgh International Festival) before its Glasgow opening, conducted by the composer."
+      }
+    ]
   },
   {
     "id": "new-national-theatre-tokyo",
@@ -2355,21 +2295,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.nntt.jac.go.jp/english/",
-    "description": "Japan’s premier national opera house in Hatsudai, Tokyo. Features magnificent acoustic woodwork, state-of-the-art stage machinery, and an internationally acclaimed resident company staging Western grand opera.",
+    "description": "Opened in 1997 in Hatsudai, Tokyo, the New National Theatre serves as Japan's national center for opera, ballet, and drama. Its opera house features a wood-lined acoustic auditorium, multi-stage machinery, and regular productions of Western repertory alongside Japanese works.",
     "inauguratedYear": 1997,
     "architect": "Takahiko Yanagisawa",
     "architecturalStyle": "Modernist Japanese Acoustic Wood Shell",
     "capacity": "1,814 seats (Opera Palace)",
-    "historicSignificance": "Supreme temple of Western grand opera in Japan; inaugurating modern Japanese classical production.",
+    "historicSignificance": "Japan's principal state-supported venue for Western opera and contemporary Japanese operatic staging.",
     "historicPremieres": [
-            {
-                  "title": "Takeru",
-                  "composer": "Ikuma Dan",
-                  "premiereYear": 1997,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Grand inaugural opera based on Japanese mythological history opening the new national house."
-            }
-      ]
+      {
+        "title": "Takeru",
+        "composer": "Ikuma Dan",
+        "premiereYear": 1997,
+        "type": "WORLD_PREMIERE",
+        "details": "Inaugural opera based on Japanese mythology, commissioned for the opening of the theatre."
+      }
+    ]
   },
   {
     "id": "national-centre-performing-arts-beijing",
@@ -2382,21 +2322,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://en.chncpa.org",
-    "description": "Paul Andreu’s colossal titanium and glass ellipsoidal dome rising from an artificial lake west of Tiananmen Square. Guests enter via an underwater glass tunnel into a world-class opera palace.",
+    "description": "Designed by Paul Andreu and opened in 2007 west of Tiananmen Square, the National Centre for the Performing Arts is a titanium-and-glass ellipsoidal shell set within an artificial lake. Audiences enter through an underwater glass-roofed tunnel leading to the central opera house.",
     "inauguratedYear": 2007,
     "architect": "Paul Andreu",
-    "architecturalStyle": "Titanium & Ultra-Clear Glass Ellipsoid Island",
-    "capacity": "2,207 seats (Opera Hall)",
-    "historicSignificance": "China’s flagship national opera house; commissioner of major grand-scale Western and historical operas.",
+    "architecturalStyle": "Titanium & Glass Ellipsoid on Artificial Lake",
+    "capacity": "2,416 seats (Opera House)",
+    "historicSignificance": "China's national performing arts center and commissioner of large-scale Western and Chinese operas.",
     "historicPremieres": [
-            {
-                  "title": "Rickshaw Boy (Luotuo Xiangzi)",
-                  "composer": "Guo Wenjing",
-                  "premiereYear": 2014,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed modern opera based on Lao She’s classic Beijing novel, which toured major Italian opera houses."
-            }
-      ]
+      {
+        "title": "Rickshaw Boy (Luotuo Xiangzi)",
+        "composer": "Guo Wenjing",
+        "premiereYear": 2014,
+        "type": "WORLD_PREMIERE",
+        "details": "Contemporary opera based on Lao She's Beijing novel, subsequently toured to Italian opera houses."
+      }
+    ]
   },
   {
     "id": "seoul-arts-center",
@@ -2409,12 +2349,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.sac.or.kr/site/eng/home",
-    "description": "South Korea’s premier arts complex in Seocho-gu, Seoul. Its distinctive roof is inspired by the traditional Korean bamboo hat (\"gat\"); home to Korea National Opera staging grand international opera.",
+    "description": "Opened in 1993 in Seocho-gu, Seoul, the Seoul Arts Center Opera House features a circular roof profile modeled on the traditional Korean bamboo hat (gat). It serves as the primary stage for the Korea National Opera and international repertory productions.",
     "inauguratedYear": 1993,
     "architect": "Kim Seok-chul",
     "architecturalStyle": "Traditional Korean Hat (Gat) Motif with Modernist Shell",
     "capacity": "2,283 seats (Opera Theater)",
-    "historicSignificance": "The epicentre of Western classical opera in South Korea; launchpad for Korea’s world-dominating vocal stars."
+    "historicSignificance": "Principal venue for Western opera in South Korea and early career stage for many Korean singers active internationally."
   },
   {
     "id": "royal-opera-house-muscat",
@@ -2426,12 +2366,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 58.4686,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "Commissioned by Sultan Qaboos bin Said as the first opera house in the Arabian Peninsula. Built of desert Omani limestone with exquisite hand-carved teak woodwork and an adjustable acoustic proscenium.",
+    "description": "Commissioned by Sultan Qaboos bin Said and opened in 2011, the Royal Opera House Muscat was the first opera house in the Arabian Peninsula. Built in Omani limestone with carved teak woodwork, the auditorium includes an adjustable acoustic proscenium.",
     "inauguratedYear": 2011,
     "architect": "WATG (Wimberly Allison Tong & Goo)",
-    "architecturalStyle": "Contemporary Omani Islamic Palace with Inlaid Teak & Rosewood",
+    "architecturalStyle": "Contemporary Omani Limestone Theatre with Inlaid Teak & Rosewood",
     "capacity": "1,100 seats",
-    "historicSignificance": "The premier center for musical arts and Western grand opera in the Middle East; host to major international touring companies."
+    "historicSignificance": "First dedicated opera house on the Arabian Peninsula, hosting international touring opera companies and regional music."
   },
   {
     "id": "theatro-municipal-sao-paulo",
@@ -2444,24 +2384,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://theatromunicipal.org.br",
-    "description": "Built during the coffee boom of 1911, inspired by the Paris Opéra Garnier. Renowned as the historic cradle of Brazilian Modernism (site of the historic 1922 Modern Art Week).",
+    "description": "Inaugurated in 1911 during São Paulo's coffee boom, the Theatro Municipal was modeled on the Palais Garnier in Paris. In 1922 the building hosted the Semana de Arte Moderna (Modern Art Week), a pivotal event in Brazilian modernism.",
     "inauguratedYear": 1911,
     "architect": "Ramos de Azevedo",
     "architecturalStyle": "Eclectic Renaissance Baroque with Gilded Balconies & Stained Glass",
     "capacity": "1,523 seats",
-    "historicSignificance": "Brazil’s primary operatic temple; site of the 1922 Modern Art Week which launched modern Brazilian culture.",
-    "historicPremieres": [
-            {
-                  "title": "Izath",
-                  "composer": "Heitor Villa-Lobos",
-                  "premiereYear": 1958,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Edoardo de Guarnieri",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "First complete staged world premiere of Villa-Lobos's dramatic grand opera, set in Paris.",
-                  "commissionContext": "Staged by the Municipal Theatre of São Paulo under municipal cultural patronage, bringing Brazil's greatest composer's full operatic vision to the stage."
-            }
-      ]
+    "historicSignificance": "Principal opera house of São Paulo and site of the 1922 Modern Art Week that inaugurated Brazilian modernism."
   },
   {
     "id": "palacio-bellas-artes-mexico",
@@ -2474,24 +2402,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://palacio.inba.gob.mx",
-    "description": "The supreme cultural cathedral of Mexico, featuring an Art Nouveau exterior of Carrara marble and a dazzling Art Deco interior crowned by a Tiffany stained-glass stage curtain depicting the volcanoes Popocatépetl and Iztaccíhuatl.",
+    "description": "Inaugurated in 1934 in Mexico City, the Palacio de Bellas Artes combines a Carrara marble Art Nouveau exterior with an Art Deco interior. Its stage features a folding Tiffany stained-glass curtain depicting the volcanoes Popocatépetl and Iztaccíhuatl.",
     "inauguratedYear": 1934,
     "architect": "Adamo Boari & Federico Mariscal",
     "architecturalStyle": "Art Nouveau Exterior & Art Deco Interior with Tiffany Glass",
     "capacity": "1,396 seats",
-    "historicSignificance": "National opera house of Mexico; where Maria Callas famously sang her legendary high E-flats in Aida in 1950.",
+    "historicSignificance": "National opera house of Mexico; venue of Maria Callas's 1950 performances of Aida.",
     "historicPremieres": [
-            {
-                  "title": "La hija de Rappaccini",
-                  "composer": "Daniel Catán",
-                  "premiereYear": 1991,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Eduardo Diazmuñoz",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "World premiere of Mexico's most internationally celebrated contemporary opera, with libretto by Juan Tovar based on the play by Nobel laureate Octavio Paz.",
-                  "commissionContext": "Commissioned and produced by the Instituto Nacional de Bellas Artes (INBA); launched Daniel Catán's historic international career."
-            }
-      ]
+      {
+        "title": "La hija de Rappaccini",
+        "composer": "Daniel Catán",
+        "premiereYear": 1991,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Eduardo Diazmuñoz",
+        "patronageType": "CIVIC_STATE",
+        "details": "Opera with a libretto by Juan Tovar based on the play by Octavio Paz.",
+        "commissionContext": "Commissioned and produced by the Instituto Nacional de Bellas Artes (INBA)."
+      }
+    ]
   },
   {
     "id": "teatro-municipal-santiago",
@@ -2504,12 +2432,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://municipal.cl",
-    "description": "The oldest and most prestigious cultural center in Chile, standing in downtown Santiago since 1857. Designed by French architect François Brunet de Baines; home to the Philharmonic Orchestra of Santiago.",
+    "description": "Opened in 1857 in central Santiago to designs by French architect François Brunet de Baines, the Teatro Municipal is the oldest continuously operating lyric theatre in Chile. It is home to the Philharmonic Orchestra of Santiago.",
     "inauguratedYear": 1857,
     "architect": "François Brunet de Baines & Lucien Hénault",
     "architecturalStyle": "French Neoclassical Horseshoe & Crystal Chandelier",
     "capacity": "1,480 seats",
-    "historicSignificance": "Oldest cultural stage of the South American Pacific; national monument of Chile."
+    "historicSignificance": "Oldest major lyric stage on the South American Pacific coast and a national monument of Chile."
   },
   {
     "id": "central-city-opera",
@@ -2523,22 +2451,22 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://centralcityopera.org",
-    "description": "The fifth-oldest professional opera company in the United States, performing in an intimate 550-seat stone jewel box built in 1878 by Welsh and Cornish gold miners. Renowned worldwide for extraordinary acoustic intimacy.",
+    "description": "Built in 1878 by Welsh and Cornish gold miners in the Colorado Rockies, the 550-seat stone theatre serves as the home of Central City Opera, founded in 1932. The auditorium features a trompe-l'œil ceiling and close acoustic proximity between stage and audience.",
     "inauguratedYear": 1878,
     "architect": "Robert S. Roeschlaub",
-    "architecturalStyle": "Victorian Stone Jewel Box with Trompe-l’œil Ceiling",
+    "architecturalStyle": "Victorian Stone Theatre with Trompe-l’œil Ceiling",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "capacity": "550 seats",
-    "historicSignificance": "America’s 5th-oldest opera company (founded 1932); site of the world premiere of Douglas Moore’s The Ballad of Baby Doe (1956).",
+    "historicSignificance": "The fifth-oldest professional opera company in the United States; hosted the 1956 world premiere of Douglas Moore’s The Ballad of Baby Doe.",
     "historicPremieres": [
-            {
-                  "title": "The Ballad of Baby Doe",
-                  "composer": "Douglas Moore",
-                  "premiereYear": 1956,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Beloved American folk opera commissioned by Central City Opera, telling the Colorado silver boom true story of Horace Tabor and Baby Doe."
-            }
-      ]
+      {
+        "title": "The Ballad of Baby Doe",
+        "composer": "Douglas Moore",
+        "premiereYear": 1956,
+        "type": "WORLD_PREMIERE",
+        "details": "American folk opera commissioned by Central City Opera, based on the Colorado silver-mining history of Horace Tabor and Baby Doe."
+      }
+    ]
   },
   {
     "id": "wheeler-opera-house",
@@ -2552,22 +2480,13 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "REGIONAL_HOUSE",
     "seasonalOnly": false,
     "websiteUrl": "https://wheeleroperahouse.com",
-    "description": "Built during Aspen’s silver boom in 1889 by Jerome B. Wheeler, designed by Willis A. Barnes in peachblow sandstone Romanesque Revival style. An authentic year-round opera house hosting opera, concerts, films, and theatrical productions, and serving as the summer home of the Aspen Opera Theater and VocalARTS program co-directed by Renée Fleming and Patrick Summers.",
+    "description": "Built in 1889 during Aspen's silver boom by Jerome B. Wheeler and designed by Willoughby J. Edbrooke, this Romanesque Revival theatre is constructed of local peachblow sandstone. Operating year-round for opera, concerts, film, and theatre, it serves as the summer home of the Aspen Opera Theater and VocalARTS program.",
     "inauguratedYear": 1889,
-    "architect": "Willis A. Barnes",
-    "architecturalStyle": "Romanesque Revival Peachblow Sandstone Gem",
+    "architect": "W. J. Edbrooke",
+    "architecturalStyle": "Romanesque Revival Peachblow Sandstone Theatre",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "capacity": "503 seats",
-    "historicSignificance": "Historic 1889 mountain opera house; year-round civic and performing arts anchor of Aspen, Colorado.",
-    "historicPremieres": [
-            {
-                  "title": "The King and the Duke",
-                  "composer": "Jack Gottlieb",
-                  "premiereYear": 1968,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Aspen Music Festival opera commission based on Mark Twain’s Adventures of Huckleberry Finn."
-            }
-      ]
+    "historicSignificance": "1889 silver-boom opera house serving as Aspen's year-round civic performing arts venue."
   },
   {
     "id": "leadville-tabor-opera",
@@ -2581,14 +2500,13 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": false,
     "websiteUrl": "https://taboroperahouse.org",
-    "description": "Built in 1879 by silver-mining tycoon Horace Tabor in just 100 days, this National Historic Landmark was once considered the finest theatre between St. Louis and San Francisco. At its peak it hosted major touring opera companies and the leading performers of the era. Tabor himself is the tragic romantic subject of Douglas Moore's opera The Ballad of Baby Doe, premiered at nearby Central City Opera in 1956.",
+    "description": "Constructed in 1879 by silver-mining entrepreneur Horace Tabor in 100 days, this Victorian Italianate brick theatre hosted major touring opera companies and dramatic troupes during Leadville's mining boom. Tabor's life later inspired Douglas Moore's opera The Ballad of Baby Doe, premiered at nearby Central City Opera in 1956.",
     "inauguratedYear": 1879,
-    "architect": "Unknown (construction supervised by Horace Tabor)",
     "architecturalStyle": "Victorian Italianate Brick with Ornate Pressed-Metal Facade",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "buildingEra": "19TH_CENTURY",
-    "capacity": "880 seats (historic)",
-    "historicSignificance": "National Historic Landmark; the finest frontier opera house of the Colorado silver boom; Horace Tabor's personal monument to cultural ambition in the Rocky Mountains."
+    "capacity": "650 seats (modern); 880 seats (historic)",
+    "historicSignificance": "Contributing property in the Leadville National Historic Landmark District and major surviving nineteenth-century mining-boom theatre of the Colorado Rockies."
   },
   {
     "id": "pipers-opera-house-virginia-city",
@@ -2602,14 +2520,13 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": false,
     "websiteUrl": "https://www.pipersoperahouse.com",
-    "description": "Built in Virginia City during the Comstock Lode silver boom — the largest silver discovery in United States history — Piper's Opera House (current building 1885) was a premier cultural institution of the frontier American West. The house attracted celebrated touring opera companies and artists of the era. Today it operates as a historic venue for concerts and public tours.",
+    "description": "Opened in its current building in 1885 during the Comstock Lode silver boom in Virginia City, Piper's Opera House hosted touring opera companies and concert performers of the late nineteenth-century American West. The wood-frame auditorium remains open as a historic venue for concerts and public tours.",
     "inauguratedYear": 1885,
-    "architect": "John Piper",
     "architecturalStyle": "Victorian Wood-Frame Theatre with Ornate Interior Balconies",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "buildingEra": "19TH_CENTURY",
-    "capacity": "800 seats (historic)",
-    "historicSignificance": "The preeminent opera house of the Comstock Lode era; one of the most historically significant surviving frontier opera houses in the American West."
+    "capacity": "300 seats (modern); c. 900 seats (historic)",
+    "historicSignificance": "Surviving nineteenth-century Comstock Lode theatre reflecting the touring opera circuit of the American West."
   },
   {
     "id": "homestake-opera-house",
@@ -2623,14 +2540,14 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": false,
     "websiteUrl": "https://homestakeoperahouse.org",
-    "description": "Built in 1914 by Phoebe Apperson Hearst and the Homestake Mining Company — operators of the largest and deepest gold mine in North America — as a cultural gift to the mining community of Lead, South Dakota. The building featured a 1,000-seat theatre, library, and bowling alley. Currently undergoing active restoration as a performing arts venue.",
+    "description": "Built in 1914 by Phoebe Apperson Hearst and the Homestake Mining Company for the gold-mining community of Lead, South Dakota, the complex originally housed a 1,000-seat theatre, library, and recreational facilities. Designed in Mission Revival style, the building is undergoing restoration as a performing arts venue.",
     "inauguratedYear": 1914,
-    "architect": "Hearst / Homestake Mining Company",
+    "architect": "Shattuck & Hussey",
     "architecturalStyle": "Mission Revival Civic Auditorium",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "buildingEra": "20TH_CENTURY",
     "capacity": "1,000 seats (historic)",
-    "historicSignificance": "Built by Phoebe Hearst as a philanthropic cultural center for the Homestake gold mine community; currently under restoration."
+    "historicSignificance": "Early twentieth-century company-sponsored civic theatre built by Phoebe Hearst for the Homestake mining community."
   },
   {
     "id": "her-majestys-theatre-ballarat",
@@ -2644,14 +2561,14 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": false,
     "websiteUrl": "https://www.hermaj.com/",
-    "description": "One of Australia's oldest continuously operating theatres, built during the Victorian gold rush that transformed Ballarat from a mining camp into a prosperous city. Throughout the 19th century the theatre hosted major international touring opera companies. A rare living monument to the cultural aspirations of the gold rush era.",
+    "description": "Opened in 1875 during the Victorian gold rush in Ballarat, Her Majesty's Theatre is one of Australia's oldest continuously operating theatres. Throughout the nineteenth century, its stage hosted international touring opera companies alongside dramatic and musical productions.",
     "inauguratedYear": 1875,
-    "architect": "Unknown (extensively restored)",
+    "architect": "George Browne (1875); William Pitt Jr. (1898 remodel)",
     "architecturalStyle": "Victorian Civic Theatre with Classical Facade",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "buildingEra": "19TH_CENTURY",
     "capacity": "900 seats (approximate)",
-    "historicSignificance": "One of the oldest continuously operating theatres in Australia; testament to the cultural aspirations of the Victorian gold rush era."
+    "historicSignificance": "Nineteenth-century gold-rush civic theatre and one of Australia's oldest continuously operating performance venues."
   },
   {
     "id": "port-elizabeth-opera-house",
@@ -2665,14 +2582,14 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": false,
     "websiteUrl": "https://www.artscape.co.za",
-    "description": "Opened in 1892, the oldest operating theatre in Africa. Built during the era of colonial prosperity in the Cape Colony, it is a rare surviving Victorian-era theatre designated as a South African National Monument. Throughout its history it has hosted opera, classical music, and dramatic productions.",
+    "description": "Inaugurated in 1892 in the Cape Colony, the Port Elizabeth Opera House is the oldest operating theatre in Africa. Designated a South African National Monument, it has staged opera, classical music, and spoken drama since the late nineteenth century.",
     "inauguratedYear": 1892,
-    "architect": "Unknown (Victorian era)",
-    "architecturalStyle": "Victorian Colonial Theatre",
+    "architect": "George William Smith",
+    "architecturalStyle": "Victorian Colonial Neoclassical Theatre",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "buildingEra": "19TH_CENTURY",
-    "capacity": "550 seats (approximate)",
-    "historicSignificance": "Oldest operating theatre in Africa; South African National Monument."
+    "capacity": "598 seats (Main Stage)",
+    "historicSignificance": "Oldest operating theatre in Africa and a designated South African National Monument."
   },
   {
     "id": "santa-fe-opera",
@@ -2686,28 +2603,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.santafeopera.org",
-    "description": "Iconic open-air theatre set against the Jemez and Sangre de Cristo Mountains in the high New Mexico desert. Famous for summer tailgating, stunning sunsets, and regular world premieres.",
-    "inauguratedYear": 1957,
+    "description": "Founded in 1957 by John Crosby on a site framed by the Jemez and Sangre de Cristo Mountains in northern New Mexico, the festival now performs in the open-air Crosby Theatre, inaugurated in 1998 as the third theatre on the site (replacing structures from 1957 and 1968). The pavilion hosts an annual summer festival featuring standard repertory alongside regular world premieres.",
+    "inauguratedYear": 1998,
     "architect": "Polshek Partnership (James Stewart Polshek)",
-    "architecturalStyle": "Open-Air Sculptural Sweeping Canopy Pavilion",
+    "architecturalStyle": "Open-Air Sculptural Canopy Pavilion",
     "capacity": "2,126 seats",
-    "historicSignificance": "One of the world’s most celebrated summer opera festivals; pioneer of American and Richard Strauss premieres.",
+    "historicSignificance": "Major American summer opera festival known for commissioning new American operas and presenting North American premieres of works by Richard Strauss.",
     "historicPremieres": [
-            {
-                  "title": "Madame Mao",
-                  "composer": "Bright Sheng",
-                  "premiereYear": 2003,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Critically acclaimed commission exploring Jiang Qing and the Cultural Revolution."
-            },
-            {
-                  "title": "The (R)evolution of Steve Jobs",
-                  "composer": "Mason Bates",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Grammy Award-winning world premiere opera on the life and philosophy of Apple co-founder Steve Jobs."
-            }
-      ]
+      {
+        "title": "Madame Mao",
+        "composer": "Bright Sheng",
+        "premiereYear": 2003,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned opera examining the life of Jiang Qing and the Chinese Cultural Revolution."
+      },
+      {
+        "title": "The (R)evolution of Steve Jobs",
+        "composer": "Mason Bates",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera on the career and personal life of Apple co-founder Steve Jobs; its premiere recording won a Grammy Award."
+      }
+    ]
   },
   {
     "id": "chautauqua-opera",
@@ -2721,12 +2638,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.chq.org/opera",
-    "description": "Founded in 1929 at the Chautauqua Institution, it is the fourth-oldest continuously producing professional opera company in the United States. Operates in Norton Memorial Hall (1929 Art Deco jewel) and the historic Amphitheater.",
+    "description": "Established in 1929 at the Chautauqua Institution in western New York. Productions are staged in Norton Memorial Hall, a 1929 reinforced-concrete Art Deco auditorium, and the institution's open-air Amphitheater.",
     "inauguratedYear": 1929,
     "architect": "Otis F. Johnson",
-    "architecturalStyle": "Monolithic Art Deco Reinforced Concrete Acoustic Hall",
+    "architecturalStyle": "Art Deco Reinforced Concrete Acoustic Hall",
     "capacity": "1,365 seats (Norton Hall)",
-    "historicSignificance": "America’s fourth-oldest professional opera company; historic pioneer of summer lyric training and English-language productions."
+    "historicSignificance": "The fourth-oldest continuously producing professional opera company in the United States, noted for English-language stagings and its summer vocal training program."
   },
   {
     "id": "tanglewood-music-center",
@@ -2741,12 +2658,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.bso.org/tanglewood",
     "summerOrchestralResidency": "Boston Symphony Orchestra (Summer Home since 1937)",
-    "description": "The famed summer home of the Boston Symphony Orchestra in the Berkshire Hills since 1937. Anchored by the Serge Koussevitzky Music Shed (5,121 pavilion seats plus extensive lawn) and Seiji Ozawa Hall (1,200 seats), hosting monumental orchestral concerts, operas in concert, and the Tanglewood Music Center fellows.",
+    "description": "Summer residence of the Boston Symphony Orchestra in the Berkshire Hills since 1937. Its principal venues are the 5,121-seat Serge Koussevitzky Music Shed (opened in 1938, with surrounding lawn seating) and the 1,200-seat Seiji Ozawa Hall, hosting orchestral concerts, concert operas, and Tanglewood Music Center fellows.",
     "inauguratedYear": 1938,
-    "architect": "Eliel Saarinen (Shed 1938) & William Rawn (Ozawa Hall 1994)",
+    "architect": "Eliel Saarinen / Joseph Franz (Shed 1938) & William Rawn (Ozawa Hall 1994)",
     "architecturalStyle": "Acoustic Steel Fan-Vaulted Open Pavilion & Timber Hall",
     "capacity": "5,121 Pavilion (plus ~15,000 Lawn) / 1,200 (Ozawa Hall)",
-    "historicSignificance": "Site of the historic American premiere of Britten’s Peter Grimes (1946) under Leonard Bernstein; premier summer training ground for vocal masters."
+    "historicSignificance": "Site of the 1946 American premiere of Benjamin Britten’s Peter Grimes, conducted by Leonard Bernstein, and a major American summer training centre for vocalists and instrumentalists."
   },
   {
     "id": "wolf-trap-opera",
@@ -2761,21 +2678,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.wolftrap.org/opera",
     "summerOrchestralResidency": "National Symphony Orchestra (Filene Center Summer Home since 1971)",
-    "description": "The only National Park for the Performing Arts in the United States. Wolf Trap Opera is one of America’s premier young artist resident companies, staging rare and grand opera at the Filene Center (7,023 total: 3,802 covered pavilion + 3,221 lawn) and historic 18th-century Barns (382 seats).",
-    "inauguratedYear": 1971,
-    "architect": "MacFadyen & DeVido (Filene Center) / Historic 1720s Barns",
-    "architecturalStyle": "Cathedral Douglas Fir Wood Amphitheatre & Restored German Barns",
-    "capacity": "7,023 total (3,802 pavilion + 3,221 lawn) / 382 (The Barns)",
-    "historicSignificance": "America’s official National Park for the Performing Arts; elite national proving ground for top-tier vocal artists.",
-    "historicPremieres": [
-            {
-                  "title": "Ghost Café",
-                  "composer": "Various / Commissioned",
-                  "premiereYear": 2021,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned multi-part contemporary vocal chamber opera for national broadcast."
-            }
-      ]
+    "description": "Located in Vienna, Virginia, within the only United States National Park dedicated to the performing arts, Wolf Trap Opera (established in 1971) stages productions at the 7,028-capacity Filene Center (originally opened in 1971, destroyed by fire in 1982, and reopened in 1984 with ~3,800 covered pavilion seats and ~3,200 lawn spaces) and the 382-seat Barns (opened in 1981 using two restored 18th-century barns).",
+    "inauguratedYear": 1984,
+    "architect": "MacFadyen & DeVido (Filene Center) / Restored 18th-Century Barns",
+    "architecturalStyle": "Douglas Fir Timber Amphitheatre & Restored German Barns",
+    "capacity": "7,028 total (~3,800 pavilion + ~3,200 lawn) / 382 (The Barns)",
+    "historicSignificance": "Established in 1971 as a national summer residency and training company for emerging American opera singers."
   },
   {
     "id": "spoleto-festival-usa",
@@ -2789,21 +2697,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://spoletousa.org",
-    "description": "Founded in 1977 by Pulitzer Prize-winning composer Gian Carlo Menotti as the American counterpart to the Festival dei Due Mondi in Spoleto, Italy. Famed for staging daring, overlooked, and world premiere operas in historic Charleston.",
+    "description": "Founded in 1977 by Pulitzer Prize-winning composer Gian Carlo Menotti as the American counterpart to the Festival dei Due Mondi in Spoleto, Italy. The festival stages rarely performed works and newly commissioned operas in historic and civic theatres across Charleston, including the Gaillard Center (renovated in 2015) and the Dock Street Theatre (originally opened in 1736 and reconstructed in 1937).",
     "inauguratedYear": 1977,
     "architect": "David M. Schwarz (Gaillard 2015) / Historic 1736 Dock Street",
     "architecturalStyle": "Neoclassical Horseshoe & America’s First Historic Theatre",
     "capacity": "1,800 seats (Gaillard) / 463 seats (Dock Street)",
-    "historicSignificance": "America’s premier comprehensive international arts festival; historic champion of rare operatic masterworks.",
+    "historicSignificance": "Comprehensive international summer arts festival in the southeastern United States, noted for commissioning contemporary operas and reviving neglected repertory.",
     "historicPremieres": [
-            {
-                  "title": "Omar",
-                  "composer": "Rhiannon Giddens & Michael Abels",
-                  "premiereYear": 2022,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Pulitzer Prize-winning opera based on the 1831 autobiography of enslaved Muslim scholar Omar ibn Said."
-            }
-      ]
+      {
+        "title": "Omar",
+        "composer": "Rhiannon Giddens & Michael Abels",
+        "premiereYear": 2022,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Sottile Theatre during Spoleto Festival USA; Pulitzer Prize-winning opera based on the 1831 autobiography of the enslaved Muslim scholar Omar ibn Said."
+      }
+    ]
   },
   {
     "id": "glimmerglass-festival",
@@ -2817,21 +2725,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://glimmerglass.org",
-    "description": "Nestled on the shores of Otsego Lake in upstate New York. Its open-sided barn pavilion lets summer breezes through while offering pristine acoustic clarity; famed for inventive American productions and young artist training.",
+    "description": "Founded in 1975 and performing since 1987 in the Alice Busch Opera Theater on the shores of Otsego Lake near Cooperstown, New York, the festival operates in an open-sided barn pavilion designed for natural ventilation and acoustic clarity, alongside a young-artist training program.",
     "inauguratedYear": 1987,
     "architect": "Hugh Hardy",
     "architecturalStyle": "Lakeside Open-Sided Barn Pavilion",
     "capacity": "914 seats",
-    "historicSignificance": "Celebrated American summer proving ground for major international opera stars and creative American premieres.",
-    "historicPremieres": [
-            {
-                  "title": "The Gilded Cage",
-                  "composer": "Various",
-                  "premiereYear": 2015,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Critically acclaimed festival staging directed by Francesca Zambello."
-            }
-      ]
+    "historicSignificance": "American summer opera festival known for new productions, contemporary commissions, and developing young singers."
   },
   {
     "id": "sarasota-opera",
@@ -2844,12 +2743,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.sarasotaopera.org",
-    "description": "Renowned throughout the operatic world as the only opera company on Earth to have performed every single work of Giuseppe Verdi—all 28 operas, all alternate versions, his Requiem, and complete choral music.",
+    "description": "Performing in the 1926 Mediterranean Revival Sarasota Opera House, Sarasota Opera is a regional professional company in Florida. Between 1989 and 2016, it staged all 28 operas by Giuseppe Verdi—including alternate versions—alongside his Requiem and complete choral music.",
     "inauguratedYear": 1926,
     "architect": "Roy A. Benjamin (Restored 2008 by Westlake Reed Leskosky)",
     "architecturalStyle": "Mediterranean Revival Theatre & Historic Verdi Memorial Theatre",
     "capacity": "1,119 seats",
-    "historicSignificance": "Home of the historic 28-year Verdi Cycle (1989–2016), an unprecedented achievement in world operatic history."
+    "historicSignificance": "Completed a 28-year Verdi Cycle (1989–2016) encompassing the composer's complete operatic and choral output."
   },
   {
     "id": "opera-theatre-saint-louis",
@@ -2864,28 +2763,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.opera-stl.org",
     "summerOrchestralResidency": "St. Louis Symphony Orchestra (Annual Festival Pit Residency)",
-    "description": "Performing in the intimate thrust-stage Loretto-Hilton Center. Nationally famous for singing all operas in English with projected text, accompanied by members of the St. Louis Symphony Orchestra.",
-    "inauguratedYear": 1976,
+    "description": "Founded in 1976, the company performs in the thrust-stage Loretto-Hilton Center (opened in 1966), accompanied by members of the St. Louis Symphony Orchestra. All productions are sung in English with projected titles.",
+    "inauguratedYear": 1966,
     "architect": "Murphy and Mackey",
     "architecturalStyle": "Modernist Thrust Amphitheatre with Zero Proscenium Separation",
     "capacity": "987 seats",
-    "historicSignificance": "National leader in fostering young American singers and premiering groundbreaking contemporary operas.",
+    "historicSignificance": "American summer company noted for developing young domestic singers and commissioning contemporary operas in English.",
     "historicPremieres": [
-            {
-                  "title": "Champion",
-                  "composer": "Terence Blanchard",
-                  "premiereYear": 2013,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere \"opera in jazz\" on the tragic life of boxer Emile Griffith."
-            },
-            {
-                  "title": "Fire Shut Up in My Bones",
-                  "composer": "Terence Blanchard",
-                  "premiereYear": 2019,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere; later chosen to reopen the Metropolitan Opera in 2021."
-            }
-      ]
+      {
+        "title": "Champion",
+        "composer": "Terence Blanchard",
+        "premiereYear": 2013,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiere of an opera incorporating jazz idioms, based on the life of boxer Emile Griffith."
+      },
+      {
+        "title": "Fire Shut Up in My Bones",
+        "composer": "Terence Blanchard",
+        "premiereYear": 2019,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned world premiere; subsequently chosen to open the Metropolitan Opera's 2021 season."
+      }
+    ]
   },
   {
     "id": "des-moines-metro-opera",
@@ -2899,21 +2798,20 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://desmoinesmetroopera.org/",
-    "description": "Founded in 1973 by Robert L. Larsen, this acclaimed summer festival stages grand-scale productions in an intimate 467-seat blank-thrust theatre where no audience member is more than 15 rows from the stage.",
-    "inauguratedYear": 1973,
-    "architect": "Simpson College Campus Architecture",
+    "description": "Founded in 1973 by Robert L. Larsen, this summer festival performs in the 467-seat thrust-stage Pote Theater inside Simpson College's Blank Performing Arts Center (opened in 1970) in Indianola, Iowa, where no audience member sits more than 15 rows from the stage.",
+    "inauguratedYear": 1970,
     "architecturalStyle": "Intimate Thrust Stage Amphitheatre",
     "capacity": "467 seats",
-    "historicSignificance": "One of the Midwest’s premier summer opera destinations; national reputation for high-octane casting.",
+    "historicSignificance": "Midwestern summer opera festival known for staging large-scale repertory in an intimate thrust auditorium.",
     "historicPremieres": [
-            {
-                  "title": "A Thousand Acres",
-                  "composer": "Kristin Kuster",
-                  "premiereYear": 2022,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned world premiere based on Jane Smiley’s Pulitzer Prize-winning Iowa novel."
-            }
-      ]
+      {
+        "title": "A Thousand Acres",
+        "composer": "Kristin Kuster",
+        "premiereYear": 2022,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned premiere adapted from Jane Smiley’s Pulitzer Prize-winning novel set in rural Iowa."
+      }
+    ]
   },
   {
     "id": "modell-lyric-baltimore",
@@ -2926,12 +2824,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.lyricbaltimore.com",
-    "description": "Opened on Mount Royal Avenue in 1894, modeled directly on the acoustic proportions of the Neues Gewandhaus in Leipzig, Germany. Longtime Maryland home to the touring Metropolitan Opera and Enrico Caruso.",
+    "description": "Opened on Mount Royal Avenue in Baltimore in 1894, The Lyric was proportioned after the Neues Gewandhaus in Leipzig. For over eight decades it served as the Maryland venue for the Metropolitan Opera's annual tours.",
     "inauguratedYear": 1894,
     "architect": "T. Henry Randall",
     "architecturalStyle": "Neo-Renaissance Brick with Leipzig Gewandhaus Acoustics",
     "capacity": "2,564 seats",
-    "historicSignificance": "Historic host to the Metropolitan Opera tour for over 80 years; home to Opera Baltimore."
+    "historicSignificance": "Longtime host venue for the Metropolitan Opera's touring seasons and home to Opera Baltimore."
   },
   {
     "id": "boston-lyric-opera",
@@ -2944,12 +2842,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://blo.org",
-    "description": "The largest and longest-tenured opera company in New England (founded 1976). Frequently performs at the historic Emerson Cutler Majestic Theatre (1903, Beaux-Arts Rococo), championing New England premieres.",
+    "description": "Founded in 1976, Boston Lyric Opera is the largest and longest-operating professional opera company in New England. The company regularly performs at the 1903 Beaux-Arts Rococo Emerson Cutler Majestic Theatre, presenting standard repertory alongside regional premieres.",
     "inauguratedYear": 1903,
     "architect": "John Galen Howard",
     "architecturalStyle": "Beaux-Arts Rococo with Electric Arch Proscenium",
     "capacity": "1,186 seats",
-    "historicSignificance": "Premier professional opera company of New England; commissioner of daring new chamber works."
+    "historicSignificance": "Long-standing New England professional opera company active in regional premieres and chamber opera commissions."
   },
   {
     "id": "arena-di-verona",
@@ -2963,12 +2861,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.arena.it/en",
-    "description": "The world’s most magnificent ancient open-air opera festival, staged inside a 1st-century AD Roman amphitheatre. Up to 15,000 spectators gather each summer night holding lit candles (\"moccoletti\") under the stars.",
+    "description": "Staged inside a 1st-century AD Roman amphitheatre built of pink Veronese marble, accommodating up to 15,000 spectators per evening for opera performances since the festival's founding in 1913 by Giovanni Zenatello. Summer open-air performances preserve the local custom of audience members lighting small candles ('moccoletti') at dusk.",
     "inauguratedYear": 30,
     "architect": "Roman Engineers (Festival founded 1913 by Giovanni Zenatello)",
     "architecturalStyle": "Ancient Roman Elliptical Amphitheatre in Pink Veronese Marble",
     "capacity": "15,000 seats",
-    "historicSignificance": "Birthplace of grand open-air opera; launched the international career of Maria Callas in 1947."
+    "historicSignificance": "Major European centre of large-scale open-air opera, where Maria Callas made her Italian debut in 1947."
   },
   {
     "id": "festival-puccini-torre-del-lago",
@@ -2982,12 +2880,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.puccinifestival.it/en/",
-    "description": "Dedicated entirely to the operas of Giacomo Puccini, held on the scenic shores of Lake Massaciuccoli directly beside the villa where Puccini lived for thirty years, composed his greatest masterworks, and is buried.",
-    "inauguratedYear": 1930,
-    "architect": "Lake Amphitheatre (Modern theatre 2008)",
+    "description": "Founded in 1930 and devoted exclusively to the operas of Giacomo Puccini, the annual summer festival has performed since 2008 in the open-air Gran Teatro Giacomo Puccini on Lake Massaciuccoli, adjacent to the villa where Puccini lived for thirty years and is buried.",
+    "inauguratedYear": 2008,
+    "architect": "Italo Insolera (Gran Teatro 2008)",
     "architecturalStyle": "Open-Air Lakeside Amphitheatre with Puccini Sculpture Garden",
     "capacity": "3,370 seats",
-    "historicSignificance": "Sacred pilgrimage stage for Puccini lovers; founded following Puccini’s wish to hear his operas echo over the water."
+    "historicSignificance": "Established following Puccini’s wish to hear his operas performed beside Lake Massaciuccoli, near his former residence."
   },
   {
     "id": "rossini-opera-festival-pesaro",
@@ -3001,12 +2899,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.rossinioperafestival.it/en/",
-    "description": "Held in Gioachino Rossini’s Adriatic birthplace of Pesaro since 1980. The global benchmark for Rossini scholarship and virtuoso Bel Canto singing, in partnership with the Fondazione Rossini.",
+    "description": "Held since 1980 in Gioachino Rossini’s Adriatic birthplace of Pesaro, with performances in the neoclassical theatre inaugurated in 1818 and festival venues. Operated in partnership with the Fondazione Rossini, it pairs critical editions with bel canto vocal performance.",
     "inauguratedYear": 1818,
-    "architect": "Giuseppe Barbieri",
+    "architect": "Pietro Ghinelli",
     "architecturalStyle": "Neoclassical Italian Horseshoe with Historic Ceiling Medallions",
     "capacity": "850 seats",
-    "historicSignificance": "Responsible for the modern worldwide rediscovery of over 30 forgotten Rossini operas."
+    "historicSignificance": "Responsible for the modern revival and critical-edition staging of more than 30 of Rossini's 39 operas, including neglected works."
   },
   {
     "id": "salzburg-festival",
@@ -3021,12 +2919,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.salzburgerfestspiele.at/en/",
     "summerOrchestralResidency": "Vienna Philharmonic (Wiener Philharmoniker, Resident since 1922)",
-    "description": "Austria's world-famous summer festival founded in 1920 by Hugo von Hofmannsthal, Max Reinhardt, and Richard Strauss. Encompasses the entire Festspielbezirk complex: the Großes Festspielhaus, the historic rock-hewn Felsenreitschule (1693 summer riding school of the Prince-Archbishops with 96 arcade loggias), and the Haus für Mozart.",
+    "description": "Founded in 1920 by Hugo von Hofmannsthal, Max Reinhardt, and Richard Strauss, the summer festival centres on the Festspielbezirk complex. Its venues include the Großes Festspielhaus (opened in 1960), the rock-hewn Felsenreitschule (a 1693 riding school of the Prince-Archbishops with 96 arcade loggias), and the Haus für Mozart.",
     "inauguratedYear": 1960,
     "architect": "Clemens Holzmeister",
-    "architecturalStyle": "Monumental Alpine Cliffside Auditorium Carved into Living Rock",
+    "architecturalStyle": "Alpine Cliffside Auditorium Carved into Living Rock",
     "capacity": "2,179 seats (Großes Festspielhaus), 1,412 seats (Felsenreitschule)",
-    "historicSignificance": "The world’s most prestigious summer opera and music festival; led for decades by Herbert von Karajan."
+    "historicSignificance": "Major Austrian summer opera, theatre, and concert festival, closely associated with Herbert von Karajan's postwar artistic leadership."
   },
   {
     "id": "glyndebourne-festival",
@@ -3041,34 +2939,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.glyndebourne.com",
     "summerOrchestralResidency": "London Philharmonic Orchestra (Resident since 1964) & Orchestra of the Age of Enlightenment",
-    "description": "The quintessential English country house opera festival, founded in 1934 by John Christie and soprano Audrey Mildmay. Patrons in black-tie evening dress picnic on rolling South Downs lawns during the 90-minute dinner interval.",
+    "description": "Founded in 1934 by John Christie and soprano Audrey Mildmay on a Sussex country estate, the festival occupies a brick and reclaimed-pine auditorium opened in 1994. Performances in evening dress include a 90-minute dining interval on the South Downs estate lawns.",
     "inauguratedYear": 1994,
     "architect": "Michael Hopkins and Partners",
     "architecturalStyle": "Traditional English Brick & Reclaimed Pine Acoustic Drum",
     "capacity": "1,200 seats",
-    "historicSignificance": "Pioneer of perfectionist rehearsal standards and Mozart renaissance; launched careers of Janet Baker and Felicity Lott.",
+    "historicSignificance": "Influential in establishing extended rehearsal standards in British opera and reviving Mozart's operas; launched the early careers of singers including Janet Baker and Felicity Lott.",
     "historicPremieres": [
-            {
-                  "title": "The Rape of Lucretia",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1946,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Ernest Ansermet",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "Britten’s chamber opera world premiere conducted by Ernest Ansermet starring Kathleen Ferrier.",
-                  "commissionContext": "Founded by John Christie and Audrey Mildmay; premiere marked the launch of Britten's English Opera Group for chamber opera."
-            },
-            {
-                  "title": "Albert Herring",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1947,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Benjamin Britten",
-                  "patronageType": "FESTIVAL_COMMISSION",
-                  "details": "Britten’s comic chamber opera masterpiece conducted by the composer, starring Peter Pears as Albert.",
-                  "commissionContext": "Composed for the English Opera Group and premiered during the 1947 Glyndebourne Festival season."
-            }
-      ]
+      {
+        "title": "The Rape of Lucretia",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1946,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Ernest Ansermet",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "Premiered at the original 1934 Glyndebourne opera house (predecessor theatre); chamber opera premiere conducted by Ernest Ansermet, with Kathleen Ferrier in the title role.",
+        "commissionContext": "Founded by John Christie and Audrey Mildmay; the production led Britten, Eric Crozier, and John Piper to form the English Opera Group in 1947."
+      },
+      {
+        "title": "Albert Herring",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1947,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Benjamin Britten",
+        "patronageType": "FESTIVAL_COMMISSION",
+        "details": "Premiered at the original 1934 Glyndebourne opera house (predecessor theatre); comic chamber opera conducted by the composer, with Peter Pears in the title role.",
+        "commissionContext": "Composed for the English Opera Group and premiered during the 1947 Glyndebourne Festival season."
+      }
+    ]
   },
   {
     "id": "bregenzer-festspiele",
@@ -3083,12 +2981,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://bregenzerfestspiele.com/en",
     "summerOrchestralResidency": "Vienna Symphony (Wiener Symphoniker, Resident since 1946)",
-    "description": "Famous for its colossal \"Seebühne\" (floating stage) anchored in Lake Constance (Bodensee). Features monumental, kinetic sculptural stage sets visible from a 7,000-seat lakeside open-air amphitheatre with directional wireless sound.",
+    "description": "Founded in 1946 on Lake Constance (Bodensee), the festival centres on its floating stage ('Seebühne') anchored offshore (given a permanent concrete core in 1979). Its roughly 7,000-seat lakeside open-air amphitheatre faces large-scale kinetic stage sets equipped with directional wireless sound.",
     "inauguratedYear": 1946,
-    "architect": "Bregenz Festival Stage Engineers",
     "architecturalStyle": "Open-Air Amphitheatre Facing Floating Kinetic Stage on Lake Constance",
-    "capacity": "7,000 seats",
-    "historicSignificance": "The world’s largest floating stage; famed globally for boundary-pushing set design and featured in James Bond (Quantum of Solace)."
+    "capacity": "~7,000 seats",
+    "historicSignificance": "Operates the world’s largest floating stage, noted for large-scale outdoor scenography (featured in the 2008 film Quantum of Solace)."
   },
   {
     "id": "festival-aix-en-provence",
@@ -3103,21 +3000,20 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://festival-aix.com/en",
     "summerOrchestralResidency": "London Symphony Orchestra (LSO, Resident since 2010)",
-    "description": "Founded in 1948 in the courtyard of the former Archbishop’s Palace in sunny Provence. One of Europe’s foremost summer opera festivals, famed for intimate Mozart interpretations and cutting-edge contemporary commissions.",
+    "description": "Founded in 1948 in the open-air courtyard of the 17th-century former Archbishop’s Palace in Aix-en-Provence, and since 2007 also using the indoor Grand Théâtre de Provence. Its summer programming pairs Mozart repertory with contemporary opera commissions.",
     "inauguratedYear": 1948,
-    "architect": "Historic Archbishop’s Courtyard",
     "architecturalStyle": "Open-Air 17th-Century Archiepiscopal Palace Courtyard",
-    "capacity": "1,350 seats",
-    "historicSignificance": "France’s premier international opera festival; international summit for visionary stage directors and premier Mozart casts.",
+    "capacity": "~1,600 seats (Théâtre de l'Archevêché) / ~1,350 seats (Grand Théâtre de Provence)",
+    "historicSignificance": "Major French summer opera festival known for stage-director-driven productions and contemporary commissions.",
     "historicPremieres": [
-            {
-                  "title": "Written on Skin",
-                  "composer": "George Benjamin",
-                  "premiereYear": 2012,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Celebrated contemporary masterwork with libretto by Martin Crimp, conducted by the composer."
-            }
-      ]
+      {
+        "title": "Written on Skin",
+        "composer": "George Benjamin",
+        "premiereYear": 2012,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Grand Théâtre de Provence during the Festival d'Aix-en-Provence; contemporary opera with a libretto by Martin Crimp, conducted at its premiere by the composer."
+      }
+    ]
   },
   {
     "id": "warsaw-chamber-opera",
@@ -3130,12 +3026,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://operakameralna.pl/en/",
-    "description": "Founded in 1961 by Stefan Sutkowski. Operating in a historic 1775 Masonic lodge theatre in Warsaw, it is world-renowned for its annual Mozart Festival, where it performs the entire stage canon of Wolfgang Amadeus Mozart.",
-    "inauguratedYear": 1775,
-    "architect": "Simon Bogumił Zug (Adapted 1961)",
-    "architecturalStyle": "Neoclassical Masonic Lodge Intimate Chamber Hall",
+    "description": "Founded in 1961 by Stefan Sutkowski, the Warsaw Chamber Opera has performed since 1986 in a 1777 Neoclassical former Reformed Evangelical church in central Warsaw. The company is noted for its annual Mozart Festival (established in 1991), which stages the complete dramatic works of Wolfgang Amadeus Mozart.",
+    "inauguratedYear": 1777,
+    "architect": "Szymon Bogumił Zug (adapted 1986)",
+    "architecturalStyle": "Neoclassical Former Reformed Church Intimate Chamber Hall",
     "capacity": "160 seats",
-    "historicSignificance": "The only opera company in the world to perform all 26 stage works of Mozart in a single annual festival."
+    "historicSignificance": "Specialized chamber opera company presenting the complete stage works of Mozart at its annual festival."
   },
   {
     "id": "wexford-festival-opera",
@@ -3149,12 +3045,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.wexfordopera.com",
-    "description": "Ireland’s national opera house and the world’s leading festival for neglected and forgotten operatic masterpieces. Housed in an award-winning custom acoustic jewel box lined in American black walnut.",
-    "inauguratedYear": 1951,
+    "description": "Founded in 1951 in southeastern Ireland, the festival specializes in staging neglected and rarely performed operas. Since 2008, performances have taken place in Ireland's National Opera House (built on the site of the former Theatre Royal), featuring a custom-designed horseshoe auditorium lined in American black walnut.",
+    "inauguratedYear": 2008,
     "architect": "Keith Williams Architects",
-    "architecturalStyle": "Award-Winning Black Walnut Horseshoe Jewel Box",
+    "architecturalStyle": "Black Walnut Horseshoe Auditorium",
     "capacity": "855 seats (O’Reilly Theatre)",
-    "historicSignificance": "Winner of Best Festival at the International Opera Awards; resurrected hundreds of forgotten 19th-century masterworks."
+    "historicSignificance": "International opera festival responsible for reviving scores of rarely performed operas, particularly from the 19th-century repertory; recipient of Best Festival at the International Opera Awards."
   },
   {
     "id": "savonlinna-opera-festival",
@@ -3168,21 +3064,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://operafestival.fi/en/",
-    "description": "Staged inside the courtyard of the 15th-century medieval stone castle of Olavinlinna (St. Olaf’s Castle), surrounded by the sparkling blue lakes of eastern Finland. Famed for sublime natural stone acoustics.",
-    "inauguratedYear": 1912,
+    "description": "Staged inside the courtyard of the 15th-century stone fortress of Olavinlinna (St. Olaf’s Castle, begun in 1475) in the lake district of eastern Finland, hosting the summer opera festival founded in 1912. The medieval stone walls provide natural acoustic enclosure for summer performances.",
+    "inauguratedYear": 1475,
     "architect": "Erik Axelsson Tott (1475 Medieval Fortress)",
     "architecturalStyle": "15th-Century Medieval Stone Castle Fortress Courtyard",
     "capacity": "2,264 seats",
-    "historicSignificance": "Founded by Finnish soprano Aino Ackté; Finland’s most famous international cultural festival.",
+    "historicSignificance": "Founded in 1912 by Finnish soprano Aino Ackté; Finland’s principal international summer opera festival.",
     "historicPremieres": [
-            {
-                  "title": "The Horseman (Ratsumies)",
-                  "composer": "Aulis Sallinen",
-                  "premiereYear": 1975,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned for the 500th anniversary of Olavinlinna Castle; launched modern Finnish opera internationally."
-            }
-      ]
+      {
+        "title": "The Horseman (Ratsumies)",
+        "composer": "Aulis Sallinen",
+        "premiereYear": 1975,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned for the 500th anniversary of Olavinlinna Castle; brought modern Finnish opera to wider international attention."
+      }
+    ]
   },
   {
     "id": "drottningholm-court-theatre",
@@ -3196,12 +3092,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": true,
     "websiteUrl": "https://www.dtm.se",
-    "description": "UNESCO World Heritage royal court theatre at Drottningholm Palace. Preserved in its exact 1766 state, featuring the world’s only completely intact 18th-century wooden stage machinery (wave machines, thunder wheels, wind drums, and flying chariots).",
+    "description": "Royal court theatre located at Drottningholm Palace, designed by Carl Fredrik Adelcrantz and inaugurated in 1766. The auditorium and stage preserve their 18th-century layout and manually operated wooden stage machinery, including wave machines, thunder wheels, wind drums, and flying apparatus.",
     "inauguratedYear": 1766,
     "architect": "Carl Fredrik Adelcrantz (Stage machinery by Donato Stopani)",
     "architecturalStyle": "18th-Century Swedish Gustavian Court Theatre with Papier-Mâché Decor",
     "capacity": "454 seats",
-    "historicSignificance": "The world’s most intact 18th-century opera house; all sets and machinery operated manually by ropes as in Mozart’s day."
+    "historicSignificance": "Inscribed as a UNESCO World Heritage Site; one of the best-preserved 18th-century European court theatres, retaining original scenery flats and rope-driven stage machinery used in period productions."
   },
   {
     "id": "teatro-olimpico",
@@ -3214,12 +3110,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.teatrolimpicovicenza.it/en/",
-    "description": "The oldest surviving indoor theatre in the world, designed by Renaissance master Andrea Palladio in 1580. Features the world’s oldest surviving stage set: Vincenzo Scamozzi’s 1585 trompe-l’œil wooden streets of Thebes receding into forced perspective.",
+    "description": "Indoor theatre in Vicenza designed by Andrea Palladio in 1580 for the Accademia Olimpica and completed after his death by Vincenzo Scamozzi for its 1585 inauguration. Its permanent timber stage set by Scamozzi depicts the streets of Thebes in forced-perspective trompe-l'œil behind a classical scaenae frons.",
     "inauguratedYear": 1585,
     "architect": "Andrea Palladio (Completed by Vincenzo Scamozzi)",
     "architecturalStyle": "High Renaissance Roman Cavea with Trompe-l’œil Perspective Streets",
     "capacity": "470 seats",
-    "historicSignificance": "UNESCO World Heritage site; the foundation stone of all Western proscenium theatre and opera architecture."
+    "historicSignificance": "Inscribed as a UNESCO World Heritage Site; oldest surviving covered masonry theatre from the Renaissance, establishing early architectural precedents for perspective stage scenery."
   },
   {
     "id": "margravial-opera-house",
@@ -3232,12 +3128,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.bayreuth-wilhelmine.de/englisch/opera/",
-    "description": "UNESCO World Heritage Baroque palace opera house commissioned by Margravine Wilhelmine of Prussia. Designed by Giuseppe Galli da Bibiena, its all-wood interior is the most intact and magnificent Baroque court theatre on Earth.",
+    "description": "Baroque court opera house in Bayreuth commissioned by Margravine Wilhelmine of Brandenburg-Bayreuth and designed by Giuseppe Galli da Bibiena with his son Carlo. Built between 1745 and 1748, it features a bell-shaped wooden auditorium with three tiers of loges and illusionistic painted decor.",
     "inauguratedYear": 1748,
     "architect": "Giuseppe Galli da Bibiena & Carlo Galli da Bibiena",
     "architecturalStyle": "Late Baroque Illusionistic Painted Wood & Gilded Trompe-l’œil",
     "capacity": "500 seats",
-    "historicSignificance": "UNESCO World Heritage; the supreme surviving Baroque opera house in Europe; drew Richard Wagner to Bayreuth."
+    "historicSignificance": "Inscribed as a UNESCO World Heritage Site; a major surviving example of mid-18th-century Baroque court theatre architecture whose large stage initially attracted Richard Wagner to Bayreuth."
   },
   {
     "id": "opera-royal-versailles",
@@ -3250,12 +3146,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.operaroyal-versailles.fr/en/",
-    "description": "The royal court opera house of the Palace of Versailles, built entirely of wood painted to resemble marble. Inaugurated in 1770 for the lavish royal wedding festivities of the future King Louis XVI and Marie Antoinette.",
+    "description": "Court opera house of the Palace of Versailles, constructed with a wooden interior painted to imitate marble for acoustic resonance. It was inaugurated in May 1770 during the marriage festivities of the Dauphin Louis (later King Louis XVI) and Marie Antoinette.",
     "inauguratedYear": 1770,
     "architect": "Ange-Jacques Gabriel",
     "architecturalStyle": "French Royal Neoclassical Faux-Marble Wood Acoustic Theatre",
     "capacity": "712 seats",
-    "historicSignificance": "The crowning architectural achievement of the French Royal court; today a world leader in Baroque opera performance."
+    "historicSignificance": "Major surviving 18th-century French court theatre, notable for its adaptable orchestra floor and regular modern stagings of Baroque opera."
   },
   {
     "id": "teatro-amazonas",
@@ -3267,26 +3163,26 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -60.0233,
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
-    "description": "The legendary Belle Époque opera house rising in the heart of the Amazon rainforest in Manaus. Built during the Rubber Boom with materials shipped from across Europe: Italian marble, Scottish iron, Paris crystal chandeliers, and a dome tiled in the Brazilian flag.",
+    "description": "Opened in 1896 in Manaus during the Amazon Rubber Boom, the Teatro Amazonas is a Belle Époque Renaissance Revival opera house constructed with imported European materials, including Italian marble, Scottish ironwork, and French chandeliers. Its exterior dome is covered in 36,000 ceramic tiles in the colors of the Brazilian flag, and it serves as home to the Amazonas Opera Festival.",
     "inauguratedYear": 1896,
     "architect": "Celestial Sacardim",
     "architecturalStyle": "Belle Époque Renaissance Revival with 36,000 Mosaic Ceramic Dome Tiles",
     "capacity": "701 seats",
-    "historicSignificance": "The legendary \"Opera House in the Jungle\"; immortalized in Werner Herzog’s film Fitzcarraldo; destination of the heroine in Daniel Catán's Florencia en el Amazonas; home of the Amazonas Opera Festival.",
+    "historicSignificance": "Amazonian rubber-boom opera house; featured in Werner Herzog's film Fitzcarraldo and Daniel Catán's opera Florencia en el Amazonas.",
     "venueCategory": "FRONTIER_LEGACY_HOUSE",
     "buildingEra": "19TH_CENTURY",
     "seasonalOnly": false,
     "historicPremieres": [
-            {
-                  "title": "La Gioconda",
-                  "composer": "Amilcare Ponchielli",
-                  "premiereYear": 1897,
-                  "type": "INAUGURAL_STAGING",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Inaugural opera performance on 7 January 1897, staged by an imported Italian opera troupe in the Amazon rainforest.",
-                  "commissionContext": "Financed by Amazon Rubber Boom tycoons; immortalized as the destination house for the opera singer in Daniel Catán's 'Florencia en el Amazonas'."
-            }
-      ]
+      {
+        "title": "La Gioconda",
+        "composer": "Amilcare Ponchielli",
+        "premiereYear": 1897,
+        "type": "INAUGURAL_STAGING",
+        "patronageType": "CIVIC_STATE",
+        "details": "Inaugural opera performance on 7 January 1897, staged by an imported Italian opera troupe.",
+        "commissionContext": "Financed during the Amazon Rubber Boom; later served as the setting for the heroine's destination in Daniel Catán's Florencia en el Amazonas."
+      }
+    ]
   },
   {
     "id": "teatro-malibran",
@@ -3299,21 +3195,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.teatrolafenice.it/en/",
-    "description": "Inaugurated during the Venetian Carnival of 1678 as the Teatro San Giovanni Grisostomo. Renamed in 1835 in honor of legendary mezzo-soprano Maria Malibran, who sang Amina in La sonnambula to rescue the debt-ridden theatre.",
+    "description": "Venetian opera house inaugurated during the 1678 Carnival as the Teatro San Giovanni Grisostomo. It was renamed in 1835 after mezzo-soprano Maria Malibran, who sang Amina in Bellini's La sonnambula without fee to aid the financially troubled theatre.",
     "inauguratedYear": 1678,
     "architect": "Tommaso Bezzi",
-    "architecturalStyle": "17th-Century Venetian Baroque Cavanna",
+    "architecturalStyle": "17th-Century Venetian Baroque Theatre",
     "capacity": "900 seats",
-    "historicSignificance": "The biggest and most luxurious Venetian theatre of the 17th century; second stage of Teatro La Fenice.",
+    "historicSignificance": "Largest Venetian public theatre of the late 17th century and site of Handel's early Venetian success; now serves as a secondary stage for Teatro La Fenice.",
     "historicPremieres": [
-            {
-                  "title": "Agrippina",
-                  "composer": "George Frideric Handel",
-                  "premiereYear": 1709,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Handel’s triumphant breakthrough Italian opera, running for an unprecedented 27 consecutive nights."
-            }
-      ]
+      {
+        "title": "Agrippina",
+        "composer": "George Frideric Handel",
+        "premiereYear": 1709,
+        "type": "WORLD_PREMIERE",
+        "details": "Handel's second Italian opera, which achieved an initial run of 27 performances during the 1709–1710 Carnival season."
+      }
+    ]
   },
   {
     "id": "la-monnaie-de-munt",
@@ -3326,28 +3222,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.lamonnaiedemunt.be/en",
-    "description": "Belgium’s premier federal opera house on Place de la Monnaie. Famed in European history as the site where the 1830 Belgian Revolution ignited during a performance of Daniel Auber’s La Muette de Portici; named European Opera House of the Year multiple times.",
+    "description": "Belgium's federal opera house on Place de la Monnaie in Brussels, with its current auditorium dating from 1856 after a fire destroyed the 1819 theatre. In 1830, a performance of Daniel Auber's La Muette de Portici at the earlier building precipitated the Belgian Revolution.",
     "inauguratedYear": 1856,
     "architect": "Joseph Poelaert",
     "architecturalStyle": "Neoclassical / Eclectic Horseshoe with Louis XIV Gilt Boxes",
     "capacity": "1,152 seats",
-    "historicSignificance": "Where the Belgian Revolution was sparked in 1830; European center for daring contemporary stage directing under Gerard Mortier and Bernard Foccroulle.",
+    "historicSignificance": "Historical site of the 1830 Belgian Revolution; prominent European center for contemporary stage direction under Gerard Mortier and Bernard Foccroulle.",
     "historicPremieres": [
-            {
-                  "title": "Hérodiade",
-                  "composer": "Jules Massenet",
-                  "premiereYear": 1881,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Massenet’s grand opera world premiere after rejection by the Paris Opéra."
-            },
-            {
-                  "title": "Gwendoline",
-                  "composer": "Emmanuel Chabrier",
-                  "premiereYear": 1886,
-                  "type": "WORLD_PREMIERE",
-                  "details": "French Wagnerian opera premiered on 10 April 1886."
-            }
-      ]
+      {
+        "title": "Hérodiade",
+        "composer": "Jules Massenet",
+        "premiereYear": 1881,
+        "type": "WORLD_PREMIERE",
+        "details": "Four-act opera staged in Brussels after being declined by the Paris Opéra."
+      },
+      {
+        "title": "Gwendoline",
+        "composer": "Emmanuel Chabrier",
+        "premiereYear": 1886,
+        "type": "WORLD_PREMIERE",
+        "details": "French Wagnerian-influenced opera premiered on 10 April 1886."
+      }
+    ]
   },
   {
     "id": "opera-ballet-vlaanderen",
@@ -3360,12 +3256,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operaballet.be/en",
-    "description": "The Flemish regional opera company, performing in the historic 1907 Neo-Baroque Antwerp Opera House and the 1840 Ghent Opera House. Renowned for visionary contemporary opera and dance.",
+    "description": "Opera Ballet Vlaanderen is the Flemish regional opera and ballet company, performing in the 1907 Neo-Baroque Antwerp Opera House and the 1840 Ghent Opera House. Its programming combines standard repertory with contemporary opera and dance.",
     "inauguratedYear": 1907,
-    "architect": "Alexis Van Mechelen & E. Van Nanroy",
+    "architect": "Alexis Van Mechelen & Emiel Van Averbeke",
     "architecturalStyle": "Neo-Baroque with Louis XVI Interior",
     "capacity": "1,006 seats",
-    "historicSignificance": "Cultural flagship of Flanders with a historic dual-theatre tradition across Antwerp and Ghent."
+    "historicSignificance": "Regional opera and ballet institution of Flanders, maintaining a dual-city stage tradition in Antwerp and Ghent."
   },
   {
     "id": "dutch-national-opera",
@@ -3378,28 +3274,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operaballet.nl/en",
-    "description": "Standing on the Amstel river bend in central Amsterdam (the \"Stopera\"). Renowned worldwide for cutting-edge conceptual stagings, exceptional musical standards with the Royal Concertgebouw Orchestra and Netherlands Philharmonic, and regular Opera of the Year honors.",
+    "description": "Opened in 1986 as part of the 'Stopera' civic complex on a bend of the Amstel River in central Amsterdam. Presents staged seasons with the Netherlands Philharmonic Orchestra and the Royal Concertgebouw Orchestra, emphasizing contemporary stage direction and modern repertory.",
     "inauguratedYear": 1986,
     "architect": "Cees Dam & Wilhelm Holzbauer",
     "architecturalStyle": "Postmodern Curved White Marble & Glass Riverfront Complex",
     "capacity": "1,633 seats",
-    "historicSignificance": "Voted Opera Company of the Year by the International Opera Awards; premier opera institution of the Low Countries.",
+    "historicSignificance": "Principal opera company of the Netherlands, regularly recognized for contemporary stagings and 20th- and 21st-century commissions.",
     "historicPremieres": [
-            {
-                  "title": "Waiting for Godot",
-                  "composer": "Roman Haubenstock-Ramati",
-                  "premiereYear": 1988,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Operatic adaptation of Samuel Beckett’s drama, conducted by Michael Gielen."
-            },
-            {
-                  "title": "Life with an Idiot",
-                  "composer": "Alfred Schnittke",
-                  "premiereYear": 1992,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Conducted by Mstislav Rostropovich, directed by Boris Pokrovsky."
-            }
-      ]
+      {
+        "title": "Life with an Idiot",
+        "composer": "Alfred Schnittke",
+        "premiereYear": 1992,
+        "type": "WORLD_PREMIERE",
+        "details": "Conducted by Mstislav Rostropovich and directed by Boris Pokrovsky."
+      }
+    ]
   },
   {
     "id": "croatian-national-theatre-zagreb",
@@ -3412,21 +3301,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.hnk.hr/en/",
-    "description": "The Neo-Baroque yellow jewel of Zagreb, inaugurated in 1895 by Austro-Hungarian Emperor Franz Joseph I. Built by Viennese theatre architects Fellner & Helmer.",
+    "description": "Inaugurated in 1895 by Emperor Franz Joseph I, the Croatian National Theatre in Zagreb was built by Viennese theatre architects Ferdinand Fellner and Hermann Helmer. Its yellow Neo-Baroque facade and gilded auditorium house the national opera, drama, and ballet ensembles.",
     "inauguratedYear": 1895,
     "architect": "Fellner & Helmer",
     "architecturalStyle": "Austro-Hungarian Neo-Baroque & Rococo with Gilded Loggias",
-    "capacity": "809 seats",
-    "historicSignificance": "National opera and ballet theatre of Croatia; center of South Slavic classical opera tradition.",
+    "capacity": "715 seats",
+    "historicSignificance": "National theatre of Croatia and a central institution of the South Slavic operatic repertory.",
     "historicPremieres": [
-            {
-                  "title": "Nikola Šubić Zrinski",
-                  "composer": "Ivan Zajc",
-                  "premiereYear": 1876,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Croatia’s definitive national opera, featuring the patriotic anthem \"U boj, u boj!\"."
-            }
-      ]
+      {
+        "title": "Nikola Šubić Zrinski",
+        "composer": "Ivan Zajc",
+        "premiereYear": 1876,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Old Theatre on St. Mark's Square (Gornji grad, predecessor house); Croatian national historical opera containing the chorus 'U boj, u boj!'."
+      }
+    ]
   },
   {
     "id": "national-theatre-brno",
@@ -3439,42 +3328,42 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.ndbrno.cz/en/",
-    "description": "The consecrated home of Leoš Janáček’s operatic legacy in Moravia. Host of the prestigious biennial International Janáček Brno Festival, winner of the Best Festival category at the International Opera Awards.",
+    "description": "Opened in 1965, the Janáček Theatre is the principal opera house of the National Theatre Brno and the main venue of the biennial International Janáček Brno Festival. The company maintains the performance tradition of Leoš Janáček's operas, most of which premiered in Brno.",
     "inauguratedYear": 1965,
     "architect": "Otakar Oplatek & Jan Víšek",
-    "architecturalStyle": "Czech Functionalist Modernist Opera Palace",
+    "architecturalStyle": "Czech Functionalist Modernist Opera House",
     "capacity": "1,055 seats",
-    "historicSignificance": "Global home of Leoš Janáček’s operas; premiere venue for nearly all of Janáček’s late masterworks.",
+    "historicSignificance": "Primary institutional home of Leoš Janáček's operatic repertory, whose earlier Brno theatres staged the premieres of his major late operas.",
     "historicPremieres": [
-            {
-                  "title": "Jenůfa",
-                  "composer": "Leoš Janáček",
-                  "premiereYear": 1904,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Janáček’s breakthrough realist Moravian tragedy premiered in Brno on 21 January 1904."
-            },
-            {
-                  "title": "Káťa Kabanová",
-                  "composer": "Leoš Janáček",
-                  "premiereYear": 1921,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Conducted by František Neumann, starring Marie Veselá."
-            },
-            {
-                  "title": "The Cunning Little Vixen",
-                  "composer": "Leoš Janáček",
-                  "premiereYear": 1924,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Janáček’s philosophical woodland opera based on the newspaper comic strip."
-            },
-            {
-                  "title": "The Makropulos Affair",
-                  "composer": "Leoš Janáček",
-                  "premiereYear": 1926,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Karel Čapek’s longevity drama set to music by Janáček."
-            }
-      ]
+      {
+        "title": "Jenůfa",
+        "composer": "Leoš Janáček",
+        "premiereYear": 1904,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Theatre on Veveří Street (Divadlo na Veveří, predecessor house); Janáček's Moravian realist opera, premiered in Brno on 21 January 1904."
+      },
+      {
+        "title": "Káťa Kabanová",
+        "composer": "Leoš Janáček",
+        "premiereYear": 1921,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Mahen Theatre (Divadlo na hradbách, predecessor house); conducted by František Neumann, with Marie Veselá in the title role."
+      },
+      {
+        "title": "The Cunning Little Vixen",
+        "composer": "Leoš Janáček",
+        "premiereYear": 1924,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Mahen Theatre (Divadlo na hradbách, predecessor house); Janáček's woodland opera adapted from a newspaper comic strip."
+      },
+      {
+        "title": "The Makropulos Affair",
+        "composer": "Leoš Janáček",
+        "premiereYear": 1926,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Mahen Theatre (Divadlo na hradbách, predecessor house); opera adapted from Karel Čapek's play on human longevity."
+      }
+    ]
   },
   {
     "id": "national-theatre-prague",
@@ -3487,21 +3376,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.narodni-divadlo.cz/en",
-    "description": "The monumental neo-Renaissance temple of Czech national identity on the banks of the Vltava River, crowned by its gilded roof. Built entirely from citizen donations under the motto \"Národ sobě\" (A Nation unto Itself).",
+    "description": "Neo-Renaissance theatre on the Vltava River in Prague, opened in 1881 and rebuilt in 1883 after a fire. Financed largely by public subscription under the motto 'Národ sobě' (A Nation unto Itself).",
     "inauguratedYear": 1881,
     "architect": "Josef Zítek & Josef Schulz",
     "architecturalStyle": "Neo-Renaissance Colonnade with Gilded Crown & Star-Vault Frieze",
     "capacity": "986 seats",
-    "historicSignificance": "The supreme symbol of Czech national revival; cradle of Bedřich Smetana and Antonín Dvořák’s operas.",
+    "historicSignificance": "Central institution of the Czech National Revival and primary stage for the operas of Bedřich Smetana and Antonín Dvořák.",
     "historicPremieres": [
-            {
-                  "title": "Rusalka",
-                  "composer": "Antonín Dvořák",
-                  "premiereYear": 1901,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Dvořák’s fairy-tale masterpiece featuring the famous \"Song to the Moon\", conducted by Karel Kovařovic."
-            }
-      ]
+      {
+        "title": "Rusalka",
+        "composer": "Antonín Dvořák",
+        "premiereYear": 1901,
+        "type": "WORLD_PREMIERE",
+        "details": "Three-act lyric fairy tale including the aria 'Song to the Moon', conducted by Karel Kovařovic."
+      }
+    ]
   },
   {
     "id": "finnish-national-opera",
@@ -3514,21 +3403,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://oopperabaletti.fi/en/",
-    "description": "Located on Töölönlahti bay in central Helsinki. Renowned for pristine modern Scandinavian architecture, magnificent natural acoustics, and a resident orchestra of 110 musicians.",
+    "description": "Opened in 1993 on Töölönlahti bay in central Helsinki, the Finnish National Opera features a white ceramic-and-granite exterior and an auditorium noted for clear acoustics. It maintains a resident orchestra of 110 musicians.",
     "inauguratedYear": 1993,
     "architect": "Eero Hyvämäki, Jukka Karhunen & Risto Parkkinen",
-    "architecturalStyle": "Nordic Functionalist White Ceramic & Granite Lakefront Opera Palace",
+    "architecturalStyle": "Nordic Functionalist White Ceramic & Granite Lakefront Opera House",
     "capacity": "1,350 seats (Main Auditorium)",
-    "historicSignificance": "National opera house of Finland; launchpad for Finland’s internationally dominant conductors and vocalists.",
+    "historicSignificance": "National opera house of Finland, associated with an active generation of Finnish composers, conductors, and singers.",
     "historicPremieres": [
-            {
-                  "title": "Kullervo",
-                  "composer": "Aulis Sallinen",
-                  "premiereYear": 1992,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Monumental opera based on the Finnish national epic Kalevala."
-            }
-      ]
+      {
+        "title": "Kullervo",
+        "composer": "Aulis Sallinen",
+        "premiereYear": 1992,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere staged by the Finnish National Opera at the Dorothy Chandler Pavilion in Los Angeles due to construction delays in Helsinki (later performed at the 1993 Helsinki house inauguration); opera based on the Finnish national epic Kalevala."
+      }
+    ]
   },
   {
     "id": "opera-comique-paris",
@@ -3541,83 +3430,83 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera-comique.com/en",
-    "description": "Founded in 1714 under Louis XIV, the Salle Favart is one of the most storied opera houses in European civilization. It is the historic birthplace of Georges Bizet’s Carmen and Claude Debussy’s Pelléas et Mélisande.",
+    "description": "Founded in 1714 under Louis XIV, the Opéra-Comique occupies the third Salle Favart, inaugurated in 1898. Its successive theatres hosted the premieres of Georges Bizet's Carmen and Claude Debussy's Pelléas et Mélisande.",
     "inauguratedYear": 1898,
     "architect": "Louis Bernier",
     "architecturalStyle": "Belle Époque French Classical Horseshoe with Caryatids & Ceiling Frescoes",
     "capacity": "1,248 seats",
-    "historicSignificance": "Birthplace of Carmen and Pelléas et Mélisande; pioneer of the French opéra-comique genre.",
+    "historicSignificance": "Historical center of the French opéra-comique genre and premiere venue for Carmen and Pelléas et Mélisande.",
     "historicPremieres": [
-            {
-                  "title": "La fille du régiment",
-                  "composer": "Gaetano Donizetti",
-                  "premiereYear": 1840,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Donizetti’s French comic masterpiece, famed for the tenor showpiece 'Ah! mes amis' with its nine high Cs.",
-                  "commissionContext": "Donizetti's first opera in the French language following his move from Naples to Paris; premiered at the Salle de la Bourse during the reconstruction of the Salle Favart."
-            },
-            {
-                  "title": "La damnation de Faust",
-                  "composer": "Hector Berlioz",
-                  "premiereYear": 1846,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Hector Berlioz",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Dramatic legend in concert form conducted by Hector Berlioz.",
-                  "commissionContext": "Self-financed concert-opera production by Berlioz that caused him severe financial distress due to low box-office turnout."
-            },
-            {
-                  "title": "Carmen",
-                  "composer": "Georges Bizet",
-                  "premiereYear": 1875,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Adolphe Deloffre",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere on 3 March 1875 starring Célestine Galli-Marié; shocked early audiences before conquering the world.",
-                  "commissionContext": "Commissioned by Opéra-Comique co-directors Camille du Locle and Adolphe de Leuven; challenged conventional 19th-century bourgeois moral standards with raw realism and violence on stage, defying box-office expectations."
-            },
-            {
-                  "title": "Les contes d’Hoffmann",
-                  "composer": "Jacques Offenbach",
-                  "premiereYear": 1881,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Jules Danbé",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Offenbach’s supreme posthumous masterpiece premiered on 10 February 1881.",
-                  "commissionContext": "Posthumous premiere produced by Léon Carvalho at the Opéra-Comique."
-            },
-            {
-                  "title": "Lakmé",
-                  "composer": "Léo Delibes",
-                  "premiereYear": 1883,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Jules Danbé",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Orientalist romantic masterpiece starring Marie van Zandt; featuring the immortal 'Flower Duet' and 'Bell Song'.",
-                  "commissionContext": "Commissioned by Opéra-Comique director Léon Carvalho specifically to showcase the extraordinary coloratura vocal agility of American soprano Marie van Zandt."
-            },
-            {
-                  "title": "Manon",
-                  "composer": "Jules Massenet",
-                  "premiereYear": 1884,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Jules Danbé",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Massenet’s definitive French romantic masterpiece starring Marie Heilbronn as Manon Lescaut.",
-                  "commissionContext": "Commissioned by Opéra-Comique director Léon Carvalho; captured the sensual elegance and tragic pathos of 18th-century France to become one of the most performed French operas in history."
-            },
-            {
-                  "title": "Pelléas et Mélisande",
-                  "composer": "Claude Debussy",
-                  "premiereYear": 1902,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "André Messager",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Conducted by André Messager, starring Mary Garden; revolutionized 20th-century music drama.",
-                  "commissionContext": "Championed and conducted by André Messager at the Salle Favart, establishing Impressionism in opera."
-            }
-      ]
+      {
+        "title": "La fille du régiment",
+        "composer": "Gaetano Donizetti",
+        "premiereYear": 1840,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the Salle de la Bourse (temporary Opéra-Comique venue); two-act opéra-comique notable for the tenor aria 'Ah! mes amis', containing nine high Cs.",
+        "commissionContext": "Donizetti's first French-language opera following his move to Paris, premiered at the Salle de la Bourse while the Salle Favart was being rebuilt."
+      },
+      {
+        "title": "La damnation de Faust",
+        "composer": "Hector Berlioz",
+        "premiereYear": 1846,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Hector Berlioz",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the second Salle Favart (predecessor house); work in concert form, conducted by Berlioz.",
+        "commissionContext": "Self-financed by Berlioz at the Opéra-Comique; poor attendance left the composer in substantial debt."
+      },
+      {
+        "title": "Carmen",
+        "composer": "Georges Bizet",
+        "premiereYear": 1875,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Adolphe Deloffre",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the second Salle Favart (predecessor house) on 3 March 1875 with Célestine Galli-Marié in the title role; initially controversial before gaining international repertory status.",
+        "commissionContext": "Commissioned by Opéra-Comique co-directors Camille du Locle and Adolphe de Leuven; its realistic treatment of working-class characters and onstage murder departed from prevailing opéra-comique conventions."
+      },
+      {
+        "title": "Les contes d’Hoffmann",
+        "composer": "Jacques Offenbach",
+        "premiereYear": 1881,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Jules Danbé",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the second Salle Favart (predecessor house); posthumous premiere of Offenbach's opéra fantastique on 10 February 1881.",
+        "commissionContext": "Produced posthumously by director Léon Carvalho at the Opéra-Comique."
+      },
+      {
+        "title": "Lakmé",
+        "composer": "Léo Delibes",
+        "premiereYear": 1883,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Jules Danbé",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the second Salle Favart (predecessor house); three-act opera starring Marie van Zandt, featuring the 'Flower Duet' and the 'Bell Song'.",
+        "commissionContext": "Commissioned by director Léon Carvalho to feature the coloratura soprano Marie van Zandt."
+      },
+      {
+        "title": "Manon",
+        "composer": "Jules Massenet",
+        "premiereYear": 1884,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Jules Danbé",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Premiered at the second Salle Favart (predecessor house); five-act opéra-comique starring Marie Heilbronn in the title role.",
+        "commissionContext": "Commissioned by director Léon Carvalho; became Massenet's most frequently performed work."
+      },
+      {
+        "title": "Pelléas et Mélisande",
+        "composer": "Claude Debussy",
+        "premiereYear": 1902,
+        "type": "WORLD_PREMIERE",
+        "conductor": "André Messager",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Conducted by André Messager with Mary Garden as Mélisande; a turning point in early 20th-century French opera.",
+        "commissionContext": "Championed and conducted by André Messager at the Salle Favart, introducing symbolist drama and continuous orchestral declamation to the French lyric stage."
+      }
+    ]
   },
   {
     "id": "opera-montpellier",
@@ -3630,12 +3519,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera-orchestre-montpellier.fr",
-    "description": "Dominating the Place de la Comédie in Montpellier since 1888. Renowned for rediscovering French romantic and neglected Mediterranean operatic treasures.",
+    "description": "Opened in 1888 on Place de la Comédie in Montpellier, the Opéra Comédie serves as the main lyric stage of Opéra Orchestre National Montpellier Occitanie. The company frequently presents revivals of 19th-century French and Italian operas.",
     "inauguratedYear": 1888,
     "architect": "Joseph-Marie Cassien-Bernard",
     "architecturalStyle": "Italianate Belle Époque with Sculpted Statues of Song and Dance",
     "capacity": "1,170 seats",
-    "historicSignificance": "Leading regional opera house of southern France, celebrated for rare repertoire revivals."
+    "historicSignificance": "Major regional opera house of southern France, noted for revivals of neglected 19th-century repertory."
   },
   {
     "id": "theatre-du-capitole-toulouse",
@@ -3648,12 +3537,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera.toulouse.fr",
-    "description": "Housed within the monumental Capitole (city hall) of Toulouse on Place du Capitole. Widely regarded by international critics as having one of the finest operatic ensembles, choruses, and orchestras in France outside Paris.",
+    "description": "Housed within Toulouse's 18th-century city hall on Place du Capitole and opened as a theatre in 1818, the Théâtre du Capitole is the municipal opera house. It maintains a full-time resident chorus and orchestra alongside regular guest casts.",
     "inauguratedYear": 1818,
-    "architect": "Guillaume Cammas & Pierre Esquié",
+    "architect": "Jacques-Pascal Virebent (Rebuilt 1923 by Paul Pujol; Capitole facade by Guillaume Cammas)",
     "architecturalStyle": "Neo-Classical Theatre within 18th-Century Pink Brick Capitole",
     "capacity": "1,156 seats",
-    "historicSignificance": "Premier opera institution of southwestern France; acclaimed for Bel Canto and French Grand Opera revivals."
+    "historicSignificance": "Principal opera house of southwestern France, noted for bel canto and French grand opéra revivals."
   },
   {
     "id": "opera-national-du-rhin",
@@ -3666,12 +3555,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operanationaldurhin.eu/en",
-    "description": "A unique tri-city European institution spanning Alsace (Strasbourg, Mulhouse, Colmar). Situated on the Franco-German border, performing in the historic neoclassical Strasbourg opera house on Place Broglie.",
+    "description": "Operating across Strasbourg, Mulhouse, and Colmar in Alsace, Opéra National du Rhin is a tri-city regional institution on the Franco-German border. Its main Strasbourg stage is the 1821 neoclassical opera house on Place Broglie.",
     "inauguratedYear": 1821,
     "architect": "Jean-Nicolas Villot",
     "architecturalStyle": "Neoclassical Ionic Colonnade with Six Muse Sculptures",
     "capacity": "1,142 seats",
-    "historicSignificance": "European cross-border cultural bridge; awarded European Opera House of the Year in 2019."
+    "historicSignificance": "Cross-border Alsatian opera institution, named Opera House of the Year by Opernwelt in 2019."
   },
   {
     "id": "opera-de-lille",
@@ -3684,12 +3573,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera-lille.fr/en/",
-    "description": "Standing on Place du Théâtre in Lille, designed by Louis Marie Cordonnier in 1914 and officially opened after WWI in 1923. Known for innovative Baroque and contemporary stagings.",
+    "description": "Standing on Place du Théâtre in Lille, the theatre was designed by Louis Marie Cordonnier in 1914 and officially inaugurated after World War I in 1923. Its repertoire pairs Baroque and classical works with contemporary stagings.",
     "inauguratedYear": 1923,
     "architect": "Louis Marie Cordonnier",
     "architecturalStyle": "Neo-Classical Belle Époque with Apollo and the Muses Pediment",
     "capacity": "1,138 seats",
-    "historicSignificance": "Northern France’s premier lyric stage, celebrated for cutting-edge operatic productions."
+    "historicSignificance": "Principal lyric stage of northern France, noted for Baroque productions and contemporary repertory."
   },
   {
     "id": "deutsche-oper-am-rhein",
@@ -3702,12 +3591,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operamrhein.de/en/",
-    "description": "The monumental dual-city opera company of the Rhine-Ruhr metropolis, operating in the Opernhaus Düsseldorf and Theater Duisburg. Featuring one of the largest vocal ensembles in Europe.",
+    "description": "Joint opera company of Düsseldorf and Duisburg established in 1956, performing in the post-war Opernhaus Düsseldorf and the Theater Duisburg. Maintains a permanent soloists' ensemble and repertory schedule across both cities.",
     "inauguratedYear": 1956,
     "architect": "Ernst Huhn & Paul Bonatz",
     "architecturalStyle": "Post-War Modernist Proscenium with Curved Foyer Panoramas",
     "capacity": "1,342 seats (Düsseldorf)",
-    "historicSignificance": "Largest opera company partnership in Germany, uniting Düsseldorf and Duisburg."
+    "historicSignificance": "Post-war municipal opera partnership uniting the lyric stages of Düsseldorf and Duisburg under a single company structure."
   },
   {
     "id": "staatstheater-hannover",
@@ -3720,21 +3609,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://staatstheater-hannover.de/en_EN/staatsoper",
-    "description": "Georg Ludwig Friedrich Laves’s late classical masterwork on Georgstraße in Hanover. Winner of Opera House of the Year (2020) at the International Opera Awards.",
+    "description": "Inaugurated in 1852 to designs by Georg Ludwig Friedrich Laves on Georgstraße in Hanover. Serves as the home of the Staatsoper Hannover, presenting standard repertory alongside contemporary productions.",
     "inauguratedYear": 1852,
     "architect": "Georg Ludwig Friedrich Laves",
     "architecturalStyle": "Late Classical Colonnade with Sandstone Sculptures of Poets and Composers",
     "capacity": "1,207 seats",
-    "historicSignificance": "Voted Opera Company of the Year in 2020; pioneer in contemporary community engagement.",
-    "historicPremieres": [
-            {
-                  "title": "Der Traumgörge",
-                  "composer": "Alexander Zemlinsky",
-                  "premiereYear": 1980,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Posthumous world premiere of Zemlinsky’s romantic masterwork."
-            }
-      ]
+    "historicSignificance": "Nineteenth-century court theatre designed by Georg Ludwig Friedrich Laves, serving as the historic home of the Staatsoper Hannover."
   },
   {
     "id": "deutsches-nationaltheater-weimar",
@@ -3747,28 +3627,30 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.dnt-weimar.de/",
-    "description": "The sacred cradle of German classicism on Theaterplatz in Weimar, guarded by the famous Goethe and Schiller statue. Here Franz Liszt served as Kapellmeister and personally conducted the world premiere of Richard Wagner’s Lohengrin in 1850.",
+    "description": "Situated on Theaterplatz in Weimar behind the Goethe and Schiller memorial, the Deutsches Nationaltheater (rebuilt in 1907) occupies the site of the former ducal court theatre. During the nineteenth century it served as Weimar's principal court stage for opera and spoken drama, notably under Kapellmeister Franz Liszt.",
     "inauguratedYear": 1907,
-    "architect": "Max Littmann (Original directed by Johann Wolfgang von Goethe)",
+    "architect": "Max Littmann",
     "architecturalStyle": "Neo-Classical Theatre Monument with Goethe & Schiller Memorial",
     "capacity": "865 seats",
-    "historicSignificance": "Birthplace of the Weimar Republic (1919); site where Franz Liszt premiered Wagner’s Lohengrin and Humperdinck’s Hänsel und Gretel.",
+    "historicSignificance": "Site of the 1919 Weimar National Assembly and of the world premieres of Wagner's Lohengrin (1850) and Humperdinck's Hänsel und Gretel (1893).",
     "historicPremieres": [
-            {
-                  "title": "Lohengrin",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1850,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere conducted by Franz Liszt on 28 August 1850 while Wagner was in political exile in Switzerland."
-            },
-            {
-                  "title": "Hänsel und Gretel",
-                  "composer": "Engelbert Humperdinck",
-                  "premiereYear": 1893,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Conducted by a young Richard Strauss on 23 December 1893 to international acclaim."
-            }
-      ]
+      {
+        "title": "Lohengrin",
+        "composer": "Richard Wagner",
+        "premiereYear": 1850,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Franz Liszt",
+        "details": "Premiered at the Großherzogliches Hoftheater (Grand Ducal Court Theatre, predecessor house on this site) on 28 August 1850 while Wagner was in political exile in Switzerland."
+      },
+      {
+        "title": "Hänsel und Gretel",
+        "composer": "Engelbert Humperdinck",
+        "premiereYear": 1893,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Richard Strauss",
+        "details": "Premiered at the Großherzogliches Hoftheater (Grand Ducal Court Theatre, predecessor house on this site) on 23 December 1893."
+      }
+    ]
   },
   {
     "id": "teatro-della-pergola",
@@ -3781,28 +3663,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.teatrodellatoscana.it/en",
-    "description": "Constructed in 1656 by the Accademia degli Immobili, La Pergola is the oldest existing opera house in Italy and the birthplace of the modern tier-of-boxes proscenium opera house. Where Giuseppe Verdi premiered his original Macbeth in 1847.",
+    "description": "Built in 1656 in Florence for the Accademia degli Immobili, Teatro della Pergola is among the earliest surviving tiered-box proscenium opera houses in Italy. Hosted major nineteenth-century Italian premieres, including Donizetti's Parisina (1833) and Verdi's original Macbeth (1847).",
     "inauguratedYear": 1656,
     "architect": "Ferdinando Tacca",
     "architecturalStyle": "17th-Century Florentine Baroque Proscenium with Superimposed Wooden Box Tiers",
     "capacity": "1,000 seats",
-    "historicSignificance": "The world’s first horseshoe-box theatre architecture; site of the world premiere of Verdi’s Macbeth (1847) and Bellini’s I Capuleti e i Montecchi.",
+    "historicSignificance": "Early example of Italian tiered-box theatre architecture and site of the first performances of Verdi's Macbeth (1847) and Donizetti's Parisina (1833).",
     "historicPremieres": [
-            {
-                  "title": "Parisina",
-                  "composer": "Gaetano Donizetti",
-                  "premiereYear": 1833,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Premiered on 17 March 1833 starring Gilbert Duprez."
-            },
-            {
-                  "title": "Macbeth",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1847,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Verdi’s groundbreaking Shakespearean opera premiered on 14 March 1847 starring Felice Varesi."
-            }
-      ]
+      {
+        "title": "Parisina",
+        "composer": "Gaetano Donizetti",
+        "premiereYear": 1833,
+        "type": "WORLD_PREMIERE",
+        "details": "First performed on 17 March 1833 with Gilbert Duprez in the cast."
+      },
+      {
+        "title": "Macbeth",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1847,
+        "type": "WORLD_PREMIERE",
+        "details": "First version of Verdi's Shakespearean opera, premiered on 14 March 1847 with Felice Varesi in the title role."
+      }
+    ]
   },
   {
     "id": "teatro-comunale-modena",
@@ -3815,12 +3697,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatrocomunalemodena.it/lang/en/",
-    "description": "The historic municipal theatre of Modena, renamed in honor of its two legendary native vocal titans: Luciano Pavarotti and Mirella Freni (who grew up together in Modena and shared a wet nurse). ",
-    "inauguratedYear": 1838,
+    "description": "Municipal opera house of Modena, begun in 1838 and inaugurated in 1841, subsequently renamed in honor of two Modena-born singers, Luciano Pavarotti and Mirella Freni. Features a neoclassical Doric portico and a traditional Italian horseshoe auditorium.",
+    "inauguratedYear": 1841,
     "architect": "Francesco Vandelli",
     "architecturalStyle": "Neoclassical Doric Portico with Crimson & Gold Italian Horseshoe",
-    "capacity": "900 seats",
-    "historicSignificance": "Hometown theatre of Luciano Pavarotti and Mirella Freni; key Emilia-Romagna opera house."
+    "capacity": "901 seats",
+    "historicSignificance": "Civic opera house of Modena closely associated with the careers of native singers Luciano Pavarotti and Mirella Freni."
   },
   {
     "id": "teatro-giuseppe-verdi-busseto",
@@ -3833,12 +3715,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://teatroregioparma.it/luogo/teatro-giuseppe-verdi-di-busseto/",
-    "description": "Built in the 1860s right inside the medieval Rocca castle in Giuseppe Verdi’s hometown village of Busseto. Despite donating 10,000 lire for its construction, Verdi famously boycotted the grand opening and never stepped foot inside because he thought it was an extravagant waste of money for a small town!",
+    "description": "Built in the 1860s inside the medieval Rocca fortress in Giuseppe Verdi's hometown of Busseto, this miniature horseshoe theatre opened in 1868. Although Verdi contributed 10,000 lire toward its construction, he opposed the expenditure for a small town and never attended a performance there.",
     "inauguratedYear": 1868,
     "architect": "Pier Luigi Montecchini",
     "architecturalStyle": "Miniature Royal Horseshoe within 13th-Century Fortress Castle",
     "capacity": "300 seats",
-    "historicSignificance": "Built in Giuseppe Verdi’s hometown; ladies wore green (verde) in Verdi’s honor on opening night in 1868."
+    "historicSignificance": "Nineteenth-century municipal theatre built in Verdi's hometown; inaugurated in 1868 despite the composer's personal boycott."
   },
   {
     "id": "teatro-del-giglio-lucca",
@@ -3851,12 +3733,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatrodelgigliogiacomopuccini.it/it/",
-    "description": "The historic theatre of Giacomo Puccini’s Tuscan birthplace of Lucca, dating to 1675 and given its modern neoclassical form in 1819 under Duchess Maria Luisa of Bourbon. Puccini personally supervised stagings of his operas here.",
+    "description": "Municipal theatre of Lucca, originating in 1675 and rebuilt in neoclassical form in 1819 under Duchess Maria Luisa of Bourbon. Presents an annual opera season in a horseshoe auditorium with a frescoed ceiling.",
     "inauguratedYear": 1819,
     "architect": "Giovanni Lazzarini",
     "architecturalStyle": "Neoclassical Horseshoe with Frescoed Apollo Ceiling",
     "capacity": "750 seats",
-    "historicSignificance": "Giacomo Puccini’s hometown theatre; Puccini conducted and directed here during his early career."
+    "historicSignificance": "Theatre of Giacomo Puccini's native city, where the composer attended performances in his youth and later supervised productions of his operas."
   },
   {
     "id": "latvian-national-opera",
@@ -3869,12 +3751,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.lv/en/",
-    "description": "Located in the parklands along the city canal in Riga. Historical home of Richard Wagner (who was music director in Riga from 1837–1839 and conceived Der fliegende Holländer here) and home of Mariss Jansons and Elīna Garanča.",
+    "description": "Set in landscaped grounds along the city canal in Riga, the Latvian National Opera building opened in 1863 with an Ionic portico and a neo-Renaissance auditorium. Serves as Latvia's principal state opera and ballet house.",
     "inauguratedYear": 1863,
     "architect": "Ludwig Bohnstedt",
     "architecturalStyle": "Classical Ionic Portico with Neo-Renaissance Red & Gold Hall",
     "capacity": "946 seats",
-    "historicSignificance": "Where Richard Wagner conducted and conceived the acoustic layout for his Bayreuth Festspielhaus."
+    "historicSignificance": "Successor to the earlier Riga municipal theatre where Richard Wagner served as music director (1837–1839), an experience that informed his later theatrical designs at Bayreuth."
   },
   {
     "id": "irish-national-opera",
@@ -3887,21 +3769,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.irishnationalopera.ie",
-    "description": "Ireland’s official national opera company, performing in the Victorian Gaiety Theatre (1871) and the contemporary Bord Gáis Energy Theatre on Grand Canal Dock. Producing acclaimed annual seasons in Dublin and touring nationally.",
+    "description": "Ireland's national opera company (formed in 2018 through the merger of Wide Open Opera and Opera Theatre Company), presenting annual seasons in Dublin at the Victorian Gaiety Theatre (1871) and the Bord Gáis Energy Theatre on Grand Canal Dock, alongside national tours.",
     "inauguratedYear": 1871,
     "architect": "Charles J. Phipps (Gaiety Theatre)",
     "architecturalStyle": "Victorian Rococo Lyric Theatre",
     "capacity": "1,145 seats (Gaiety) / 2,111 seats (Bord Gáis)",
-    "historicSignificance": "National opera company of Ireland, producing major seasons across Dublin and touring nationally.",
+    "historicSignificance": "Principal producing opera company of the Republic of Ireland, commissioning new Irish works alongside standard repertory.",
     "historicPremieres": [
-            {
-                  "title": "The Second Violinist",
-                  "composer": "Donnacha Dennehy",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Winner of the Fedora General Opera Prize, staged internationally in London and Amsterdam."
-            }
-      ]
+      {
+        "title": "The Second Violinist",
+        "composer": "Donnacha Dennehy",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by predecessor company Wide Open Opera and Landmark Productions at the Black Box Theatre, Galway (Galway International Arts Festival), before Dublin performances at the O'Reilly Theatre; winner of the 2017 FEDORA–Generali Prize for Opera, subsequently staged in London and Amsterdam."
+      }
+    ]
   },
   {
     "id": "bass-performance-hall-fort-worth",
@@ -3914,21 +3796,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.fwopera.org",
-    "description": "Fort Worth Opera is the oldest continually performing opera company in Texas (founded 1946). Performs in the breathtaking Nancy Lee and Perry R. Bass Performance Hall, adorned with two 48-foot hand-carved limestone angels with trumpets.",
+    "description": "Founded in 1946, Fort Worth Opera is the oldest continuously operating opera company in Texas. Performs in the Nancy Lee and Perry R. Bass Performance Hall (1998), a limestone Beaux-Arts theatre featuring two 48-foot sculpted trumpeting angels on its facade.",
     "inauguratedYear": 1998,
     "architect": "David M. Schwarz",
     "architecturalStyle": "Beaux-Arts Classical Limestone with 48-foot Sculpted Angel Trumpeters",
     "capacity": "2,056 seats",
-    "historicSignificance": "Oldest opera company in Texas; celebrated for pioneering contemporary bilingual and American operas.",
+    "historicSignificance": "Oldest opera company in Texas, noted for commissioning contemporary American and bilingual operas.",
     "historicPremieres": [
-            {
-                  "title": "JFK",
-                  "composer": "David T. Little",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere opera capturing John F. Kennedy’s final night spent in Fort Worth before Dallas."
-            }
-      ]
+      {
+        "title": "JFK",
+        "composer": "David T. Little",
+        "premiereYear": 2016,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera depicting John F. Kennedy's final night in Fort Worth before his assassination in Dallas."
+      }
+    ]
   },
   {
     "id": "virginia-opera-norfolk",
@@ -3941,21 +3823,22 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://vaopera.org",
-    "description": "Designated the \"Official Opera Company of the Commonwealth of Virginia\". Performs across the state in Norfolk (the historic 1943 USO auditorium converted into the Harrison Opera House), Richmond (Carpenter Theatre), and Fairfax.",
+    "description": "Founded in 1974, Virginia Opera performs statewide in Norfolk at the Harrison Opera House (a 1943 USO auditorium converted in 1993), in Richmond at the Carpenter Theatre, and in Fairfax.",
     "inauguratedYear": 1993,
-    "architect": "G. Alan Morledge",
+    "architect": "Graham Gund (GUND Partnership) & G. Alan Morledge",
     "architecturalStyle": "Postmodern Glass Rotunda surrounding Historic Deco Theatre",
     "capacity": "1,632 seats",
-    "historicSignificance": "Official Opera Company of the Commonwealth of Virginia, founded in 1974.",
+    "historicSignificance": "Designated the Official Opera Company of the Commonwealth of Virginia; commissioned American works including Thea Musgrave's A Christmas Carol (1979).",
     "historicPremieres": [
-            {
-                  "title": "A Christmas Carol",
-                  "composer": "Thea Musgrave",
-                  "premiereYear": 1979,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned world premiere conducted by the composer; broadcast on NPR."
-            }
-      ]
+      {
+        "title": "A Christmas Carol",
+        "composer": "Thea Musgrave",
+        "premiereYear": 1979,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Peter Mark",
+        "details": "Premiered at the Norfolk Center Theater (predecessor auditorium prior to its 1993 conversion into the Harrison Opera House); company commission conducted by Peter Mark and broadcast on National Public Radio."
+      }
+    ]
   },
   {
     "id": "kentucky-opera-louisville",
@@ -3968,21 +3851,22 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://kyopera.org",
-    "description": "Founded in 1952 by Moritz von Bomhard, Kentucky Opera is the 12th-oldest opera company in the United States. Performs in the historic 1925 W.L. Lyons Brown Theatre, modeled after the John Golden Theatre in New York.",
+    "description": "Founded in 1952 by conductor Moritz von Bomhard, Kentucky Opera performs in the 1925 W. L. Lyons Brown Theatre in Louisville, an auditorium modeled on New York's John Golden Theatre.",
     "inauguratedYear": 1925,
     "architect": "Preston J. Bradshaw",
-    "architecturalStyle": "Spanish Renaissance Palace with Gilded Proscenium Arch",
+    "architecturalStyle": "Spanish Renaissance-Style Theatre with Gilded Proscenium Arch",
     "capacity": "1,400 seats",
-    "historicSignificance": "One of the oldest civic opera companies in the American South; National Historic landmark stage.",
+    "historicSignificance": "Among the earliest civic opera companies established in the American South, performing in a 1925 theatre listed on the National Register of Historic Places.",
     "historicPremieres": [
-            {
-                  "title": "The Transposed Heads",
-                  "composer": "Peggy Glanville-Hicks",
-                  "premiereYear": 1954,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Louisville Orchestra commission conducted by Moritz von Bomhard."
-            }
-      ]
+      {
+        "title": "The Transposed Heads",
+        "composer": "Peggy Glanville-Hicks",
+        "premiereYear": 1954,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Moritz von Bomhard",
+        "details": "Premiered at Columbia Auditorium in Louisville; commissioned by the Louisville Philharmonic Society and conducted by Moritz von Bomhard."
+      }
+    ]
   },
   {
     "id": "opera-san-jose",
@@ -3995,21 +3879,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operasj.org",
-    "description": "Founded in 1984 by legendary Metropolitan Opera mezzo-soprano Irene Dalis. Performs in the opulently restored 1927 California Theatre in Silicon Valley, one of the finest preserved motion picture and vaudeville palaces in the West.",
+    "description": "Founded in 1984 by mezzo-soprano Irene Dalis, Opera San José performs in the restored 1927 California Theatre, a former vaudeville and motion picture house in downtown San Jose.",
     "inauguratedYear": 1927,
     "architect": "Weeks and Day (Restored 2004)",
     "architecturalStyle": "Spanish Gothic & Moorish Renaissance Movie Palace",
     "capacity": "1,122 seats",
-    "historicSignificance": "Founded by Irene Dalis; renowned resident artist incubator for top American operatic talent in Silicon Valley.",
+    "historicSignificance": "Regional company operating a resident artists' ensemble model to develop early-career American singers.",
     "historicPremieres": [
-            {
-                  "title": "Alma Deutscher’s Cinderella",
-                  "composer": "Alma Deutscher",
-                  "premiereYear": 2017,
-                  "type": "CONTINENTAL_PREMIERE",
-                  "details": "American premiere of 12-year-old child prodigy Alma Deutscher’s full-length opera; international sensation."
-            }
-      ]
+      {
+        "title": "Alma Deutscher’s Cinderella",
+        "composer": "Alma Deutscher",
+        "premiereYear": 2017,
+        "type": "CONTINENTAL_PREMIERE",
+        "details": "United States premiere of the full-length opera composed by twelve-year-old Alma Deutscher."
+      }
+    ]
   },
   {
     "id": "brooklyn-academy-of-music",
@@ -4022,21 +3906,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.bam.org",
-    "description": "The historic opera house of the Brooklyn Academy of Music on Lafayette Avenue. America’s oldest continuously operating performing arts center (founded 1861), famed for the visionary Next Wave Festival and Philip Glass premieres.",
+    "description": "Opened in 1908 on Lafayette Avenue in Brooklyn as the main lyric theatre of the Brooklyn Academy of Music (founded in 1861). Houses visiting international opera companies and contemporary stage works, notably through the annual Next Wave Festival.",
     "inauguratedYear": 1908,
     "architect": "Herts & Tallant",
-    "architecturalStyle": "Beaux-Arts Classical Brick & Terracotta Monument",
-    "capacity": "2,090 seats",
-    "historicSignificance": "Epicentre of avant-garde and progressive American opera; historic home to Enrico Caruso, Geraldine Farrar, and Philip Glass.",
+    "architecturalStyle": "Beaux-Arts Classical Brick and Terracotta Auditorium",
+    "capacity": "2,109 seats",
+    "historicSignificance": "Major New York venue for contemporary and experimental opera, hosting early twentieth-century appearances by Enrico Caruso and Geraldine Farrar as well as later stagings by Philip Glass.",
     "historicPremieres": [
-            {
-                  "title": "Songs and Stories from Moby Dick",
-                  "composer": "Laurie Anderson",
-                  "premiereYear": 1999,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Groundbreaking multimedia opera world premiere commissioned and staged by BAM Next Wave Festival."
-            }
-      ]
+      {
+        "title": "Songs and Stories from Moby Dick",
+        "composer": "Laurie Anderson",
+        "premiereYear": 1999,
+        "type": "HISTORIC_STAGING",
+        "details": "Multimedia stage work world-premiered in Dallas in April 1999 and presented later that year at the BAM Next Wave Festival."
+      }
+    ]
   },
   {
     "id": "bravo-vail-music-festival",
@@ -4051,12 +3935,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.bravovail.org",
     "summerOrchestralResidency": "New York Philharmonic, The Philadelphia Orchestra & Dallas Symphony Orchestra",
-    "description": "Set dramatically against the Colorado Rocky Mountains at 8,150 feet, Bravo! Vail hosts major international orchestras annually, staging grand symphonic opera performances and masterworks with world-class summer residencies including The Philadelphia Orchestra, the New York Philharmonic, Dallas Symphony, and Academy of St Martin in the Fields at the Gerald R. Ford Amphitheater (2,800 capacity: 1,260 pavilion seats + 1,540 lawn) and valley-wide venues.",
+    "description": "Held at an elevation of 8,150 feet in the Colorado Rocky Mountains since 1987, the festival hosts summer residencies by The Philadelphia Orchestra, the New York Philharmonic, the Dallas Symphony Orchestra, and the Academy of St Martin in the Fields. Principal concerts take place at the 2,800-capacity Gerald R. Ford Amphitheater (1,260 pavilion seats and 1,540 lawn spaces) and valley-wide venues.",
     "inauguratedYear": 1987,
-    "architect": "Gerald R. Ford Amphitheater Pavilion Design",
     "architecturalStyle": "Open-Air Mountain Alpine Amphitheater",
     "capacity": "2,800 total (1,260 pavilion seats + 1,540 lawn)",
-    "historicSignificance": "Renowned American high-altitude summer festival hosting full-scale concert opera with premier world orchestras under Yannick Nézet-Séguin."
+    "historicSignificance": "High-altitude American summer orchestral festival presenting concert operas alongside symphonic residencies, including performances under Yannick Nézet-Séguin."
   },
   {
     "id": "nationaltheater-mannheim",
@@ -4069,28 +3952,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.nationaltheater-mannheim.de",
-    "description": "One of Germany’s oldest municipal theatres, founded in 1779 by Elector Karl Theodor. Famous in operatic and theatrical history as the home of the Mannheim School orchestra that astonished young Mozart.",
+    "description": "Municipal theatre in Mannheim tracing its institutional origins to 1779; its present post-war modernist complex with two main stages opened in 1957. Operates as a four-division repertoire house encompassing opera, drama, ballet, and youth theatre.",
     "inauguratedYear": 1957,
     "architect": "Gerhard Weber",
     "architecturalStyle": "Post-War Modernist Dual Theatre Complex",
     "capacity": "1,152 seats",
-    "historicSignificance": "Birthplace of German civic theatre; historical crucible for Schiller and Mozart; major four-division stage.",
+    "historicSignificance": "Early German civic theatre associated with the Mannheim court orchestra, Ignaz Holzbauer's German-language opera Günther von Schwarzburg (1777), and the premiere of Schiller's Die Räuber (1782).",
     "historicPremieres": [
-            {
-                  "title": "Gunther von Schwarzburg",
-                  "composer": "Ignaz Holzbauer",
-                  "premiereYear": 1777,
-                  "type": "WORLD_PREMIERE",
-                  "details": "German opera praised profusely by Wolfgang Amadeus Mozart."
-            },
-            {
-                  "title": "Die Räuber",
-                  "composer": "Friedrich Schiller (Play with music)",
-                  "premiereYear": 1782,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epochal premiere establishing German national drama."
-            }
-      ]
+      {
+        "title": "Günther von Schwarzburg",
+        "composer": "Ignaz Holzbauer",
+        "premiereYear": 1777,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Mannheim Palace Court Theatre (Hoftheater im Schloss), prior to the founding of the Nationaltheater Mannheim in 1779; early German-language serious opera admired by Mozart for its orchestral writing and dramatic declamation."
+      },
+      {
+        "title": "Die Räuber",
+        "composer": "Friedrich Schiller (Play with music)",
+        "premiereYear": 1782,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the original Nationaltheater Mannheim (predecessor building in the former Zeughaus, destroyed in 1943); first performance of Friedrich Schiller's play with incidental music, a foundational work of German Sturm und Drang theatre."
+      }
+    ]
   },
   {
     "id": "garsington-opera",
@@ -4104,12 +3987,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.garsingtonopera.org",
-    "description": "One of Britain’s most prestigious summer country-house opera festivals, performing in an award-winning Japanese-pavilion-inspired transparent glass theatre set amid the Chiltern Hills on the Wormsley Estate. ",
+    "description": "British summer country-house opera festival performing since 2011 in a demountable glass-and-steel pavilion inspired by Japanese architecture on the Wormsley Estate in the Chiltern Hills.",
     "inauguratedYear": 2011,
     "architect": "Robin Snell and Partners",
     "architecturalStyle": "Contemporary Lightweight Demountable Glass & Steel Pavilion",
     "capacity": "600 seats",
-    "historicSignificance": "Celebrated UK country opera festival renowned for Strauss, Mozart, and discoveries of rare repertoire."
+    "historicSignificance": "English summer festival noted for productions of Richard Strauss, Mozart, and rarely staged repertory."
   },
   {
     "id": "slovak-national-theatre",
@@ -4122,21 +4005,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://snd.sk/en",
-    "description": "Standing proudly on Hviezdoslav Square, this jewel was designed by celebrated Viennese theatre architects Fellner & Helmer in Neo-Renaissance style. It serves as Slovakia’s premier opera stage serving as Slovakia’s premier opera stage.",
+    "description": "Built in 1886 on Hviezdoslav Square in Bratislava to Neo-Renaissance designs by the Viennese architectural firm Fellner & Helmer. Serves as the historical home of the Slovak National Theatre opera company.",
     "inauguratedYear": 1886,
     "architect": "Ferdinand Fellner & Hermann Helmer",
     "architecturalStyle": "Neo-Renaissance Horseshoe Theatre with Ganymede’s Fountain",
     "capacity": "611 seats",
-    "historicSignificance": "National lyric stage of Slovakia; cradle of Slovak vocal artists including Peter Dvorský and Edita Gruberová.",
+    "historicSignificance": "Principal nineteenth-century lyric theatre of Slovakia, central to the development of Slovak national opera and singers including Peter Dvorský and Edita Gruberová.",
     "historicPremieres": [
-            {
-                  "title": "Krútňava (The Whirlpool)",
-                  "composer": "Eugen Suchoň",
-                  "premiereYear": 1949,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The national opera of Slovakia, premiering on 10 December 1949."
-            }
-      ]
+      {
+        "title": "Krútňava (The Whirlpool)",
+        "composer": "Eugen Suchoň",
+        "premiereYear": 1949,
+        "type": "WORLD_PREMIERE",
+        "details": "Foundational Slovak national opera, first performed on 10 December 1949."
+      }
+    ]
   },
   {
     "id": "teatr-wielki-poznan",
@@ -4149,12 +4032,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera.poznan.pl/en",
-    "description": "Designed by Munich architect Max Littmann with an iconic Pegasus surmounting its neoclassical portico, this is one of Poland’s leading historic opera companies with a distinguished historic ensemble.",
+    "description": "Opened in 1910 to designs by Munich architect Max Littmann, featuring a neoclassical Ionic portico surmounted by a sculpture of Pegasus. Houses the resident opera and ballet companies of Poznań.",
     "inauguratedYear": 1910,
     "architect": "Max Littmann",
-    "architecturalStyle": "Neoclassical with Ionic Portico and Pegasus Crest",
+    "architecturalStyle": "Neoclassical Theatre with Ionic Portico and Pegasus Crest",
     "capacity": "858 seats",
-    "historicSignificance": "Historic lyric temple of Greater Poland; premier center for the operas of Stanisław Moniuszko and Karol Szymanowski."
+    "historicSignificance": "Principal opera house of the Greater Poland region, named after Stanisław Moniuszko and noted for productions of works by Moniuszko and Karol Szymanowski."
   },
   {
     "id": "odesa-national-opera",
@@ -4167,23 +4050,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operahouse.od.ua/en",
-    "description": "One of the most magnificent opera houses in Eastern Europe, designed by Fellner & Helmer in Italian Baroque and French Rococo styles. Famed worldwide for its horseshoe hall and peerless acoustics; visited and conducted by Tchaikovsky, Rimsky-Korsakov, and Rachmaninoff.",
+    "description": "Designed by Ferdinand Fellner and Hermann Helmer and opened in 1887 in Italian Neo-Baroque and French Rococo styles. Its horseshoe auditorium has hosted conductors and composers including Tchaikovsky, Rimsky-Korsakov, and Rachmaninoff.",
     "inauguratedYear": 1887,
     "architect": "Ferdinand Fellner & Hermann Helmer",
     "architecturalStyle": "Neo-Baroque / French Rococo Horseshoe Theatre",
     "capacity": "1,664 seats",
-    "historicSignificance": "Acoustic wonder of the Black Sea; legendary stage trodden by Feodor Chaliapin, Enrico Caruso, and Anna Pavlova.",
-    "historicPremieres": [
-            {
-                  "title": "Taras Bulba",
-                  "composer": "Mykola Lysenko",
-                  "premiereYear": 1924,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "First professional staged world premiere of Lysenko's epic national opera, based on Nikolai Gogol's Cossack novel.",
-                  "commissionContext": "Posthumously orchestrated and brought to full theatrical life in Odesa, establishing Ukrainian operatic identity on the grand stage."
-            }
-      ]
+    "historicSignificance": "Major 19th-century Eastern European opera house, visited by Tchaikovsky, Chaliapin, Caruso, and Anna Pavlova."
   },
   {
     "id": "lviv-national-opera",
@@ -4196,12 +4068,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera.lviv.ua/en",
-    "description": "An architectural masterwork designed by Zygmunt Gorgolewski in Viennese Neo-Renaissance and Neo-Baroque styles over the subterranean Poltva River. Named after the supreme Ukrainian dramatic soprano Solomiya Krushelnytska who saved Puccini’s Madama Butterfly.",
+    "description": "Inaugurated in 1900 to designs by Zygmunt Gorgolewski in Viennese Neo-Renaissance and Neo-Baroque styles, constructed over the vaulted channel of the Poltva River. Named in honor of Ukrainian dramatic soprano Solomiya Krushelnytska.",
     "inauguratedYear": 1900,
     "architect": "Zygmunt Gorgolewski",
     "architecturalStyle": "Viennese Neo-Renaissance & Neo-Baroque with Sculptural Attica",
     "capacity": "1,100 seats",
-    "historicSignificance": "Architectural pride of Western Ukraine; historic home stage of legendary soprano Solomiya Krushelnytska."
+    "historicSignificance": "Major turn-of-the-century opera house of Western Ukraine, associated with soprano Solomiya Krushelnytska, who appeared there before and after her 1904 Brescia performance in Puccini's revised Madama Butterfly."
   },
   {
     "id": "lithuanian-national-opera",
@@ -4214,12 +4086,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.lt/en",
-    "description": "Located along the Neris River in Vilnius, this bold modernist opera palace designed by Elena Nijolė Bučiūtė is the national stage of Lithuania, featuring custom amber glass chandeliers, vast acoustics and rich acoustics.",
+    "description": "Opened in 1974 near the Neris River in Vilnius to designs by architect Elena Nijolė Bučiūtė. Serves as Lithuania's national opera and ballet theatre, featuring red brick facades and amber-glass interior lighting.",
     "inauguratedYear": 1974,
     "architect": "Elena Nijolė Bučiūtė",
-    "architecturalStyle": "Late Modernist / Brutalist Glass & Red Brick Monument",
+    "architecturalStyle": "Late Modernist / Brutalist Glass and Red Brick Building",
     "capacity": "1,142 seats",
-    "historicSignificance": "Supreme lyrical institution of Lithuania; renowned for innovative stagings directed by Robert Wilson and Anthony Minghella."
+    "historicSignificance": "National lyric institution of Lithuania, presenting classical repertory alongside international co-productions staged by directors such as Robert Wilson and Anthony Minghella."
   },
   {
     "id": "klaipeda-state-music-theatre",
@@ -4232,12 +4104,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://klaipedosmuzikinis.lt/en",
-    "description": "The leading performing arts house on Lithuania’s Baltic coastline, recently completely reconstructed into a state-of-the-art wave-inspired acoustic hall. Staging maritime open-air and indoor opera productions.",
+    "description": "Located in the port city of Klaipėda on Lithuania's Baltic coast, the Klaipėda State Music Theatre was reconstructed and reopened in 2024 as a contemporary acoustic hall. The company stages indoor operatic and ballet seasons alongside open-air summer productions.",
     "inauguratedYear": 2024,
-    "architect": "Marius Šlančius",
+    "architect": "Studio Gollwitzer Architekten & UAB Inžinerinė mintis (interior by MAMA Architects / Marius Mateika)",
     "architecturalStyle": "Contemporary Baltic Maritime Acoustic Theatre",
-    "capacity": "700 seats",
-    "historicSignificance": "Baltic seacoast opera hub; famous for epic open-air maritime productions staged in historic shipyard dry docks."
+    "capacity": "585 seats (Sea Hall)",
+    "historicSignificance": "Lithuania's primary coastal lyric theatre, noted for open-air productions staged in historic shipyard dry docks."
   },
   {
     "id": "daegu-opera-house",
@@ -4250,12 +4122,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.daeguoperahouse.org/eng/",
-    "description": "The first dedicated opera house in South Korea, completed in 2003 with an exterior curved like a grand piano. Host of the acclaimed annual Daegu International Opera Festival.",
+    "description": "Completed in 2003, South Korea's first purpose-built opera house features an exterior curved in the profile of a grand piano and a horseshoe-shaped auditorium. Serves as the venue for the annual Daegu International Opera Festival.",
     "inauguratedYear": 2003,
     "architect": "Samoo Architects & Engineers",
-    "architecturalStyle": "Postmodern Grand Piano Curves with High-Acoustic Horseshoe",
+    "architecturalStyle": "Postmodern Curved Exterior with Horseshoe Auditorium",
     "capacity": "1,490 seats",
-    "historicSignificance": "South Korea’s premier dedicated lyric stage; host of the Daegu International Opera Festival uniting European and Asian companies."
+    "historicSignificance": "South Korea's earliest dedicated opera building and host of an annual international festival bringing together Asian and European companies."
   },
   {
     "id": "canadian-opera-company",
@@ -4268,28 +4140,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.coc.ca",
-    "description": "Canada’s largest opera company and premier international lyric institution, performing in the Four Seasons Centre—Canada’s first purpose-built opera palace, celebrated for world-class acoustics engineered by Sound Space Design.",
+    "description": "Canada's largest opera company, based since 2006 at the Four Seasons Centre for the Performing Arts in Toronto. Designed by Diamond Schmitt Architects with acoustics by Sound Space Design, it was Canada's first purpose-built opera house.",
     "inauguratedYear": 2006,
     "architect": "Jack Diamond (Diamond Schmitt Architects)",
     "architecturalStyle": "Contemporary European Horseshoe with Acoustic Floating Plaster Shell",
     "capacity": "2,071 seats",
-    "historicSignificance": "Canada’s flagship opera house; acclaimed for international co-productions and landmark complete Ring Cycle cycles directed by François Girard and Robert Lepage.",
+    "historicSignificance": "Principal Canadian opera institution, noted for international co-productions and staged cycles of Wagner's Ring.",
     "historicPremieres": [
-            {
-                  "title": "Louis Riel",
-                  "composer": "Harry Somers",
-                  "premiereYear": 1967,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Canada’s Centennial grand opera masterwork."
-            },
-            {
-                  "title": "The Golden Ass",
-                  "composer": "Randolph Peters / Robertson Davies",
-                  "premiereYear": 1999,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Davies’ final libretto premiered with Canadian soprano Maureen Forrester."
-            }
-      ]
+      {
+        "title": "Louis Riel",
+        "composer": "Harry Somers",
+        "premiereYear": 1967,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the O'Keefe Centre (predecessor house); three-act opera commissioned for the 1967 Canadian Centennial."
+      },
+      {
+        "title": "The Golden Ass",
+        "composer": "Randolph Peters",
+        "premiereYear": 1999,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Hummingbird Centre (formerly O'Keefe Centre, predecessor house); opera on Robertson Davies's final libretto, featuring contralto Maureen Forrester."
+      }
+    ]
   },
   {
     "id": "opera-de-montreal",
@@ -4302,28 +4174,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operademontreal.com/en",
-    "description": "The premier French-language opera company in North America, performing at Place des Arts in Montreal. Acclaimed for innovative commissions, international star casts, and nurturing young Canadian artists at the Atelier lyrique.",
+    "description": "Francophone opera company performing in Salle Wilfrid-Pelletier (1963) at Place des Arts in Montreal. Presents international repertory and commissions alongside young-artist training at the Atelier lyrique.",
     "inauguratedYear": 1963,
     "architect": "Affleck, Desbarats, Dimakopoulos, Lebensold & Sise",
-    "architecturalStyle": "Modernist Grand Concert Hall with Italian Proscenium",
-    "capacity": "2,982 seats",
-    "historicSignificance": "Quebec’s national lyric institution; famed for world premiere of Pink Floyd’s operatic adaptation Another Brick in the Wall.",
+    "architecturalStyle": "Modernist Concert Hall with Italian Proscenium",
+    "capacity": "2,996 seats",
+    "historicSignificance": "Principal opera company of Quebec, noted for French-language repertoire and new commissions including Julien Bilodeau's Another Brick in the Wall (2017).",
     "historicPremieres": [
-            {
-                  "title": "Nelligan",
-                  "composer": "André Gagnon / Michel Tremblay",
-                  "premiereYear": 1990,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Romantic Quebecois opera celebrating poet Émile Nelligan."
-            },
-            {
-                  "title": "Another Brick in the Wall: The Opera",
-                  "composer": "Julien Bilodeau / Roger Waters",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epochal operatic transformation of Roger Waters’ legendary concept album."
-            }
-      ]
+      {
+        "title": "Nelligan",
+        "composer": "André Gagnon / Michel Tremblay",
+        "premiereYear": 1990,
+        "type": "HISTORIC_STAGING",
+        "details": "Commissioned by Opéra de Montréal; world-premiered at the Grand Théâtre de Québec in February 1990 before its Montreal run at Théâtre Maisonneuve (Place des Arts)."
+      },
+      {
+        "title": "Another Brick in the Wall: The Opera",
+        "composer": "Julien Bilodeau / Roger Waters",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "Operatic adaptation of Roger Waters's 1979 rock concept album."
+      }
+    ]
   },
   {
     "id": "vancouver-opera",
@@ -4336,21 +4208,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.vancouveropera.ca",
-    "description": "Western Canada’s flagship opera company, founded in 1959. Performs at the civic Queen Elizabeth Theatre and is celebrated for historical debuts by Dame Joan Sutherland and Marilyn Horne under maestro Richard Bonynge.",
+    "description": "Founded in 1959, Vancouver Opera performs at the civic Queen Elizabeth Theatre in downtown Vancouver. Its early seasons featured notable North American appearances by Joan Sutherland and Marilyn Horne under conductor Richard Bonynge.",
     "inauguratedYear": 1959,
     "architect": "Affleck, Desbarats, Dimakopoulos, Lebensold & Sise",
     "architecturalStyle": "Mid-Century Modernist Civic Hall",
     "capacity": "2,765 seats",
-    "historicSignificance": "Pacific Canada’s leading opera producer; catalyst for Joan Sutherland’s legendary North American triumphs.",
+    "historicSignificance": "Principal opera company of British Columbia, associated with early North American engagements of Joan Sutherland and contemporary Canadian commissions.",
     "historicPremieres": [
-            {
-                  "title": "The Overcoat",
-                  "composer": "James Rolfe / Morris Panych",
-                  "premiereYear": 2018,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed modern Canadian adaptation of Gogol’s story."
-            }
-      ]
+      {
+        "title": "The Overcoat",
+        "composer": "James Rolfe / Morris Panych",
+        "premiereYear": 2018,
+        "type": "HISTORIC_STAGING",
+        "details": "Co-commissioned by Vancouver Opera, Tapestry Opera, and Canadian Stage; world-premiered in Toronto in March 2018 before its Vancouver premiere at the Vancouver Playhouse."
+      }
+    ]
   },
   {
     "id": "calgary-opera",
@@ -4363,28 +4235,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://calgaryopera.com",
-    "description": "Founded in 1972, Calgary Opera has grown into one of North America’s most prolific commissioners of new Canadian opera, presenting full-scale productions at the Southern Alberta Jubilee Auditorium.",
-    "inauguratedYear": 1955,
+    "description": "Founded in 1972, Calgary Opera presents its mainstage seasons at the Southern Alberta Jubilee Auditorium (begun in 1955 and opened in 1957). Maintains an active commissioning program for full-scale Canadian operas.",
+    "inauguratedYear": 1957,
     "architect": "Rule Wynn and Rule",
     "architecturalStyle": "Mid-Century Modernist Prairie Hall",
-    "capacity": "2,538 seats",
-    "historicSignificance": "Pioneered original Canadian full-scale operas including John Estacio’s Filumena and Bramwell Tovey’s The Inventor.",
+    "capacity": "2,523 seats",
+    "historicSignificance": "Major Western Canadian commissioner of original full-length operas, including John Estacio's Filumena and Bramwell Tovey's The Inventor.",
     "historicPremieres": [
-            {
-                  "title": "Filumena",
-                  "composer": "John Estacio / John Murrell",
-                  "premiereYear": 2003,
-                  "type": "WORLD_PREMIERE",
-                  "details": "One of the most performed Canadian operas in history, based on the life of Florence Losandro."
-            },
-            {
-                  "title": "The Inventor",
-                  "composer": "Bramwell Tovey / John Murrell",
-                  "premiereYear": 2011,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Original opera commissioned and premiered in Calgary."
-            }
-      ]
+      {
+        "title": "Filumena",
+        "composer": "John Estacio / John Murrell",
+        "premiereYear": 2003,
+        "type": "WORLD_PREMIERE",
+        "details": "Frequently revived Canadian opera based on the life of Florence Losandro."
+      },
+      {
+        "title": "The Inventor",
+        "composer": "Bramwell Tovey / John Murrell",
+        "premiereYear": 2011,
+        "type": "WORLD_PREMIERE",
+        "details": "Original full-length opera commissioned by Calgary Opera and first performed at the Jubilee Auditorium."
+      }
+    ]
   },
   {
     "id": "edmonton-opera",
@@ -4397,12 +4269,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.edmontonopera.com",
-    "description": "Western Canada’s oldest professional opera company, founded in 1963 by local music lovers. Performs at the Northern Alberta Jubilee Auditorium; historic stage for Beverly Sills, Plácido Domingo, and Maureen Forrester.",
-    "inauguratedYear": 1955,
+    "description": "Founded in 1963, Edmonton Opera is the oldest professional opera company in Alberta. Performs at the Northern Alberta Jubilee Auditorium (opened 1957), where early guest artists included Beverly Sills and Maureen Forrester.",
+    "inauguratedYear": 1957,
     "architect": "Rule Wynn and Rule",
     "architecturalStyle": "Mid-Century Modernist Hall",
-    "capacity": "2,534 seats",
-    "historicSignificance": "Alberta’s oldest professional opera company; celebrated for grand traditional stagings in Edmonton."
+    "capacity": "2,538 seats",
+    "historicSignificance": "Alberta's earliest professional opera organization, presenting mainstage repertory in Edmonton since 1963."
   },
   {
     "id": "pacific-opera-victoria",
@@ -4415,21 +4287,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://pacificopera.ca",
-    "description": "Located in the historic 1913 Edwardian Royal Theatre on Vancouver Island. Acclaimed across Canada for adventurous repertoire, boutique casting, and regular commissions.",
+    "description": "Performing in the 1913 Edwardian Royal Theatre in Victoria on Vancouver Island, Pacific Opera Victoria is a regional Canadian company. Its seasons pair standard operatic repertory with twentieth-century works and newly commissioned Canadian chamber operas.",
     "inauguratedYear": 1913,
-    "architect": "William D'Oyly Rochfort",
+    "architect": "William D'Oyly Hamilton Rochfort, Eben W. Sankey & William Kingsley",
     "architecturalStyle": "Edwardian Beaux-Arts Historic Theatre",
     "capacity": "1,416 seats",
-    "historicSignificance": "Premier boutique opera company of Western Canada; celebrated for commissioning Canadian chamber operas.",
+    "historicSignificance": "Regional Western Canadian opera company active in commissioning new Canadian chamber operas.",
     "historicPremieres": [
-            {
-                  "title": "Missing",
-                  "composer": "Brian Current / Marie Clements",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Poignant co-commission giving voice to missing and murdered Indigenous women in Canada."
-            }
-      ]
+      {
+        "title": "Missing",
+        "composer": "Brian Current / Marie Clements",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "Co-commissioned and co-produced with City Opera Vancouver, addressing missing and murdered Indigenous women in Canada, with world premiere runs in Vancouver and Victoria in November 2017."
+      }
+    ]
   },
   {
     "id": "theatro-municipal-rio-de-janeiro",
@@ -4442,21 +4314,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "http://theatromunicipal.rj.gov.br/",
-    "description": "One of the most opulent opera palaces in the Western Hemisphere, standing prominently on Cinelândia in downtown Rio. Inspired directly by Charles Garnier’s Paris Opéra, with gilded balconies, Carrara marble, and French crystal chandeliers.",
+    "description": "Opened in 1909 on Cinelândia square in central Rio de Janeiro. Modeled on Charles Garnier's Palais Garnier, the building incorporates gilded balconies, Carrara marble, and French crystal chandeliers.",
     "inauguratedYear": 1909,
     "architect": "Francisco de Oliveira Passos & Albert Guilbert",
     "architecturalStyle": "Belle Époque Beaux-Arts & Art Nouveau with Parisian Gilded Façade",
     "capacity": "2,252 seats",
-    "historicSignificance": "Brazil’s supreme Belle Époque opera palace; historic stage of Maria Callas, Enrico Caruso, Arturo Toscanini, and Heitor Villa-Lobos.",
+    "historicSignificance": "Principal early 20th-century opera house in Brazil; hosted performances by Arturo Toscanini, Enrico Caruso, Maria Callas, and Heitor Villa-Lobos.",
     "historicPremieres": [
-            {
-                  "title": "Izaht",
-                  "composer": "Heitor Villa-Lobos",
-                  "premiereYear": 1958,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Villa-Lobos’ dramatic opera premiered under his own direction."
-            }
-      ]
+      {
+        "title": "Izaht",
+        "composer": "Heitor Villa-Lobos",
+        "premiereYear": 1958,
+        "type": "WORLD_PREMIERE",
+        "details": "Four-act opera by Villa-Lobos, receiving its first full theatrical staging at the Theatro Municipal on 13 December 1958."
+      }
+    ]
   },
   {
     "id": "theatro-da-paz",
@@ -4469,12 +4341,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://theatrodapaz.com.br",
-    "description": "The first grand opera house built in the Amazon basin during the Rubber Boom, predating Manaus by nearly 20 years. Built with materials imported from Europe, overlooking Praça da República in Belém.",
+    "description": "Opened in 1878 overlooking the Praça da República in Belém, the Theatro da Paz was built during the Amazon Rubber Boom using materials imported from Europe, including Corinthian columns and Italian ceiling frescoes. It was the first large-scale Neoclassical opera house constructed in the Amazon basin, predating Manaus by nearly twenty years.",
     "inauguratedYear": 1878,
     "architect": "José Tibúrcio de Magalhães",
     "architecturalStyle": "Neoclassical with Corinthian Columns & Italian Fresco Murals",
     "capacity": "900 seats",
-    "historicSignificance": "Amazonia’s oldest historic opera palace; hosts the annual Festival de Ópera do Theatro da Paz.",
+    "historicSignificance": "Oldest nineteenth-century opera house in the Amazon region; annual host of the Festival de Ópera do Theatro da Paz.",
     "seasonalOnly": false
   },
   {
@@ -4488,21 +4360,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://teatrosolis.org.uy",
-    "description": "Uruguay’s oldest and most prestigious national theatre, opened in 1856 in Montevideo’s Ciudad Vieja. Named after Spanish navigator Juan Díaz de Solís; renowned for its elliptical auditorium and pristine acoustics.",
+    "description": "Inaugurated in 1856 in Montevideo's Ciudad Vieja and named after the navigator Juan Díaz de Solís, Teatro Solís is Uruguay's oldest theatre. Features a neoclassical Corinthian portico and an elliptical horseshoe auditorium.",
     "inauguratedYear": 1856,
     "architect": "Carlo Zucchi & Francisco Xavier de Garmendia",
     "architecturalStyle": "Neoclassical Horseshoe with Corinthian Portico",
     "capacity": "1,250 seats",
-    "historicSignificance": "Oldest major opera house in South America; host to Enrico Caruso, Arturo Toscanini, Anna Pavlova, and Arthur Rubinstein.",
+    "historicSignificance": "One of the oldest surviving major opera houses in South America, hosting appearances by Enrico Caruso, Arturo Toscanini, Anna Pavlova, and Arthur Rubinstein.",
     "historicPremieres": [
-            {
-                  "title": "La Parisina",
-                  "composer": "Tomás Giribaldi",
-                  "premiereYear": 1878,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first Uruguayan national opera in history, premiered on 14 September 1878 to wild acclaim."
-            }
-      ]
+      {
+        "title": "La Parisina",
+        "composer": "Tomás Giribaldi",
+        "premiereYear": 1878,
+        "type": "WORLD_PREMIERE",
+        "details": "Considered the first Uruguayan national opera, first performed on 14 September 1878."
+      }
+    ]
   },
   {
     "id": "teatro-colon-bogota",
@@ -4515,12 +4387,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.eneldelia.gov.co/",
-    "description": "Colombia’s National Theatre, built to celebrate the fourth centenary of the discovery of America. Designed by Italian architect Pietro Cantini in Neoclassical style with exquisite ornate plasterwork and a ceiling painted by Filippo Mastellari.",
+    "description": "Colombia's National Theatre, inaugurated in 1892 to mark the fourth centenary of Columbus's arrival in the Americas. Designed by Italian architect Pietro Cantini in neoclassical style with gilded plasterwork and a ceiling painted by Filippo Mastellari.",
     "inauguratedYear": 1892,
     "architect": "Pietro Cantini",
     "architecturalStyle": "Neoclassical Italian Horseshoe with Gilded Frescoes",
     "capacity": "785 seats",
-    "historicSignificance": "Declared a National Monument of Colombia in 1975; home to the National Symphony Orchestra of Colombia and national opera productions."
+    "historicSignificance": "Declared a National Monument of Colombia in 1975; serves as a venue for national opera productions and the National Symphony Orchestra of Colombia."
   },
   {
     "id": "teatro-municipal-de-lima",
@@ -4532,12 +4404,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -77.0347,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "The historic municipal opera theatre of Peru’s capital city, inaugurated in 1920 as the Teatro Forero. Restored to magnificence following a 1998 fire, featuring Louis XVI-inspired ornamentation, marble staircases, and an Italian horseshoe auditorium.",
+    "description": "Municipal opera theatre of Lima, inaugurated in 1920 as the Teatro Forero and restored (reopening in 2010) following a fire in 1998. Features Louis XVI-style interior ornamentation, marble staircases, and an Italian horseshoe auditorium.",
     "inauguratedYear": 1920,
     "architect": "Alfredo Viale",
     "architecturalStyle": "Neo-Renaissance / Louis XVI Italian Horseshoe",
-    "capacity": "1,022 seats",
-    "historicSignificance": "Historical center of Peruvian operatic life; stage for legendary Peruvian tenor Alejandro Granda and visiting international troupes."
+    "capacity": "1,181 seats",
+    "historicSignificance": "Principal civic theatre of Peruvian operatic life, hosting Peruvian tenor Alejandro Granda and visiting international companies."
   },
   {
     "id": "teatro-del-libertador-san-martin",
@@ -4550,12 +4422,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "http://cultura.cba.gov.ar/teatrodellibertador/",
-    "description": "Designed by Francesco Tamburini (the Italian architect who designed Buenos Aires’ Teatro Colón), this 1891 opera house in Córdoba is celebrated as an acoustic masterpiece and Argentina’s finest historic provincial lyric stage.",
+    "description": "Inaugurated in 1891 in Córdoba to Italian Renaissance Revival designs by Francesco Tamburini, who also drew the original plans for Buenos Aires's Teatro Colón. Houses a gilded cast-iron and masonry horseshoe auditorium.",
     "inauguratedYear": 1891,
     "architect": "Francesco Tamburini",
     "architecturalStyle": "Italian Renaissance Revival with Gilded Iron Horseshoe",
     "capacity": "1,000 seats",
-    "historicSignificance": "Argentina’s foremost historic provincial opera house; shared architectural parentage with the legendary Teatro Colón."
+    "historicSignificance": "Principal nineteenth-century provincial opera house in Argentina, sharing its architect Francesco Tamburini with the Teatro Colón in Buenos Aires."
   },
   {
     "id": "opera-idaho-egyptian-theatre",
@@ -4568,12 +4440,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://operaidaho.org",
-    "description": "Founded in 1973, Opera Idaho is Idaho’s premier professional opera company, staging grand operas, operettas, and recitals in Boise’s historic 1927 Egyptian Theatre—one of the few remaining Egyptian Revival movie palaces in the United States.",
+    "description": "Founded in 1973, Opera Idaho stages operas, operettas, and recitals in Boise's 1927 Egyptian Theatre. The venue is one of the few surviving Egyptian Revival cinemas from the 1920s in the United States.",
     "inauguratedYear": 1927,
     "architect": "Tourtellotte & Hummel",
-    "architecturalStyle": "Egyptian Revival Theatrical Jewel Box with Scarab Motifs",
+    "architecturalStyle": "Egyptian Revival Theatre with Scarab Motifs",
     "capacity": "740 seats",
-    "historicSignificance": "The only professional opera company in the state of Idaho; preserves vibrant lyric opera in the Mountain West."
+    "historicSignificance": "Professional opera company of Idaho, performing in a preserved 1927 Egyptian Revival theatre."
   },
   {
     "id": "utah-opera-capitol-theatre",
@@ -4586,21 +4458,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://utahopera.org",
-    "description": "Founded in 1978 by baritone Glade Peterson, Utah Opera performs four grand productions each season at the historic 1913 Capitol Theatre. Combined with the Utah Symphony, it forms one of the premier integrated musical organizations in North America.",
+    "description": "Founded in 1978 by baritone Glade Peterson, Utah Opera presents its annual season at the restored 1913 Capitol Theatre in Salt Lake City. Merged with the Utah Symphony, the combined organization maintains a resident orchestra, artist studio, and production shop.",
     "inauguratedYear": 1913,
     "architect": "G. Albert Lansburgh",
     "architecturalStyle": "Italian Renaissance Revival with Classical Terra Cotta",
     "capacity": "1,876 seats",
-    "historicSignificance": "Flagship opera institution of the Great Basin and Intermountain West; nationally recognized for its resident artist studio and set construction shop.",
-    "historicPremieres": [
-            {
-                  "title": "The Invention of Morel",
-                  "composer": "Stewart Copeland",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Sci-fi chamber opera world premiere composed by The Police drummer Stewart Copeland, co-produced with Chicago Opera Theater."
-            }
-      ]
+    "historicSignificance": "Primary professional opera company of the Intermountain West, operating jointly with the Utah Symphony."
   },
   {
     "id": "lyric-opera-of-kansas-city",
@@ -4613,21 +4476,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://kcopera.org",
-    "description": "Serving the heartland across Missouri and Kansas since 1958, the Lyric Opera of Kansas City performs in the sweeping Moshe Safdie-designed Muriel Kauffman Theatre. Famed for championing American opera in English and national co-commissions.",
+    "description": "Founded in 1958, the Lyric Opera of Kansas City performs in the Muriel Kauffman Theatre at the Kauffman Center for the Performing Arts (2011), designed by Moshe Safdie. Presents standard repertory alongside American operas and national co-commissions.",
     "inauguratedYear": 2011,
     "architect": "Moshe Safdie",
     "architecturalStyle": "Contemporary Sculptural Shell with Acoustic Beechwood Interior",
     "capacity": "1,800 seats",
-    "historicSignificance": "Heartland opera powerhouse; world premiere venue for Carlisle Floyd’s The Passion of Jonathan Wade and Mark Campbell’s The Shining.",
-    "historicPremieres": [
-            {
-                  "title": "The Passion of Jonathan Wade",
-                  "composer": "Carlisle Floyd",
-                  "premiereYear": 1991,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Major revised world premiere of Floyd’s Civil War opera."
-            }
-      ]
+    "historicSignificance": "Long-standing regional opera company of Missouri and Kansas, founded in 1958 and resident at the Kauffman Center since 2011."
   },
   {
     "id": "wichita-grand-opera",
@@ -4640,12 +4494,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.wichitagrandopera.org/",
-    "description": "Founded in 2002 by Margaret Ann Pent and Parvan Bakardiev, Wichita Grand Opera brought world-renowned stars including Luciano Pavarotti, Plácido Domingo, and native Kansan bass-baritone Samuel Ramey to perform grand opera on the Kansas plains.",
+    "description": "Founded in 2000 by Margaret Ann Pent and Parvan Bakardiev (launching its inaugural season in 2002), Wichita Grand Opera performs in the 1969 Century II Performing Arts Center, a circular mid-century modernist dome. The company has staged standard operatic repertory in Kansas with international guest soloists including Luciano Pavarotti, Plácido Domingo, and native Kansan bass-baritone Samuel Ramey.",
     "inauguratedYear": 1969,
     "architect": "John M. Hickman & Roy K. Varenhorst",
     "architecturalStyle": "Mid-Century Modernist Circular Dome",
     "capacity": "2,178 seats",
-    "historicSignificance": "Kansas’s premier professional grand opera company; frequent artistic home to legendary American bass-baritone Samuel Ramey."
+    "historicSignificance": "Regional Kansas opera company closely associated with performances by American bass-baritone Samuel Ramey."
   },
   {
     "id": "arizona-opera",
@@ -4658,28 +4512,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://azopera.org",
-    "description": "Founded in 1971, Arizona Opera is one of the nation’s rare dual-city opera companies, producing full seasons across both Phoenix and Tucson. Acclaimed for its Arizona Bold initiative commissioning operas exploring Southwestern heritage.",
+    "description": "Founded in 1971, Arizona Opera operates across two cities, staging productions at Phoenix Symphony Hall (opened 1972) and Tucson Music Hall (opened 1971). Its commissioning initiative, Arizona Bold, focuses on operas rooted in Southwestern history.",
     "inauguratedYear": 1972,
-    "architect": "Charles Luckman Associates",
-    "architecturalStyle": "Desert Mid-Century Modernist Civic Hall",
+    "architect": "Charles Luckman Associates (Phoenix) / Friedman & Jobusch (Tucson)",
+    "architecturalStyle": "Mid-Century Modernist Civic Hall",
     "capacity": "2,312 seats (Phoenix) / 2,277 seats (Tucson)",
-    "historicSignificance": "Southwest America’s primary dual-city grand opera company; commissioner of Craig Bohmler’s Riders of the Purple Sage.",
+    "historicSignificance": "Dual-city opera company serving Phoenix and Tucson and commissioning regional American works such as Craig Bohmler's Riders of the Purple Sage (2017).",
     "historicPremieres": [
-            {
-                  "title": "Riders of the Purple Sage",
-                  "composer": "Craig Bohmler / Steven Mark Kohn",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Blockbuster world premiere adapted from Zane Grey’s Western classic."
-            },
-            {
-                  "title": "The Copper Queen",
-                  "composer": "Clint Borzoni / Kathleen Kelly",
-                  "premiereYear": 2021,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Award-winning opera set in Bisbee, Arizona."
-            }
-      ]
+      {
+        "title": "Riders of the Purple Sage",
+        "composer": "Craig Bohmler / Steven Mark Kohn",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "Operatic adaptation of Zane Grey's 1912 Western novel."
+      },
+      {
+        "title": "The Copper Queen",
+        "composer": "Clint Borzoni / John de los Santos",
+        "premiereYear": 2021,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera set in the historic copper-mining town of Bisbee, Arizona; premiered as a feature film in 2021 due to the COVID-19 pandemic."
+      }
+    ]
   },
   {
     "id": "portland-opera-keller-auditorium",
@@ -4692,12 +4546,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.portlandopera.org",
-    "description": "Founded in 1964, Portland Opera is Oregon’s flagship lyric company, presenting grand opera at the Keller Auditorium and intimate chamber works at the Hampton Opera Center on the Willamette River.",
+    "description": "Founded in 1964, Portland Opera presents mainstage productions at the Keller Auditorium (opened 1917) and chamber operas at the Hampton Opera Center on the Willamette River.",
     "inauguratedYear": 1917,
-    "architect": "Joseph Jacobberger / Freedman & White",
+    "architect": "Freelander & Seymour with Whitehouse & Fouilhoux (1917) / Stanton, Boles, Maguire & Church (1968)",
     "architecturalStyle": "Neo-Classical Civic Auditorium with Modernist Renovation",
     "capacity": "2,992 seats",
-    "historicSignificance": "Pacific Northwest’s second-largest opera company; noted for commissioning American chamber operas and resident artist training."
+    "historicSignificance": "Oregon's principal professional opera company, maintaining a resident artists' program and commissioning contemporary American chamber operas."
   },
   {
     "id": "intermountain-opera-bozeman",
@@ -4710,12 +4564,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.operamontana.org/",
-    "description": "Montana’s oldest professional opera company, founded in 1979 by legendary Metropolitan Opera baritone Pablo Elvira. Staged in the historic 1919 Ellen Theatre, bringing world-class vocalists to the Rocky Mountain West.",
+    "description": "Founded in 1979 by Metropolitan Opera baritone Pablo Elvira, Intermountain Opera Bozeman is Montana's oldest professional opera company. Its productions are staged primarily in the 1919 Ellen Theatre, a historic former vaudeville house in Bozeman.",
     "inauguratedYear": 1919,
     "architect": "Fred F. Willson",
-    "architecturalStyle": "Historic Western Vaudeville Palace with Gilded Ornaments",
+    "architecturalStyle": "Historic Western Vaudeville Theatre with Gilded Ornaments",
     "capacity": "420 seats",
-    "historicSignificance": "The premier professional opera company in Montana; preserves intimate live grand opera in the Northern Rockies."
+    "historicSignificance": "Montana's oldest professional opera company, presenting live opera in the Northern Rockies."
   },
   {
     "id": "opera-omaha-orpheum-theater",
@@ -4728,28 +4582,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operaomaha.org",
-    "description": "Founded in 1958, Opera Omaha is nationally revered as one of America’s most courageous producing companies. Performs in the opulent 1927 French Renaissance Orpheum Theater; creator of the biennial ONE Festival (Opera Omaha Next Experiment).",
+    "description": "Founded in 1958, Opera Omaha performs in the 1927 Orpheum Theater, an eclectic French Renaissance Revival auditorium in downtown Omaha. Also produces experimental and chamber works through its ONE Festival (Opera Omaha Next Experiment).",
     "inauguratedYear": 1927,
     "architect": "Rapp & Rapp",
     "architecturalStyle": "French Renaissance Eclectic Movie Palace with Crystal Chandeliers",
     "capacity": "2,600 seats",
-    "historicSignificance": "National leader in operatic innovation; commissioner and premiere venue for Philip Glass and Robert Moran’s The Juniper Tree.",
+    "historicSignificance": "Midwestern opera company noted for contemporary commissions, including co-commissioning Philip Glass and Robert Moran's The Juniper Tree (1985) and premiering Anthony Davis's Wakonda's Dream (2007).",
     "historicPremieres": [
-            {
-                  "title": "The Juniper Tree",
-                  "composer": "Philip Glass & Robert Moran",
-                  "premiereYear": 1985,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Joint world premiere with American Repertory Theater."
-            },
-            {
-                  "title": "Wakonda's Dream",
-                  "composer": "Anthony Davis / Yusef Komunyakaa",
-                  "premiereYear": 2007,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Original opera commissioned on contemporary Native American life in Nebraska."
-            }
-      ]
+      {
+        "title": "The Juniper Tree",
+        "composer": "Philip Glass & Robert Moran",
+        "premiereYear": 1985,
+        "type": "HISTORIC_STAGING",
+        "details": "Co-commissioned by Opera Omaha and the American Repertory Theater; world-premiered in Cambridge, Massachusetts in December 1985 and staged by Opera Omaha in 1987."
+      },
+      {
+        "title": "Wakonda's Dream",
+        "composer": "Anthony Davis / Yusef Komunyakaa",
+        "premiereYear": 2007,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned work addressing contemporary Native American life in Nebraska."
+      }
+    ]
   },
   {
     "id": "the-atlanta-opera",
@@ -4762,12 +4616,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.atlantaopera.org",
-    "description": "The premier opera company of the American Southeast, founded in 1979. Led by artistic director Tomer Zvulun, it is celebrated internationally for cinematic, visually daring productions at the Cobb Energy Centre and innovative circus-tent productions.",
+    "description": "Founded in 1979, The Atlanta Opera presents mainstage seasons at the Cobb Energy Performing Arts Centre (opened 2007), a travertine and glass auditorium in Atlanta, alongside chamber and outdoor tent productions.",
     "inauguratedYear": 2007,
     "architect": "Smallwood, Reynolds, Stewart, Stewart",
     "architecturalStyle": "Contemporary Travertine & Glass Performing Arts Pavilion",
     "capacity": "2,750 seats",
-    "historicSignificance": "The Southeast’s largest opera company; designated among the Top 10 regional opera companies in the US by OPERA America."
+    "historicSignificance": "Principal professional opera company of the American Southeast, expanding its repertory since 2013 under general and artistic director Tomer Zvulun."
   },
   {
     "id": "florentine-opera-milwaukee",
@@ -4780,28 +4634,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.florentineopera.org",
-    "description": "The sixth-oldest professional opera company in the United States, founded in 1933 as the Italian Opera Chorus. Performs at Uihlein Hall in the Marcus Performing Arts Center; winner of multiple Grammy Awards for American opera recordings.",
+    "description": "Founded in 1933 as the Italian Opera Chorus, Milwaukee's Florentine Opera is among the oldest continuously active professional opera companies in the United States. Performs at Uihlein Hall in the brutalist Marcus Performing Arts Center (1969).",
     "inauguratedYear": 1969,
     "architect": "Harry Weese",
     "architecturalStyle": "Brutalist Travertine Arts Complex",
     "capacity": "2,305 seats",
-    "historicSignificance": "America’s sixth-oldest opera company; triple Grammy Award-winner for world premiere recordings of Elmer Gantry and Rio de Sangre.",
+    "historicSignificance": "Long-established Midwestern opera company noted for its Grammy-winning premiere recording of Robert Aldridge's Elmer Gantry.",
     "historicPremieres": [
-            {
-                  "title": "Rio de Sangre",
-                  "composer": "Don Davis",
-                  "premiereYear": 2010,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere opera in Spanish by Matrix film composer Don Davis."
-            },
-            {
-                  "title": "Sister Carrie",
-                  "composer": "Robert Aldridge / Herschel Garfein",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Adaptation of Theodore Dreiser’s novel."
-            }
-      ]
+      {
+        "title": "Rio de Sangre",
+        "composer": "Don Davis",
+        "premiereYear": 2010,
+        "type": "WORLD_PREMIERE",
+        "details": "Spanish-language opera composed by film and concert composer Don Davis."
+      },
+      {
+        "title": "Sister Carrie",
+        "composer": "Robert Aldridge / Herschel Garfein",
+        "premiereYear": 2016,
+        "type": "WORLD_PREMIERE",
+        "details": "Operatic adaptation of Theodore Dreiser's 1900 novel by Robert Aldridge and librettist Herschel Garfein."
+      }
+    ]
   },
   {
     "id": "madison-opera-overture-center",
@@ -4814,21 +4668,22 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.madisonopera.org",
-    "description": "Founded in 1961, Madison Opera performs in Overture Hall within César Pelli’s soaring glass Overture Center. Celebrated in American operatic annals for commissioning Daron Hagen’s Shining Brow about Wisconsin architect Frank Lloyd Wright.",
+    "description": "Founded in 1961, Madison Opera performs in Overture Hall within the Overture Center for the Arts, designed by César Pelli and opened in 2004. The company's repertory combines standard works with American commissions, notably Daron Hagen's Shining Brow, centered on Wisconsin architect Frank Lloyd Wright.",
     "inauguratedYear": 2004,
     "architect": "César Pelli",
     "architecturalStyle": "Contemporary Glass, Wood & Travertine Proscenium Hall",
     "capacity": "2,251 seats",
-    "historicSignificance": "Upper Midwest regional center for innovative opera; premiere house of Daron Hagen’s Shining Brow.",
+    "historicSignificance": "Upper Midwest regional opera company and commissioner of Daron Hagen's Shining Brow.",
     "historicPremieres": [
-            {
-                  "title": "Shining Brow",
-                  "composer": "Daron Hagen / Paul Muldoon",
-                  "premiereYear": 1993,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark American opera chronicling Frank Lloyd Wright at Taliesin."
-            }
-      ]
+      {
+        "title": "Shining Brow",
+        "composer": "Daron Hagen / Paul Muldoon",
+        "premiereYear": 1993,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Roland Johnson",
+        "details": "Premiered at the Oscar Mayer Theater in the Madison Civic Center (predecessor venue replaced by Overture Center); American opera depicting episodes in the life of Frank Lloyd Wright at Taliesin."
+      }
+    ]
   },
   {
     "id": "opera-carolina-belk-theater",
@@ -4841,21 +4696,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operacarolina.org",
-    "description": "Founded in 1948 as the Charlotte Opera Association, Opera Carolina is the largest and oldest professional opera company in North and South Carolina, staging grand opera at the Belk Theater.",
+    "description": "Founded in 1948 as the Charlotte Opera Association, Opera Carolina is the oldest and largest professional opera company in North and South Carolina. Performs in the Belk Theater (1992), a horseshoe-shaped auditorium at the Blumenthal Performing Arts Center.",
     "inauguratedYear": 1992,
     "architect": "César Pelli",
     "architecturalStyle": "Contemporary European Horseshoe with Fiber-Optic Ceiling Dome",
     "capacity": "2,118 seats",
-    "historicSignificance": "The Carolinas’ premier grand opera institution for over 75 years; co-founder of the Carolina Voices and regional lyric education.",
+    "historicSignificance": "Principal opera company of the Carolinas since 1948, combining standard repertory with new American works and regional education programs.",
     "historicPremieres": [
-            {
-                  "title": "I Dream",
-                  "composer": "Douglas Tappin",
-                  "premiereYear": 2018,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Rhythm and blues opera chronicling the life of Dr. Martin Luther King Jr."
-            }
-      ]
+      {
+        "title": "I Dream",
+        "composer": "Douglas Tappin",
+        "premiereYear": 2018,
+        "type": "HISTORIC_STAGING",
+        "details": "Revised operatic staging presented by Opera Carolina at Charlotte's Knight Theater in 2018 (following the work's 2010 musical premiere in Atlanta), depicting the life of Martin Luther King Jr."
+      }
+    ]
   },
   {
     "id": "hawaii-opera-theatre",
@@ -4868,12 +4723,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.hawaiiopera.org",
-    "description": "The only professional grand opera company within a 2,500-mile radius, founded in 1961. Stages grand international productions in Honolulu’s Neal S. Blaisdell Concert Hall, drawing international vocalists to the Hawaiian Islands.",
+    "description": "Founded in 1961, Hawaii Opera Theatre is the sole professional opera company in the Hawaiian Islands. Presents mainstage seasons at the Neal S. Blaisdell Concert Hall (1964) in Honolulu.",
     "inauguratedYear": 1964,
     "architect": "Merrill, Simms & Roehrig",
     "architecturalStyle": "Mid-Century Modernist Tropical Civic Auditorium",
     "capacity": "2,157 seats",
-    "historicSignificance": "The lone grand opera producing company of the Central Pacific; bringing world-class opera to Hawaii for over 60 years."
+    "historicSignificance": "Only professional producer of full-scale opera in the Central Pacific, operating in Honolulu since 1961."
   },
   {
     "id": "anchorage-opera",
@@ -4886,12 +4741,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://anchorageopera.org",
-    "description": "Founded in 1962, Anchorage Opera is the northernmost professional opera company in North America. Performs in the Discovery Theatre at the Alaska Center for the Performing Arts, presenting grand opera in the subarctic.",
+    "description": "Founded in 1962, Anchorage Opera is the northernmost professional opera company in North America. It performs in the Discovery Theatre at the Alaska Center for the Performing Arts, opened in 1988.",
     "inauguratedYear": 1988,
-    "architect": "Edward Larrabee Barnes",
+    "architect": "Hardy Holzman Pfeiffer Associates",
     "architecturalStyle": "Postmodern Aurora-Inspired Performing Arts Center",
     "capacity": "700 seats",
-    "historicSignificance": "North America’s northernmost professional opera company; brings live lyric theatre to the state of Alaska."
+    "historicSignificance": "Professional opera company serving Alaska and presenting staged lyric theatre in the subarctic."
   },
   {
     "id": "cairo-opera-house",
@@ -4904,26 +4759,26 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://cairoopera.org/en/",
-    "description": "The supreme opera institution of the Arab world and Africa. Successor to the historic Khedivial Opera House (inaugurated in 1869 to celebrate the opening of the Suez Canal), where Giuseppe Verdi was commissioned by Khedive Ismail to create Aida, premiering to worldwide acclaim in 1871.",
-    "inauguratedYear": 1869,
+    "description": "Principal opera complex of Egypt and the Arab world, opened on Gezira Island in 1988. It succeeded the wooden Khedivial Opera House (opened 1869 for the Suez Canal inauguration), which hosted the 1871 world premiere of Verdi's Aida before burning down in 1971.",
+    "inauguratedYear": 1988,
     "architect": "Pietro Avoscani (1869) / Nikken Sekkei (1988)",
     "architecturalStyle": "Islamic-Postmodernist Cultural Complex with Neoclassical Lineage",
     "capacity": "1,200 seats (Main Hall)",
-    "historicSignificance": "The fabled site of the world premiere of Giuseppe Verdi’s Aida (1871); the primary opera house in Africa and the Arab world.",
+    "historicSignificance": "Institutional successor to the Khedivial Opera House, site of the 1871 world premiere of Verdi's Aida.",
     "historicPremieres": [
-            {
-                  "title": "Aida",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1871,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Giovanni Bottesini",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "World premiere on 24 December 1871 conducted by famed virtuoso Giovanni Bottesini.",
-                  "commissionContext": "Commissioned directly by Khedive Ismail Pasha of Egypt for 150,000 francs in gold to inaugurate the Khedivial Opera's world prestige and celebrate Egypt's modern emergence alongside the Suez Canal. Conducted by double-bass virtuoso and maestro Giovanni Bottesini; costumed with authentic antiquities curated by Egyptologist Auguste Mariette."
-            }
-      ],
+      {
+        "title": "Aida",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1871,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Giovanni Bottesini",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered at the Khedivial Opera House (predecessor house) on 24 December 1871, conducted by Giovanni Bottesini.",
+        "commissionContext": "Commissioned by Khedive Ismail Pasha for 150,000 francs to mark the opening of the Khedivial Opera House and the Suez Canal; conducted by double-bassist Giovanni Bottesini with sets and costumes advised by Egyptologist Auguste Mariette."
+      }
+    ],
     "predecessorVenue": "Khedivial Opera House (1869–1971)",
-    "historicalLineage": "Predecessor venue was the historic wooden Khedivial Opera House (Royal Opera House), constructed in 1869 by Khedive Ismail Pasha in Opera Square to celebrate the opening of the Suez Canal. Destroyed by catastrophic fire in October 1971; the current Cairo Opera House opened in 1988 on Gezira Island with Japanese cultural cooperation."
+    "historicalLineage": "Predecessor venue was the wooden Khedivial Opera House (Royal Opera House), built in 1869 under Khedive Ismail Pasha in Opera Square for the opening of the Suez Canal. Destroyed by fire in October 1971; the current Cairo Opera House opened in 1988 on Gezira Island with Japanese cultural cooperation."
   },
   {
     "id": "alexandria-opera-house",
@@ -4936,12 +4791,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://cairoopera.org/en/",
-    "description": "Built in 1921 by French-Italian architect Pietro Verrucci as the Théâtre Mohamed Aly. Renamed in honor of Sayed Darwish, the founding father of modern Egyptian music and operetta; Mediterranean jewel of Egypt’s national opera network.",
+    "description": "Built in 1921 to designs by French architect Georges Parcq as the Théâtre Mohamed Aly, and later renamed after composer and singer Sayed Darwish. Houses a gilded proscenium auditorium with tiered boxes in central Alexandria.",
     "inauguratedYear": 1921,
-    "architect": "Pietro Verrucci",
+    "architect": "Georges Parcq",
     "architecturalStyle": "Italian Renaissance Revival with Gilded Proscenium & Boxes",
     "capacity": "1,000 seats",
-    "historicSignificance": "Named for Egypt’s greatest musical dramatist Sayed Darwish; coastal home of Egyptian classical opera and visiting international troupes."
+    "historicSignificance": "Coastal venue of Egypt's national opera network, named after Egyptian composer Sayed Darwish and hosting national and touring productions."
   },
   {
     "id": "cape-town-opera",
@@ -4954,21 +4809,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.capetownopera.co.za",
-    "description": "Africa’s only permanent full-time professional year-round opera company, performing in the 1,487-seat Artscape Opera House. World-renowned for training international operatic superstars including Pretty Yende and Golda Schultz, and touring acclaimed productions to London, Paris, and Berlin.",
+    "description": "Resident professional opera company performing in the 1,487-seat Artscape Opera House (opened 1971) in Cape Town. Trains South African singers who have gone on to international careers, including Pretty Yende and Golda Schultz, alongside international touring productions.",
     "inauguratedYear": 1971,
     "architect": "Revel Fox & Partners",
     "architecturalStyle": "Late Modernist Performing Arts Complex with Continental Proscenium",
     "capacity": "1,487 seats",
-    "historicSignificance": "Sub-Saharan Africa’s premier opera company; creator of the globally toured Mandela Trilogy and renowned trainer of international Bel Canto stars.",
+    "historicSignificance": "Principal full-time opera company of Sub-Saharan Africa, noted for its vocal training program and productions such as Mandela Trilogy (2010).",
     "historicPremieres": [
-            {
-                  "title": "Mandela Trilogy",
-                  "composer": "Peter Louis van Dijk & Mike Campbell",
-                  "premiereYear": 2010,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Critically acclaimed biographical operatic tribute to Nelson Mandela; toured to the London Coliseum, Ravenna Festival, and Dubai Opera."
-            }
-      ]
+      {
+        "title": "Mandela Trilogy",
+        "composer": "Peter Louis van Dijk & Mike Campbell",
+        "premiereYear": 2010,
+        "type": "WORLD_PREMIERE",
+        "details": "Biographical operatic work on the life of Nelson Mandela, subsequently toured to the London Coliseum, the Ravenna Festival, and Dubai Opera."
+      }
+    ]
   },
   {
     "id": "theatre-municipal-de-tunis",
@@ -4980,12 +4835,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 10.1803,
     "tier": 4,
     "venueType": "HISTORIC_GEM",
-    "description": "North Africa’s premier historic Art Nouveau opera theatre, opened in 1902 on Avenue Habib Bourguiba. Affectionately called \"La Bonbonnière\" for its exquisite jewel-box interior, it has hosted century-long traditions of French and Italian opera in Tunis.",
+    "description": "Opened in 1902 on Avenue Habib Bourguiba in central Tunis, the Théâtre Municipal de Tunis is a historic Art Nouveau opera house with an eclectic Italianate horseshoe auditorium. Known locally as \"La Bonbonnière\" for its compact stuccoed interior, it has hosted French and Italian operatic seasons for over a century.",
     "inauguratedYear": 1902,
     "architect": "Jean-Émile Resplandy",
     "architecturalStyle": "Art Nouveau & Eclectic Italian Horseshoe with Gilt Stucco Cherubs",
     "capacity": "1,350 seats",
-    "historicSignificance": "The oldest surviving active opera theatre in North Africa; home of the Tunisian Symphony Orchestra and historical Mediterranean tours."
+    "historicSignificance": "Oldest surviving active opera theatre in North Africa; venue for the Tunisian Symphony Orchestra and Mediterranean touring companies."
   },
   {
     "id": "opera-dalger",
@@ -4998,12 +4853,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operaalger.dz/en/",
-    "description": "Inaugurated in 2016 in Ouled Fayet, this contemporary 1,400-seat opera palace serves as Algeria’s premier lyrical stage. Blends modern acoustic engineering with traditional Arab-Andalusian architectural motifs; home to the Algerian National Symphony Orchestra.",
+    "description": "Inaugurated in 2016 in Ouled Fayet, Algiers, this 1,400-seat theatre combines modern acoustic design with Arab-Andalusian architectural motifs. Serves as a national venue for opera and as home to the Algerian National Symphony Orchestra.",
     "inauguratedYear": 2016,
-    "architect": "Beijing Institute of Architectural Design",
-    "architecturalStyle": "Contemporary Arab-Andalusian Lyric Palace with Geometric Lattices",
+    "architect": "China Electronics Engineering Design Institute (CEEDI)",
+    "architecturalStyle": "Contemporary Arab-Andalusian Theatre with Geometric Lattices",
     "capacity": "1,400 seats",
-    "historicSignificance": "The first purpose-built opera house constructed in the Maghreb in the 21st century; center of Algerian national classical music."
+    "historicSignificance": "First purpose-built opera house constructed in the Maghreb in the twenty-first century and a central venue for Algerian classical music."
   },
   {
     "id": "gothenburg-opera",
@@ -5016,12 +4871,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.se/en",
-    "description": "Standing dramatically on the waters of the Göta älv harbor, the Gothenburg Opera was designed by Jan Izikowitz with forms inspired by sailing ships, bridges, and bird wings. One of Scandinavia’s foremost producing houses.",
+    "description": "Opened in 1994 on the Göta älv waterfront in Gothenburg to designs by Jan Izikowitz drawing on maritime forms. Presents opera, ballet, and musical theatre in a postmodern auditorium.",
     "inauguratedYear": 1994,
     "architect": "Jan Izikowitz",
     "architecturalStyle": "Postmodern Maritime-Inspired Waterfront Opera Hall",
     "capacity": "1,276 seats",
-    "historicSignificance": "Western Sweden’s premier lyrical and dance stage; internationally acclaimed for Wagner Ring cycles and innovative contemporary stagings."
+    "historicSignificance": "Principal opera and dance house of western Sweden, noted for staging complete Wagner Ring cycles alongside contemporary works."
   },
   {
     "id": "teatro-nacional-de-sao-carlos",
@@ -5034,23 +4889,23 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.saocarlos.pt/en/",
-    "description": "Portugal’s only dedicated grand opera house, opened in 1793 in Lisbon’s Chiado district. Modeled directly on Milan’s Teatro alla Scala and Naples’ Teatro di San Carlo. Famous in operatic legend as the venue where Maria Callas gave her definitive live recording of Verdi’s La Traviata in 1958 with Alfredo Kraus.",
+    "description": "Portugal's sole dedicated state opera house, opened in 1793 in Lisbon's Chiado district and modeled on Teatro alla Scala and Teatro di San Carlo. Known for its 1958 live recording of Verdi's La traviata with Maria Callas and Alfredo Kraus.",
     "inauguratedYear": 1793,
     "architect": "José da Costa e Silva",
     "architecturalStyle": "Neoclassical / Italian Rococo Royal Horseshoe with Imperial Box",
     "capacity": "1,148 seats",
-    "historicSignificance": "Portugal’s primary lyrical monument for over two centuries; site of Maria Callas’s legendary 1958 Lisbon Traviata.",
+    "historicSignificance": "Portugal's principal opera theatre since 1793 and site of Maria Callas's 1958 Lisbon performance of La traviata.",
     "historicPremieres": [
-            {
-                  "title": "Serrana",
-                  "composer": "Alfredo Keil",
-                  "premiereYear": 1899,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "The foundational Portuguese national opera, composed by Alfredo Keil (who also composed Portugal's national anthem).",
-                  "commissionContext": "Premiered at the royal theatre under the patronage of King Carlos I, marking the historic emergence of a distinct Portuguese operatic school."
-            }
-      ]
+      {
+        "title": "Serrana",
+        "composer": "Alfredo Keil",
+        "premiereYear": 1899,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "ROYAL_COURT",
+        "details": "Portuguese national opera by Alfredo Keil, composer of Portugal's national anthem; written to a Portuguese libretto though sung in Italian at its 1899 premiere.",
+        "commissionContext": "Premiered under the patronage of King Carlos I, advancing a distinct Portuguese operatic school."
+      }
+    ]
   },
   {
     "id": "royal-opera-house-mumbai",
@@ -5063,12 +4918,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://royaloperahouse.in",
-    "description": "India’s only surviving authentic historic opera house, inaugurated in 1911 by King George V and completed in 1916. Built during the British Raj in Baroque and Neo-Classical styles with Italian marble and gilded Corinthian columns; awarded a UNESCO Asia-Pacific Award for Cultural Heritage Conservation in 2017 following a meticulous restoration by Abha Narain Lambah. Stages Western opera productions and symphony concerts.",
+    "description": "Inaugurated in 1911 and completed in 1916 during the British Raj, the Royal Opera House in Mumbai is India's only surviving historic opera house. Built in Edwardian Baroque and Neo-Classical styles with Italian marble and gilded Corinthian columns, it was restored by conservation architect Abha Narain Lambah and received a UNESCO Asia-Pacific Award for Cultural Heritage Conservation in 2017.",
     "inauguratedYear": 1916,
-    "architect": "Maurice Bandmann & Jehangir Framji Karaka (Restored by Abha Narain Lambah)",
+    "architect": "Maurice Bandmann & Jehangir Framji Karaka (founders; restored by Abha Narain Lambah)",
     "architecturalStyle": "Edwardian Baroque & Neo-Classical with Gilded Corinthian Boxes",
     "capacity": "574 seats",
-    "historicSignificance": "The sole surviving historic opera house on the Indian subcontinent; prestigious colonial-era stage for Maurice Bandmann’s touring European opera troupe and modern Indian operatic revivals."
+    "historicSignificance": "Sole surviving historic opera house on the Indian subcontinent; early twentieth-century venue for Maurice Bandmann's touring European opera troupe and contemporary operatic revivals."
   },
   {
     "id": "nmacc-the-grand-theatre-mumbai",
@@ -5081,12 +4936,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://nmacc.com",
-    "description": "A 2,000-seat lyric proscenium theater opened in 2023 at the Bandra-Kurla Complex in Mumbai. Designed by TVS Design with world-class acoustics engineered by Sound Space Vision, featuring 8,400 Swarovski crystals on ceiling vaults and an integrated Dolby Atmos system; built specifically to host grand Western opera and international theatrical companies.",
+    "description": "A 2,000-seat proscenium theatre opened in 2023 at the Bandra-Kurla Complex in Mumbai, designed by TVS Design with acoustics by Sound Space Vision. Equipped with a vaulted ceiling incorporating 8,400 crystals and an orchestra pit for large-scale operatic and theatrical productions.",
     "inauguratedYear": 2023,
     "architect": "TVS Design / Sound Space Vision",
-    "architecturalStyle": "Contemporary Jewel-Box Proscenium with 8,400 Swarovski Crystal Vaults",
+    "architecturalStyle": "Contemporary Proscenium Theatre with 8,400 Swarovski Crystal Vaults",
     "capacity": "2,000 seats",
-    "historicSignificance": "India’s premier 21st-century lyric hall engineered to international acoustic standards for grand opera and symphonic productions."
+    "historicSignificance": "Twenty-first-century Indian performing arts auditorium built to international acoustic specifications for touring opera, symphonic, and theatrical productions."
   },
   {
     "id": "dubai-opera",
@@ -5099,21 +4954,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.dubaiopera.com",
-    "description": "A 2,000-seat multi-format performing arts center in Downtown Dubai, shaped like a traditional Arabian dhow sailing vessel overlooking the Dubai Fountain and Burj Khalifa. Designed by Janus Rostock, it regularly hosts premier visiting European opera companies, including Teatro alla Scala and Welsh National Opera.",
+    "description": "A 2,000-seat convertible performing arts theatre opened in 2016 in Downtown Dubai to designs by Janus Rostock modeled on a traditional Arabian dhow. Hosts visiting international opera companies, including Teatro alla Scala and Welsh National Opera.",
     "inauguratedYear": 2016,
     "architect": "Janus Rostock (Atkins)",
     "architecturalStyle": "Contemporary Maritime Dhow-Inspired Glass, Wood & Steel Pavilion",
     "capacity": "2,000 seats",
-    "historicSignificance": "The United Arab Emirates’ premier lyric theatre; central cultural hub for touring international opera in the Persian Gulf.",
+    "historicSignificance": "Principal opera and concert venue in the United Arab Emirates, serving as a regional host for touring international companies.",
     "historicPremieres": [
-            {
-                  "title": "Al Wasl",
-                  "composer": "Mohammed Fairouz",
-                  "premiereYear": 2022,
-                  "type": "WORLD_PREMIERE",
-                  "details": "First grand opera composed in the UAE, commissioned for Expo 2020 Dubai and staged at Dubai Opera."
-            }
-      ]
+      {
+        "title": "Al Wasl",
+        "composer": "Mohammed Fairouz",
+        "premiereYear": 2021,
+        "type": "WORLD_PREMIERE",
+        "details": "First large-scale opera commissioned in the United Arab Emirates, written for Expo 2020 Dubai and premiered at Dubai Opera in December 2021."
+      }
+    ]
   },
   {
     "id": "katara-opera-house-doha",
@@ -5126,12 +4981,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.katara.net",
-    "description": "Located in the Katara Cultural Village in Doha, this 550-seat opera house blends traditional Arabian architectural motifs with European classical theatre design. Permanent home of the Qatar Philharmonic Orchestra, presenting international opera productions, Bel Canto recitals, and Arabic symphonic premieres.",
+    "description": "Opened in 2010 in the Katara Cultural Village in Doha, this 550-seat auditorium combines Arabian decorative motifs with European theatre proportions. Serves as the permanent venue of the Qatar Philharmonic Orchestra and hosts vocal recitals and opera productions.",
     "inauguratedYear": 2010,
     "architect": "Katara Cultural Foundation",
-    "architecturalStyle": "Traditional Arabian Palace with Rich Acoustic Cedarwood Interior",
+    "architecturalStyle": "Traditional Arabian-Style Theatre with Cedarwood Acoustic Interior",
     "capacity": "550 seats",
-    "historicSignificance": "Qatar’s dedicated lyric opera hall; resident home of the Qatar Philharmonic Orchestra."
+    "historicSignificance": "Dedicated concert and opera hall in Qatar and permanent home of the Qatar Philharmonic Orchestra."
   },
   {
     "id": "king-fahad-cultural-centre-riyadh",
@@ -5143,21 +4998,20 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 46.6432,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "The primary 2,750-seat national performing arts complex in Riyadh. Famous in operatic history as the venue for the world premiere of Zarqa Al Yamama (2024)—the first grand opera produced in the history of Saudi Arabia. Also serving as the institutional forerunner to the Royal Diriyah Opera House designed by Snøhetta.",
+    "description": "A 2,750-seat national cultural complex in Riyadh completed in 1989 in Najdi neoclassical style. Served as the primary venue for large-scale staged music prior to the planned Royal Diriyah Opera House.",
     "inauguratedYear": 1989,
-    "architect": "King Fahad Cultural Complex Architecture / Snøhetta (Diriyah)",
-    "architecturalStyle": "Monumental Najdi Neoclassical Desert Performing Arts Palace",
+    "architecturalStyle": "Najdi Neoclassical Performing Arts Complex",
     "capacity": "2,750 seats",
-    "historicSignificance": "Site of the historic premiere of Zarqa Al Yamama (2024), inaugurating Saudi Arabia’s national grand opera tradition.",
+    "historicSignificance": "Venue for the 2024 premiere of Zarqa Al Yamama, the first grand opera produced in Saudi Arabia.",
     "historicPremieres": [
-            {
-                  "title": "Zarqa Al Yamama",
-                  "composer": "Lee Bradshaw / Saleh Zamanan",
-                  "premiereYear": 2024,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The historic first-ever grand opera produced in Saudi Arabia, conducted by Pablo González with Dame Sarah Connolly and the Dresdner Sinfoniker."
-            }
-      ]
+      {
+        "title": "Zarqa Al Yamama",
+        "composer": "Lee Bradshaw / Saleh Zamanan",
+        "premiereYear": 2024,
+        "type": "WORLD_PREMIERE",
+        "details": "First grand opera produced in Saudi Arabia, conducted by Pablo González with Sarah Connolly and the Dresdner Sinfoniker."
+      }
+    ]
   },
   {
     "id": "kuwait-opera-house-jacc",
@@ -5170,12 +5024,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.jacc-kw.com",
-    "description": "Kuwait’s flagship performing arts and cultural palace on the Arabian Gulf Street, designed by SSH International. Features a 2,000-seat National Theatre housed within shimmering titanium and glass geometric jewel pavilions inspired by Islamic architecture.",
+    "description": "Opened in 2016 on Arabian Gulf Street in Kuwait City to designs by SSH International, the Sheikh Jaber Al-Ahmad Cultural Centre houses a 2,000-seat National Theatre within titanium- and glass-clad geometric pavilions referencing Islamic latticework.",
     "inauguratedYear": 2016,
     "architect": "SSH International",
-    "architecturalStyle": "Geometric Titanium & Glass Jewel Pavilions with Islamic Mashrabiya",
+    "architecturalStyle": "Geometric Titanium and Glass Pavilions with Islamic Mashrabiya",
     "capacity": "2,000 seats",
-    "historicSignificance": "Kuwait’s premier national proscenium theater; host of international opera, ballet, and Gulf cultural seasons."
+    "historicSignificance": "Principal national proscenium theatre of Kuwait, presenting international opera, ballet, and regional music seasons."
   },
   {
     "id": "ataturk-cultural-center-akm-istanbul",
@@ -5188,21 +5042,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://akmistanbul.gov.tr",
-    "description": "Standing prominently on Taksim Square, the rebuilt AKM features a striking red ceramic geodesic sphere housing a 2,040-seat acoustic opera hall. Permanent home of the Istanbul State Opera and Ballet, blending Turkish operatic heritage with contemporary European repertoire.",
+    "description": "Rebuilt on Taksim Square in Istanbul and opened in 2021, the Atatürk Cultural Center incorporates a red-ceramic spherical shell housing a 2,040-seat opera hall. Serves as the permanent home of the Istanbul State Opera and Ballet.",
     "inauguratedYear": 2021,
     "architect": "Murat Tabanlıoğlu (Tabanlıoğlu Architects)",
     "architecturalStyle": "Modernist Facade with Red Ceramic Geodesic Sphere Auditorium",
     "capacity": "2,040 seats",
-    "historicSignificance": "Turkey’s premier lyrical stage on the Bosphorus; home of the Istanbul State Opera and Ballet.",
+    "historicSignificance": "Principal opera and ballet venue of Istanbul, succeeding the original 1969 cultural center on the same site.",
     "historicPremieres": [
-            {
-                  "title": "Sinan",
-                  "composer": "Hasan Uçarsu",
-                  "premiereYear": 2021,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned for the reopening of AKM celebrating the Ottoman imperial architect Mimar Sinan on Republic Day 2021."
-            }
-      ]
+      {
+        "title": "Sinan",
+        "composer": "Hasan Uçarsu",
+        "premiereYear": 2021,
+        "type": "WORLD_PREMIERE",
+        "details": "Commissioned for the 2021 reopening of the Atatürk Cultural Center on Republic Day, taking the Ottoman architect Mimar Sinan as its subject."
+      }
+    ]
   },
   {
     "id": "opera-north-leeds-grand-theatre",
@@ -5215,21 +5069,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operanorth.co.uk",
-    "description": "One of the UK’s foremost national producing opera companies, founded in 1977 as English National Opera North. Performs in the historic 1,500-seat Victorian Leeds Grand Theatre (designed by George Corson in 1878), acclaimed across Europe for innovative stagings and touring the North of England.",
+    "description": "Founded in 1977 as English National Opera North and renamed Opera North in 1981, the company performs in the 1,500-seat Victorian Leeds Grand Theatre (designed by George Corson and opened in 1878) while touring across northern England.",
     "inauguratedYear": 1878,
     "architect": "George Corson",
     "architecturalStyle": "Gothic Revival & Romanesque Victorian Horseshoe Theatre",
     "capacity": "1,500 seats",
-    "historicSignificance": "England’s premier provincial opera company; acclaimed for landmark complete Ring cycles and modern commissions.",
+    "historicSignificance": "Principal regional producing opera company in England, noted for complete Wagner Ring cycles and contemporary British commissions.",
     "historicPremieres": [
-            {
-                  "title": "Skin Deep",
-                  "composer": "David Sawer / Armando Iannucci",
-                  "premiereYear": 2009,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Satirical contemporary British operatic comedy."
-            }
-      ]
+      {
+        "title": "Skin Deep",
+        "composer": "David Sawer / Armando Iannucci",
+        "premiereYear": 2009,
+        "type": "WORLD_PREMIERE",
+        "details": "Satirical contemporary British operatic comedy."
+      }
+    ]
   },
   {
     "id": "sadlers-wells-theatre-london",
@@ -5242,24 +5096,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.sadlerswells.com",
-    "description": "The historic theatrical cradle where both English National Opera (as Sadler’s Wells Opera) and The Royal Ballet were created by visionary producer Lilian Baylis. Famous in 20th-century operatic history as the venue where Benjamin Britten’s Peter Grimes received its triumphant world premiere on 7 June 1945, restarting post-war British grand opera.",
+    "description": "Reopened in 1931 by theatre manager Lilian Baylis, Sadler's Wells Theatre in Islington served as the original home of both Sadler's Wells Opera (later English National Opera) and the Vic-Wells Ballet (later The Royal Ballet). Rebuilt in the late twentieth century, it now operates primarily as a dance theatre.",
     "inauguratedYear": 1931,
     "architect": "Frank Matcham & F.G.M. Chancellor (1931) / RHWL Architects (1998)",
     "architecturalStyle": "Interwar Modernist Proscenium with Contemporary Rebuild",
     "capacity": "1,500 seats",
-    "historicSignificance": "Birthplace of English National Opera and The Royal Ballet; fabled site of the world premiere of Benjamin Britten’s Peter Grimes (1945).",
+    "historicSignificance": "Founding venue of English National Opera and The Royal Ballet, and site of the world premiere of Benjamin Britten's Peter Grimes in 1945.",
     "historicPremieres": [
-            {
-                  "title": "Peter Grimes",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1945,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Reginald Goodall",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Historic premiere on 7 June 1945 starring Peter Pears; marked the triumphant post-war rebirth of English opera.",
-                  "commissionContext": "Staged for the historic post-WWII reopening of Sadler's Wells Theatre in London; heralded as the rebirth of English opera with Peter Pears in the title role."
-            }
-      ]
+      {
+        "title": "Peter Grimes",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1945,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Reginald Goodall",
+        "patronageType": "CIVIC_STATE",
+        "details": "First performed on 7 June 1945 with Peter Pears in the title role, reopening the theatre after the Second World War.",
+        "commissionContext": "Presented at the post-war reopening of Sadler's Wells Theatre in London with Peter Pears as Peter Grimes, initiating a revival of native English opera."
+      }
+    ]
   },
   {
     "id": "buxton-opera-house",
@@ -5273,21 +5127,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "REGIONAL_HOUSE",
     "seasonalOnly": false,
     "websiteUrl": "https://buxtonoperahouse.org.uk",
-    "description": "A 902-seat Frank Matcham Edwardian opera jewel set in the spa town of Buxton in the Peak District. Home of the internationally acclaimed Buxton International Festival, celebrated worldwide for staging rarely heard Bel Canto, Baroque, and contemporary British operas.",
+    "description": "Designed by theatre architect Frank Matcham and opened in 1903, the Buxton Opera House is a 902-seat Edwardian theatre in the Peak District spa town of Buxton. It serves as the principal venue for the annual Buxton International Festival, which specializes in rarely performed bel canto, Baroque, and contemporary British operas.",
     "inauguratedYear": 1903,
     "architect": "Frank Matcham",
     "architecturalStyle": "Edwardian Opera House with Ornate Gilded Plasterwork & Ceiling Frescoes",
     "capacity": "902 seats",
-    "historicSignificance": "Regarded as one of Frank Matcham’s finest surviving opera houses; annual host of the Buxton International Festival.",
+    "historicSignificance": "Preserved 1903 Frank Matcham opera house and annual host of the Buxton International Festival.",
     "historicPremieres": [
-            {
-                  "title": "Georgiana",
-                  "composer": "Mark Tatlow / Michael Williams",
-                  "premiereYear": 2019,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Pastiche opera celebrating Georgiana, Duchess of Devonshire, commissioned for the festival’s 40th anniversary."
-            }
-      ]
+      {
+        "title": "Georgiana",
+        "composer": "Mark Tatlow / Michael Williams",
+        "premiereYear": 2019,
+        "type": "WORLD_PREMIERE",
+        "details": "Pastiche opera about Georgiana, Duchess of Devonshire, commissioned for the festival's 40th anniversary."
+      }
+    ]
   },
   {
     "id": "grand-opera-house-belfast",
@@ -5300,12 +5154,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.goh.co.uk",
-    "description": "Northern Ireland’s premier lyric theater, designed by celebrated theatrical architect Frank Matcham and opened in 1895. Renowned for its breathtaking orientalist Indian-inspired auditorium with gold leaf elephant heads; primary home stage of Northern Ireland Opera (NIO).",
+    "description": "Designed by Frank Matcham and opened in 1895, the Grand Opera House in Belfast is Northern Ireland's principal lyric theatre. Its auditorium is noted for Victorian orientalist plasterwork incorporating gilded elephant heads, and it serves as a primary stage for Northern Ireland Opera.",
     "inauguratedYear": 1895,
     "architect": "Frank Matcham",
     "architecturalStyle": "Victorian Orientalist with Indian Plasterwork & Gilded Elephants",
     "capacity": "1,058 seats",
-    "historicSignificance": "The supreme surviving Matcham theater in Ireland; home stage of Northern Ireland Opera; hosted Luciano Pavarotti’s early UK appearances."
+    "historicSignificance": "Surviving 1895 Matcham theatre in Belfast; primary venue for Northern Ireland Opera and site of Luciano Pavarotti's early UK appearances."
   },
   {
     "id": "festival-theatre-edinburgh",
@@ -5318,21 +5172,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.capitaltheatres.com",
-    "description": "Standing on the historic site of the Empire Palace Theatre (1892), the Festival Theatre boasts the largest performance stage in Scotland (and one of the deepest in the UK). Operating as the primary opera house for the Edinburgh International Festival and regular Edinburgh home of Scottish Opera.",
+    "description": "Opened in 1994 behind a glass facade on the site of the 1892 Empire Palace Theatre, retaining the historic Beaux-Arts auditorium of the former theatre. Equipped with the largest stage in Scotland, it serves as the Edinburgh home of Scottish Opera.",
     "inauguratedYear": 1994,
     "architect": "Frank Matcham (1892) / Law & Dunbar-Nasmith (1994)",
-    "architecturalStyle": "Beaux-Arts Matcham Auditorium with Soaring Glass Curtain Façade",
+    "architecturalStyle": "Beaux-Arts Matcham Auditorium with Glass Curtain Façade",
     "capacity": "1,915 seats",
-    "historicSignificance": "The operatic heart of the Edinburgh International Festival; Scotland’s largest lyric stage hosting international productions from Milan, Paris, and Vienna.",
+    "historicSignificance": "Primary opera venue of the Edinburgh International Festival and Scotland's largest stage for visiting international and Scottish Opera productions.",
     "historicPremieres": [
-            {
-                  "title": "Inés de Castro",
-                  "composer": "James MacMillan",
-                  "premiereYear": 1996,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed Scottish Opera world premiere commissioned for the Edinburgh International Festival."
-            }
-      ]
+      {
+        "title": "Inés de Castro",
+        "composer": "James MacMillan",
+        "premiereYear": 1996,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera by James MacMillan commissioned by Scottish Opera for the Edinburgh International Festival."
+      }
+    ]
   },
   {
     "id": "the-grange-festival-hampshire",
@@ -5346,12 +5200,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://thegrangefestival.co.uk",
-    "description": "One of England’s premier summer country-house opera festivals, staged in a bespoke 550-seat jewel-box opera house constructed inside the neoclassical Greek Revival orangery of The Grange mansion in Hampshire. Acclaimed for productions conducted by Harry Christophers and Francesco Cilluffo.",
-    "inauguratedYear": 2003,
+    "description": "English summer country-house opera festival (established in 2017, succeeding Grange Park Opera on the site) performing in a 550-seat timber acoustic theatre completed in 2002 inside the neoclassical Greek Revival orangery of The Grange mansion in Hampshire. Productions have been conducted by Harry Christophers and Francesco Cilluffo.",
+    "inauguratedYear": 2002,
     "architect": "Studio E Architects",
     "architecturalStyle": "Neoclassical Greek Revival Orangery with Contemporary Acoustic Wood Theatre",
     "capacity": "550 seats",
-    "historicSignificance": "Acclaimed English country-house festival celebrated for Bel Canto, Verdi, and early music staging in an English country park."
+    "historicSignificance": "Summer festival noted for bel canto, Verdi, and early-music productions in a rural estate setting."
   },
   {
     "id": "bolshoi-theatre-moscow",
@@ -5364,35 +5218,35 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://bolshoi.ru",
-    "description": "The monumental neoclassical temple of Russian opera and ballet on Teatralnaya Square in Moscow, inaugurated in 1856. Rebuilt following fires by Alberto Cavos, featuring an eight-column classical portico surmounted by Apollo’s quadriga and six tiers of gilded velvet imperial boxes. Supreme symbol of Russian performing arts.",
+    "description": "Opened on Teatralnaya Square in Moscow in 1856, rebuilt by Alberto Cavos after an 1853 fire destroyed the earlier 1825 theatre. Its eight-column portico topped by Apollo's bronze quadriga fronts a six-tier gilded horseshoe auditorium housing the Bolshoi Opera and Ballet.",
     "inauguratedYear": 1856,
     "architect": "Alberto Cavos & Joseph Bové",
     "architecturalStyle": "Imperial Neoclassical with Apollo’s Bronze Quadriga & Gilded Horseshoe",
     "capacity": "1,740 seats (Historic Stage)",
-    "historicSignificance": "One of the world’s most famous opera theatres; premier proving ground for Tchaikovsky, Mussorgsky, and Rachmaninoff; fabled home of the Bolshoi Opera.",
+    "historicSignificance": "Principal Russian imperial and national theatre in Moscow, associated with premieres and major productions of Tchaikovsky, Mussorgsky, and Rachmaninoff.",
     "historicPremieres": [
-            {
-                  "title": "Swan Lake (Lebedinoye ozero)",
-                  "composer": "Pyotr Ilyich Tchaikovsky",
-                  "premiereYear": 1877,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere of Tchaikovsky’s immortal masterwork on 4 March 1877."
-            },
-            {
-                  "title": "Mazeppa",
-                  "composer": "Pyotr Ilyich Tchaikovsky",
-                  "premiereYear": 1884,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Grand opera premiere conducted by Ippolit Altani on 15 February 1884."
-            },
-            {
-                  "title": "Aleko",
-                  "composer": "Sergei Rachmaninoff",
-                  "premiereYear": 1893,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Rachmaninoff’s graduation opera premiere, praised and attended by Tchaikovsky."
-            }
-      ]
+      {
+        "title": "Swan Lake (Lebedinoye ozero)",
+        "composer": "Pyotr Ilyich Tchaikovsky",
+        "premiereYear": 1877,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere of Tchaikovsky's ballet score on 4 March 1877."
+      },
+      {
+        "title": "Mazeppa",
+        "composer": "Pyotr Ilyich Tchaikovsky",
+        "premiereYear": 1884,
+        "type": "WORLD_PREMIERE",
+        "details": "Three-act opera conducted by Ippolit Altani on 15 February 1884."
+      },
+      {
+        "title": "Aleko",
+        "composer": "Sergei Rachmaninoff",
+        "premiereYear": 1893,
+        "type": "WORLD_PREMIERE",
+        "details": "One-act graduation opera by Rachmaninoff, attended and praised by Tchaikovsky."
+      }
+    ]
   },
   {
     "id": "mariinsky-theatre-st-petersburg",
@@ -5405,42 +5259,42 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.mariinsky.ru/en",
-    "description": "The imperial crucible of Russian opera, opened in 1860 on Theater Square in St. Petersburg and named after Empress Maria Alexandrovna. Famed worldwide for its sea-green velvet and gilded auditorium, pristine acoustics, and historic role as the premiere house for Mussorgsky, Tchaikovsky, Borodin, and Rimsky-Korsakov.",
+    "description": "Opened in 1860 on Theatre Square in St. Petersburg and named after Empress Maria Alexandrovna. Known for its sea-green velvet and gilded auditorium, it served as the primary premiere stage for Mussorgsky, Tchaikovsky, Borodin, and Rimsky-Korsakov.",
     "inauguratedYear": 1860,
     "architect": "Alberto Cavos (Historic) / Diamond Schmitt Architects (Mariinsky II, 2013)",
     "architecturalStyle": "Russian Imperial Horseshoe with Gilded Stucco & Sea-Green Velvet",
     "capacity": "1,625 seats (Historic) / 1,830 seats (Mariinsky II)",
-    "historicSignificance": "The supreme creative cradle of Russian grand opera; premiere venue for Boris Godunov, Eugene Onegin, and The Queen of Spades.",
+    "historicSignificance": "Central 19th-century institution of Russian opera, hosting the premieres of Boris Godunov, Prince Igor, and The Queen of Spades.",
     "historicPremieres": [
-            {
-                  "title": "La forza del destino",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1862,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned by the Imperial Italian Opera of St. Petersburg; conducted by Verdi in person on 10 November 1862."
-            },
-            {
-                  "title": "Boris Godunov",
-                  "composer": "Modest Mussorgsky",
-                  "premiereYear": 1874,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Revolutionary Russian folk opera masterwork premiered on 8 February 1874."
-            },
-            {
-                  "title": "The Queen of Spades (Pikovaya Dama)",
-                  "composer": "Pyotr Ilyich Tchaikovsky",
-                  "premiereYear": 1890,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Tchaikovsky’s tragic masterpiece premiered on 19 December 1890."
-            },
-            {
-                  "title": "Prince Igor (Knyaz Igor)",
-                  "composer": "Alexander Borodin",
-                  "premiereYear": 1890,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Posthumous premiere completed by Rimsky-Korsakov and Glazunov."
-            }
-      ]
+      {
+        "title": "La forza del destino",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1862,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Imperial Bolshoi Kamenny Theatre (predecessor Imperial house in St. Petersburg); commissioned for the Imperial Italian Opera and conducted by Edoardo Bauer on 10 November 1862."
+      },
+      {
+        "title": "Boris Godunov",
+        "composer": "Modest Mussorgsky",
+        "premiereYear": 1874,
+        "type": "WORLD_PREMIERE",
+        "details": "First complete staged performance of Mussorgsky's revised version on 8 February 1874."
+      },
+      {
+        "title": "The Queen of Spades (Pikovaya Dama)",
+        "composer": "Pyotr Ilyich Tchaikovsky",
+        "premiereYear": 1890,
+        "type": "WORLD_PREMIERE",
+        "details": "Three-act opera after Pushkin, premiered on 19 December 1890."
+      },
+      {
+        "title": "Prince Igor (Knyaz Igor)",
+        "composer": "Alexander Borodin",
+        "premiereYear": 1890,
+        "type": "WORLD_PREMIERE",
+        "details": "Posthumous premiere on 4 November 1890, completed and orchestrated by Rimsky-Korsakov and Glazunov."
+      }
+    ]
   },
   {
     "id": "state-theatre-arts-centre-melbourne",
@@ -5453,12 +5307,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://artscentremelbourne.com.au",
-    "description": "Situated beneath the soaring 162-meter spire of Arts Centre Melbourne on the Yarra River. Featuring one of the largest stages in the world, the 2,079-seat State Theatre serves as the primary Melbourne performance home for Opera Australia and The Australian Ballet.",
+    "description": "Opened in 1984 beneath the 162-meter spire of Arts Centre Melbourne beside the Yarra River. Its 2,079-seat State Theatre serves as the principal Melbourne venue for Opera Australia and The Australian Ballet.",
     "inauguratedYear": 1984,
     "architect": "Sir Roy Grounds / John Truscott (Interior)",
     "architecturalStyle": "Late Modernist Proscenium with Victorian Brass & Red Velvet Interior",
     "capacity": "2,079 seats",
-    "historicSignificance": "Australia’s second major national opera stage alongside the Sydney Opera House; co-home of Opera Australia."
+    "historicSignificance": "Victoria's main lyric theatre and Opera Australia's primary Melbourne stage alongside the Sydney Opera House."
   },
   {
     "id": "new-zealand-opera-auckland",
@@ -5471,21 +5325,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://nzopera.com",
-    "description": "New Zealand’s national opera company, performing in Auckland at the Kiri Te Kanawa Theatre (renamed in 2019 in honor of legendary Māori soprano Dame Kiri Te Kanawa) and in Wellington at the historic St James Theatre. Celebrated for bringing international artists and Māori language operas to the Southern Pacific.",
+    "description": "New Zealand's national opera company, presenting mainstage seasons in Auckland at the Kiri Te Kanawa Theatre in the Aotea Centre (opened 1990, renamed in 2019) and in Wellington at the St James Theatre.",
     "inauguratedYear": 1990,
-    "architect": "Warren and Mahoney",
+    "architect": "Ewen Wainscott",
     "architecturalStyle": "Modernist Continental Proscenium Hall",
     "capacity": "2,139 seats",
-    "historicSignificance": "New Zealand’s national lyric company; honored by Dame Kiri Te Kanawa; commissioner of original Pacific and Māori operatic repertoire.",
+    "historicSignificance": "National opera producer of New Zealand, commissioning works engaging Māori, Pacific, and immigrant histories.",
     "historicPremieres": [
-            {
-                  "title": "The Bone Feeder",
-                  "composer": "Gareth Farr / Renee Liang",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Cross-cultural opera exploring Chinese-Māori immigrant history in New Zealand."
-            }
-      ]
+      {
+        "title": "The Bone Feeder",
+        "composer": "Gareth Farr / Renee Liang",
+        "premiereYear": 2017,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at Auckland's ASB Waterfront Theatre (Auckland Arts Festival in association with New Zealand Opera); opera by Gareth Farr and librettist Renee Liang addressing Chinese and Māori immigrant history in New Zealand."
+      }
+    ]
   },
   {
     "id": "opera-las-vegas",
@@ -5498,28 +5352,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://operalasvegas.org/",
-    "description": "Founded in 1999, Opera Las Vegas is the premier professional opera producer in Nevada, performing at Reynolds Hall in the Smith Center for the Performing Arts. Renowned for championing American opera and vibrant community stagings.",
+    "description": "Founded in 1999, Opera Las Vegas is Nevada's professional opera company, staging productions at Reynolds Hall in the Smith Center for the Performing Arts (opened 2012). Its programming balances standard repertory with contemporary American operas and regional premieres.",
     "inauguratedYear": 2012,
     "architect": "David M. Schwarz Architects",
-    "architecturalStyle": "Art Deco & Neo-Renaissance Majestic Hall",
+    "architecturalStyle": "Art Deco & Neo-Renaissance Concert and Opera Hall",
     "capacity": "2,050 seats",
-    "historicSignificance": "Premier professional opera company of Nevada; official member of OPERA America.",
+    "historicSignificance": "Professional opera company of Nevada and member of OPERA America, active in presenting contemporary American works.",
     "historicPremieres": [
-            {
-                  "title": "The Copper Queen",
-                  "composer": "Clint Borzoni",
-                  "premiereYear": 2021,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Arizona/Nevada frontier opera world premiere presented in association with Opera Las Vegas."
-            },
-            {
-                  "title": "Behold the Man",
-                  "composer": "Paul Fowler",
-                  "premiereYear": 2023,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Comic opera world premiere based on the viral Ecce Homo restoration."
-            }
-      ]
+      {
+        "title": "Behold the Man",
+        "composer": "Paul Fowler",
+        "premiereYear": 2023,
+        "type": "WORLD_PREMIERE",
+        "details": "Comic opera world premiere staged by Opera Las Vegas at the Horn Theater (College of Southern Nevada), based on the Ecce Homo fresco restoration in Borja, Spain."
+      }
+    ]
   },
   {
     "id": "opera-hong-kong",
@@ -5532,28 +5379,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operahongkong.org",
-    "description": "Founded in 2003 by internationally renowned tenor Warren Mok, Opera Hong Kong is the premier professional opera company in Hong Kong. Performs flagship grand operas at the Grand Theatre in the Hong Kong Cultural Centre overlooking Victoria Harbour.",
+    "description": "Founded in 2003 by tenor Warren Mok, Opera Hong Kong presents annual mainstage seasons at the Grand Theatre of the Hong Kong Cultural Centre (opened 1989) on the Victoria Harbour waterfront.",
     "inauguratedYear": 1989,
     "architect": "Architectural Services Department (Jose Lei)",
     "architecturalStyle": "Post-Modernist Curved Ceramic Promenade on Victoria Harbour",
     "capacity": "1,734 seats",
-    "historicSignificance": "Premier opera institution of Hong Kong and South China; cultural bridge connecting European grand opera and East Asian talent.",
-    "historicPremieres": [
-            {
-                  "title": "Legend of the White Snake",
-                  "composer": "Law Wing-fai",
-                  "premiereYear": 2014,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Major cross-cultural grand opera world premiere combining Western operatic orchestration and Chinese myth."
-            },
-            {
-                  "title": "Datong: The Chinese Utopia",
-                  "composer": "Chan Hing-yan",
-                  "premiereYear": 2015,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Original Cantonese and English grand opera commissioned for the Hong Kong Arts Festival."
-            }
-      ]
+    "historicSignificance": "Principal professional opera company of Hong Kong, staging European repertory alongside new Cantonese and cross-cultural Chinese operas."
   },
   {
     "id": "guangzhou-opera-house",
@@ -5566,21 +5397,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.gzdjy.org",
-    "description": "One of the most architecturally celebrated performing arts centers of the 21st century, designed by Pritzker Prize laureate Zaha Hadid as 'two pebbles smoothed by the Pearl River'. Features cutting-edge asymmetric dual auditoriums with world-class acoustic engineering.",
+    "description": "Opened in 2010 and designed by Zaha Hadid as two granite-and-glass volumes resembling river pebbles beside the Pearl River. Contains an asymmetric 1,800-seat main auditorium with acoustic engineering by Harold Marshall.",
     "inauguratedYear": 2010,
     "architect": "Zaha Hadid",
-    "architecturalStyle": "Deconstructivist Parametric Twin Pebble Granite & Glass Colossus",
+    "architecturalStyle": "Deconstructivist Parametric Twin-Pebble Granite & Glass Complex",
     "capacity": "1,804 seats",
-    "historicSignificance": "Premier opera house of Southern China; lauded globally by architectural and musical critics as a modern wonder.",
+    "historicSignificance": "Principal opera house of southern China since 2010 and a prominent early 21st-century parametric performing arts building.",
     "historicPremieres": [
-            {
-                  "title": "Marco Polo",
-                  "composer": "Enjott Schneider",
-                  "premiereYear": 2018,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Original grand opera world premiere sung in Chinese with international cast; toured to Genoa and Milan."
-            }
-      ]
+      {
+        "title": "Marco Polo",
+        "composer": "Enjott Schneider",
+        "premiereYear": 2018,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera sung in Mandarin Chinese with an international cast; subsequently toured to Genoa and Milan."
+      }
+    ]
   },
   {
     "id": "shanghai-grand-theatre",
@@ -5593,28 +5424,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.shgtheatre.com",
-    "description": "Anchoring People’s Square in the heart of Shanghai, designed by French architect Jean-Marie Charpentier. Home to the Shanghai Opera House, hosting international collaborations with Teatro alla Scala and premiering landmark modern Chinese operas.",
+    "description": "Opened in 1998 on People's Square in central Shanghai and designed by French architect Jean-Marie Charpentier. Home to the Shanghai Opera House, hosting international co-productions and new Chinese-language operas.",
     "inauguratedYear": 1998,
     "architect": "Jean-Marie Charpentier",
     "architecturalStyle": "High-Tech Modernist Glass Palace with Upturned Curved Canopy Roof",
     "capacity": "1,800 seats",
-    "historicSignificance": "Epicenter of Western and modern opera in mainland China since 1998.",
+    "historicSignificance": "Major venue for Western and contemporary Chinese opera in mainland China since 1998.",
     "historicPremieres": [
-            {
-                  "title": "Thunderstorm (Leiyu)",
-                  "composer": "Mo Fan",
-                  "premiereYear": 2001,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere operatic adaptation of Cao Yu’s landmark 20th-century Chinese drama."
-            },
-            {
-                  "title": "The Morning Sun (Chenxi)",
-                  "composer": "Hao Weiya",
-                  "premiereYear": 2019,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Grand opera world premiere celebrating Shanghai’s modern history."
-            }
-      ]
+      {
+        "title": "Thunderstorm (Leiyu)",
+        "composer": "Mo Fan",
+        "premiereYear": 2001,
+        "type": "WORLD_PREMIERE",
+        "details": "Concert premiere of the operatic adaptation of Cao Yu's 1934 play (later staged in full)."
+      }
+    ]
   },
   {
     "id": "singapore-lyric-opera",
@@ -5627,21 +5451,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.singaporeopera.com.sg",
-    "description": "Founded in 1991, Singapore Lyric Opera is the flagship professional opera company of Singapore. Performs in the iconic durian-shaped twin domes of Esplanade Theatres on the Bay on Marina Bay, with acoustics designed by Russell Johnson.",
+    "description": "Founded in 1991, Singapore Lyric Opera performs in the Esplanade – Theatres on the Bay (opened 2002) on Marina Bay, a twin-domed complex with aluminum sunshade cladding and acoustics designed by Russell Johnson.",
     "inauguratedYear": 2002,
     "architect": "DP Architects & Michael Wilford & Partners",
-    "architecturalStyle": "Futuristic Dual Dome Parametric Glass & Aluminum Sunshade Facade",
+    "architecturalStyle": "Parametric Dual-Dome Glass and Aluminum Sunshade Facade",
     "capacity": "1,948 seats",
-    "historicSignificance": "Premier opera and performing arts center of Southeast Asia.",
-    "historicPremieres": [
-            {
-                  "title": "Fences (Lin Ju)",
-                  "composer": "John Sharpley",
-                  "premiereYear": 2012,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Original Singapore chamber opera world premiere exploring Southeast Asian migrant identities."
-            }
-      ]
+    "historicSignificance": "Long-standing professional opera company in Singapore and major regional venue for Western and Southeast Asian lyric works."
   },
   {
     "id": "national-taichung-theater",
@@ -5654,21 +5469,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.npac-ntt.org/en/",
-    "description": "Toyo Ito’s architectural marvel, built using curved organic sound caves with zero internal load-bearing 90-degree walls. Home to major East Asian co-productions with the Tokyo Bunka Kaikan and European houses.",
+    "description": "Opened in 2016 to designs by architect Toyo Ito, the National Taichung Theater is constructed from continuous curved concrete surfaces forming interconnected 'sound caves' without orthogonal load-bearing walls. Presents opera co-productions with Asian and European companies.",
     "inauguratedYear": 2016,
     "architect": "Toyo Ito (Pritzker Prize Laureate)",
     "architecturalStyle": "Biomorphic Curved Wall Sound Cave Concrete Acoustic Architecture",
     "capacity": "2,007 seats",
-    "historicSignificance": "Internationally renowned acoustic and architectural landmark of East Asia.",
-    "historicPremieres": [
-            {
-                  "title": "Somnium",
-                  "composer": "Chien Nan-chang",
-                  "premiereYear": 2017,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Spectacular Taiwanese grand opera world premiere staging utilizing the curved acoustic caves."
-            }
-      ]
+    "historicSignificance": "Twenty-first-century Taiwanese performing arts complex noted for its curved poured-concrete structure by Toyo Ito."
   },
   {
     "id": "san-diego-opera",
@@ -5681,28 +5487,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.sdopera.org",
-    "description": "Ranked by OPERA America among the premier companies of the United States, founded in 1965. Long celebrated for launching Beverly Sills, Joan Sutherland, and Luciano Pavarotti in Southern California.",
+    "description": "Founded in 1965, San Diego Opera performs at the San Diego Civic Theatre (opened 1965). Its early decades featured appearances in Southern California by singers including Beverly Sills, Joan Sutherland, and Luciano Pavarotti.",
     "inauguratedYear": 1965,
-    "architect": "Lloyd Ruocco & Frank L. Hope Jr.",
+    "architect": "Lloyd Ruocco",
     "architecturalStyle": "Mid-Century California Formalist Performing Arts Theatre",
     "capacity": "2,967 seats",
-    "historicSignificance": "Major cultural powerhouse of the American Southwest; commissioner of landmark bilingual operas.",
+    "historicSignificance": "Principal opera company of Southern California outside Los Angeles, commissioning works such as Menotti's La Loca (1979) and Gabriela Lena Frank's El último sueño de Frida y Diego (2022).",
     "historicPremieres": [
-            {
-                  "title": "La Loca",
-                  "composer": "Gian Carlo Menotti",
-                  "premiereYear": 1979,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere written specifically for legendary soprano Beverly Sills for her 50th birthday farewell tour."
-            },
-            {
-                  "title": "El último sueño de Frida y Diego",
-                  "composer": "Gabriela Lena Frank",
-                  "premiereYear": 2022,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Grammy-nominated world premiere opera on the love and afterlife of Frida Kahlo and Diego Rivera."
-            }
-      ]
+      {
+        "title": "La Loca",
+        "composer": "Gian Carlo Menotti",
+        "premiereYear": 1979,
+        "type": "WORLD_PREMIERE",
+        "details": "Written by Gian Carlo Menotti for soprano Beverly Sills in the final phase of her stage career."
+      },
+      {
+        "title": "El último sueño de Frida y Diego",
+        "composer": "Gabriela Lena Frank",
+        "premiereYear": 2022,
+        "type": "WORLD_PREMIERE",
+        "details": "Opera by Gabriela Lena Frank depicting Frida Kahlo and Diego Rivera in life and the afterlife."
+      }
+    ]
   },
   {
     "id": "austin-opera",
@@ -5715,21 +5521,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://austinopera.org",
-    "description": "Founded in 1986, Austin Opera performs in Michael & Susan Dell Hall at The Long Center on Lady Bird Lake. Renowned for adventurous contemporary programming and Latinx community collaborations.",
+    "description": "Founded in 1986, Austin Opera performs in Michael and Susan Dell Hall at the Long Center for the Performing Arts (opened 2008) beside Lady Bird Lake. Presents standard repertory alongside contemporary American works and Spanish-language programming.",
     "inauguratedYear": 2008,
     "architect": "Zeidler Roberts Partnership & Nelsen Partners",
     "architecturalStyle": "Contemporary Glass Circular Colonnade with Austin Skyline Terraces",
     "capacity": "2,442 seats",
-    "historicSignificance": "Premier grand opera producer of Central Texas; co-commissioner of modern American opera.",
+    "historicSignificance": "Principal professional opera company of Central Texas, active in regional co-productions and contemporary American commissions.",
     "historicPremieres": [
-            {
-                  "title": "Cruzar la Cara de la Luna",
-                  "composer": "José \"Pepe\" Martínez",
-                  "premiereYear": 2013,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Landmark mariachi opera co-commissioned and presented in Austin."
-            }
-      ]
+      {
+        "title": "Cruzar la Cara de la Luna",
+        "composer": "José \"Pepe\" Martínez",
+        "premiereYear": 2013,
+        "type": "HISTORIC_STAGING",
+        "details": "Early regional staging of the mariachi opera by José 'Pepe' Martínez."
+      }
+    ]
   },
   {
     "id": "tokyo-bunka-kaikan",
@@ -5742,21 +5548,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.t-bunka.jp/en/",
-    "description": "Located in Ueno Park, designed by Le Corbusier disciple Kunio Maekawa. The historic temple of opera in Japan since 1961, home to Tokyo Nikikai Opera Theatre and historic Japanese debuts by Carlos Kleiber, Herbert von Karajan, and Maria Callas.",
+    "description": "Opened in 1961 in Ueno Park, Tokyo, to modernist concrete designs by Kunio Maekawa. Serves as a principal venue for the Tokyo Nikikai Opera Theatre and visiting international companies, featuring an acoustically tuned hexagonal ceiling canopy.",
     "inauguratedYear": 1961,
     "architect": "Kunio Maekawa",
     "architecturalStyle": "Japanese Modernist Concrete Brutalism with Acoustically Tuned Hexagonal Canopy",
     "capacity": "2,303 seats",
-    "historicSignificance": "Historic crucible of Western grand opera in modern Japan; acoustic benchmark for orchestral and vocal clarity in East Asia.",
-    "historicPremieres": [
-            {
-                  "title": "The Tale of the White Fox (Haku-ko)",
-                  "composer": "Teizo Matsumura",
-                  "premiereYear": 1999,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark Japanese grand opera world premiere based on Kabuki folk legend."
-            }
-      ]
+    "historicSignificance": "Post-war center for Western opera and symphonic music in Japan, hosting major European symphonic and opera tours under conductors such as Herbert von Karajan and Carlos Kleiber as well as Maria Callas's final Tokyo recital in October 1974."
   },
   {
     "id": "hanoi-opera-house",
@@ -5769,21 +5566,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://nhahatnhacvukichvietnam.com/en/home/",
-    "description": "Built between 1901 and 1911, modeled directly after the Palais Garnier in Paris. An architectural treasure of Southeast Asia, home to the Vietnam National Opera and Ballet (VNOB).",
+    "description": "Constructed between 1901 and 1911 during the French colonial era, the Hanoi Opera House was modeled closely on the Palais Garnier in Paris with a Neoclassical facade and slate mansard roof. It serves as the primary home of the Vietnam National Opera and Ballet.",
     "inauguratedYear": 1911,
-    "architect": "Broger & Harloy",
+    "architect": "François Lagisquet, Broyer & Victorin Harlay",
     "architecturalStyle": "French Neoclassical Palais Garnier Echo with Gothic Slate Mansard Roof",
     "capacity": "598 seats",
-    "historicSignificance": "Historical crown jewel of Southeast Asian operatic architecture; site of historic Vietnamese independence rallies in 1945.",
+    "historicSignificance": "Early twentieth-century French colonial opera house in Southeast Asia and site of Vietnamese independence rallies in 1945.",
     "historicPremieres": [
-            {
-                  "title": "Cô Sao",
-                  "composer": "Đỗ Nhuận",
-                  "premiereYear": 1965,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Groundbreaking world premiere establishing Vietnamese national grand opera."
-            }
-      ]
+      {
+        "title": "Cô Sao",
+        "composer": "Đỗ Nhuận",
+        "premiereYear": 1965,
+        "type": "WORLD_PREMIERE",
+        "details": "Early Vietnamese-language opera establishing a national operatic repertoire."
+      }
+    ]
   },
   {
     "id": "mikhailovsky-theatre-st-petersburg",
@@ -5796,28 +5593,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://mikhailovsky.ru/en/",
-    "description": "One of Russia's oldest and most illustrious imperial opera houses, established on Arts Square by Tsar Nicholas I in 1833. Celebrated as the historic world premiere venue for Dmitri Shostakovich's Lady Macbeth of Mtsensk and Sergei Prokofiev's epic War and Peace.",
+    "description": "Established on Arts Square in St. Petersburg in 1833 by decree of Tsar Nicholas I as an imperial theatre. It later became a permanent Russian opera and ballet stage, presenting the world premieres of Dmitri Shostakovich's Lady Macbeth of Mtsensk and Sergei Prokofiev's War and Peace (Part 1).",
     "inauguratedYear": 1833,
     "architect": "Alexander Brullov",
     "architecturalStyle": "Neoclassical Imperial Theatre on Arts Square",
-    "capacity": "890 seats",
-    "historicSignificance": "Imperial Russian stage that revolutionized 20th-century operatic modernism with landmark premieres under legendary conductor Samuil Samosud.",
+    "capacity": "approx. 900–1,000 seats",
+    "historicSignificance": "Imperial Russian theatre that staged key 20th-century Soviet operatic premieres under conductor Samuil Samosud.",
     "historicPremieres": [
-            {
-                  "title": "Lady Macbeth of Mtsensk",
-                  "composer": "Dmitri Shostakovich",
-                  "premiereYear": 1934,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark world premiere conducted by Samuil Samosud; revolutionized 20th-century operatic modernism."
-            },
-            {
-                  "title": "War and Peace (Part 1)",
-                  "composer": "Sergei Prokofiev",
-                  "premiereYear": 1946,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic world premiere of Prokofiev's monumental Tolstoy adaptation, conducted by Samuil Samosud."
-            }
-      ]
+      {
+        "title": "Lady Macbeth of Mtsensk",
+        "composer": "Dmitri Shostakovich",
+        "premiereYear": 1934,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere conducted by Samuil Samosud."
+      },
+      {
+        "title": "War and Peace (Part 1)",
+        "composer": "Sergei Prokofiev",
+        "premiereYear": 1946,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere of Part 1 of Prokofiev's adaptation of Leo Tolstoy's novel, conducted by Samuil Samosud."
+      }
+    ]
   },
   {
     "id": "stanislavski-nemirovich-theatre-moscow",
@@ -5830,28 +5627,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://stanmus.ru/en/",
-    "description": "Founded by legendary Russian theatre reformers Konstantin Stanislavsky and Vladimir Nemirovich-Danchenko to revolutionize operatic acting and dramatic realism on the lyrical stage. Premiered Shostakovich's revised Katerina Ismailova and Kabalevsky's masterworks.",
-    "inauguratedYear": 1918,
-    "architect": "Karl Blank / Renovated by Vladimir Somov",
+    "description": "Tracing its origins to Konstantin Stanislavsky's Opera Studio (1918) and Vladimir Nemirovich-Danchenko's Music Studio (1919), the unified company formed in 1941 in the theatre reconstructed at 17 Bolshaya Dmitrovka Street by A. N. Fedorov in 1940. Its repertory includes the 1962 world premiere of the revised version of Dmitri Shostakovich's Lady Macbeth of Mtsensk.",
+    "inauguratedYear": 1940,
+    "architect": "A. N. Fedorov",
     "architecturalStyle": "Russian Neoclassical with Modern Acoustic Stage",
-    "capacity": "1,032 seats",
-    "historicSignificance": "Birthplace of Stanislavskian realism in opera; bridged dramatic acting theory directly with vocal art.",
+    "capacity": "approx. 1,100 seats",
+    "historicSignificance": "Institution dedicated to integrating Stanislavskian dramatic realism with vocal and operatic staging.",
     "historicPremieres": [
-            {
-                  "title": "Colas Breugnon",
-                  "composer": "Dmitri Kabalevsky",
-                  "premiereYear": 1938,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere based on Romain Rolland's novel, conducted by Mikhail Yurovsky."
-            },
-            {
-                  "title": "Katerina Ismailova (Revised Lady Macbeth)",
-                  "composer": "Dmitri Shostakovich",
-                  "premiereYear": 1962,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Triumphant official world premiere of Shostakovich's revised masterpiece following years of Soviet censorship."
-            }
-      ]
+      {
+        "title": "Katerina Ismailova (Revised Lady Macbeth)",
+        "composer": "Dmitri Shostakovich",
+        "premiereYear": 1962,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere of Shostakovich's revised version of Lady Macbeth of Mtsensk after years of Soviet censorship, conducted by Gennady Provatorov."
+      }
+    ]
   },
   {
     "id": "novosibirsk-opera-theatre",
@@ -5864,21 +5654,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://novat.ru/en/",
-    "description": "Known worldwide as the 'Siberian Colosseum', NOVAT is the largest theatre building in all of Russia and Eurasia. Crowned with a massive 60-meter concrete dome, it was inaugurated on May 12, 1945, celebrating the triumph of World War II.",
+    "description": "Often called the 'Siberian Colosseum', NOVAT is the largest theatre building in Russia by floor area and is topped by a 60-meter freestanding concrete dome. It opened on 12 May 1945 as a civic performing arts center for Siberia.",
     "inauguratedYear": 1945,
     "architect": "Boris Gordeev, Viktor Kuritsyn & Alexander Grinberg",
-    "architecturalStyle": "Monumental Constructivist Neoclassicism with 60-meter Freestanding Concrete Dome",
+    "architecturalStyle": "Constructivist Neoclassicism with 60-meter Freestanding Concrete Dome",
     "capacity": "1,774 seats",
-    "historicSignificance": "The architectural and acoustic giant of Siberia; largest stage complex in the Russian Federation.",
-    "historicPremieres": [
-            {
-                  "title": "The Great Friendship",
-                  "composer": "Vano Muradeli",
-                  "premiereYear": 1947,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Soviet opera world premiere composed for the 30th anniversary of the October Revolution."
-            }
-      ]
+    "historicSignificance": "Largest theatre complex in the Russian Federation and principal opera and ballet house of Siberia."
   },
   {
     "id": "ural-opera-ballet-ekaterinburg",
@@ -5891,21 +5672,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://uralopera.ru/en/",
-    "description": "The foremost historic operatic institution of the Ural Mountains, inaugurated in 1912 in a Viennese Baroque Revival horseshoe auditorium. Multi-time recipient of the Golden Mask award for innovative opera stagings.",
+    "description": "Inaugurated in 1912 in a Viennese Baroque Revival horseshoe auditorium, the theatre is the principal opera and ballet institution of the Ural region. Its company has received multiple Golden Mask awards for contemporary and repertory opera productions.",
     "inauguratedYear": 1912,
     "architect": "Vladimir Semyonov & Konstantin Babikin",
     "architecturalStyle": "Viennese Baroque Revival Horseshoe with Gilded Putti and Cartouches",
-    "capacity": "906 seats",
-    "historicSignificance": "Historical operatic anchor of the Urals and Siberia; training ground for vocal icons Ivan Kozlovsky and Boris Shtokolov.",
-    "historicPremieres": [
-            {
-                  "title": "The Decembrists",
-                  "composer": "Vasily Zolotarev",
-                  "premiereYear": 1925,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Groundbreaking early Soviet historical opera world premiere."
-            }
-      ]
+    "capacity": "approx. 1,200 seats",
+    "historicSignificance": "Longstanding opera house of the Urals where singers Ivan Kozlovsky and Boris Shtokolov developed their stage careers."
   },
   {
     "id": "kazan-opera-theatre",
@@ -5918,28 +5690,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://kazan-opera.ru/",
-    "description": "The premier lyric theatre of the Republic of Tatarstan, situated on Liberty Square in Kazan. Celebrated worldwide as the host of the International Chaliapin Opera Festival since 1982, honoring the birthplace of legendary bass Fyodor Chaliapin.",
-    "inauguratedYear": 1939,
-    "architect": "Nikolai Skvortsov & Ismail Gaynutdinov",
+    "description": "Established as a company in 1939 and housed since 1956 in its permanent building on Liberty Square in Kazan, the theatre serves as the main opera and ballet house of the Republic of Tatarstan. Since 1982 it has hosted the annual International Chaliapin Opera Festival, named after bass Fyodor Chaliapin, who was born in Kazan.",
+    "inauguratedYear": 1956,
+    "architect": "Nikolai Skvortsov & Ismagil Gaynutdinov",
     "architecturalStyle": "Soviet Neoclassical with Traditional Tatar National Bas-Reliefs",
-    "capacity": "974 seats",
-    "historicSignificance": "Epicenter of Tatar musical drama and international festival opera in the Volga region.",
+    "capacity": "approx. 974 seats",
+    "historicSignificance": "Central institution for Tatar musical drama and festival opera in the Volga region.",
     "historicPremieres": [
-            {
-                  "title": "Altynchach (The Golden-Haired Girl)",
-                  "composer": "Nazib Zhiganov",
-                  "premiereYear": 1941,
-                  "type": "WORLD_PREMIERE",
-                  "details": "National epic Tatar opera world premiere based on traditional folklore."
-            },
-            {
-                  "title": "Jalil",
-                  "composer": "Nazib Zhiganov",
-                  "premiereYear": 1957,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere honoring Soviet Tatar poet and anti-fascist resistance hero Musa Cälil."
-            }
-      ]
+      {
+        "title": "Altynchach (The Golden-Haired Girl)",
+        "composer": "Nazib Zhiganov",
+        "premiereYear": 1941,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Tatar State Opera company in Kazan prior to the 1956 opening of the Freedom Square opera house; Tatar national opera drawn from regional folklore."
+      },
+      {
+        "title": "Jalil",
+        "composer": "Nazib Zhiganov",
+        "premiereYear": 1957,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere honoring Tatar poet and World War II resistance figure Musa Cälil."
+      }
+    ]
   },
   {
     "id": "perm-opera-ballet-theatre",
@@ -5952,21 +5724,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://permopera.ru/en/",
-    "description": "Artistic cradle of Sergei Diaghilev and permanent home of the International Diaghilev Festival. One of only three theatres in world history to have staged every single opera and ballet composed by Pyotr Ilyich Tchaikovsky.",
-    "inauguratedYear": 1870,
-    "architect": "Rudolf Karvovsky",
+    "description": "Founded as a company in 1870 and housed in Rudolf Karvovsky's permanent stone theatre opened in 1879, the Perm theatre serves as the permanent home of the Diaghilev Festival. Named after Pyotr Ilyich Tchaikovsky and granted Academic status in 1969, it is noted for staging all ten completed operas and three ballets composed by Tchaikovsky.",
+    "inauguratedYear": 1879,
+    "architect": "Rudolf Karvovsky (reconstructed by Nikolai Kuznetsov)",
     "architecturalStyle": "Russian Classical Revival with Gilded Proscenium",
-    "capacity": "843 seats",
-    "historicSignificance": "Renowned internationally for Diaghilev's heritage and its comprehensive stagings of the complete Tchaikovsky stage canon.",
-    "historicPremieres": [
-            {
-                  "title": "The Complete Tchaikovsky Operatic Cycle",
-                  "composer": "Pyotr Ilyich Tchaikovsky",
-                  "premiereYear": 1969,
-                  "type": "HISTORIC_STAGING",
-                  "details": "First theatre in world history to stage all ten Tchaikovsky operas and three ballets in continuous repertory."
-            }
-      ]
+    "capacity": "1,020 seats",
+    "historicSignificance": "Russian regional opera house known for its association with Sergei Diaghilev and its staging of Tchaikovsky's complete stage canon."
   },
   {
     "id": "samara-opera-ballet-theatre",
@@ -5979,21 +5742,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera-samara.ru/",
-    "description": "Dominating Kuibyshev Square, this monumental theatre served as the cultural capital of the Soviet Union during the WWII wartime evacuation. On March 5, 1942, Dmitri Shostakovich's Seventh Symphony ('Leningrad Symphony') received its historic world premiere on this stage.",
-    "inauguratedYear": 1931,
+    "description": "Founded as a company in 1931 and housed since 1938 in a neoclassical theatre on Kuibyshev Square, Samara served as the wartime base for the evacuated Bolshoi Theatre company during World War II. On 5 March 1942, it hosted the world premiere of Dmitri Shostakovich's Seventh Symphony ('Leningrad').",
+    "inauguratedYear": 1938,
     "architect": "Noakh Trotsky & Nikolai Katsenelenbogen",
-    "architecturalStyle": "Monumental Soviet Constructivism on Kuibyshev Square",
-    "capacity": "1,184 seats",
-    "historicSignificance": "Wartime cultural sanctuary where the evacuated Bolshoi Theatre company and Shostakovich produced historic masterworks during the Siege of Leningrad.",
+    "architecturalStyle": "Soviet Constructivism on Kuibyshev Square",
+    "capacity": "approx. 1,000–1,100 seats",
+    "historicSignificance": "Wartime evacuation venue of the Bolshoi Theatre and site of the 1942 premiere of Shostakovich's Seventh Symphony.",
     "historicPremieres": [
-            {
-                  "title": "Leningrad Symphony (Symphony No. 7)",
-                  "composer": "Dmitri Shostakovich",
-                  "premiereYear": 1942,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic world premiere broadcast worldwide across Allied airwaves during the height of World War II."
-            }
-      ]
+      {
+        "title": "Leningrad Symphony (Symphony No. 7)",
+        "composer": "Dmitri Shostakovich",
+        "premiereYear": 1942,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere performed by the Bolshoi Theatre Orchestra under Samuil Samosud during World War II and broadcast across Allied radio networks."
+      }
+    ]
   },
   {
     "id": "greek-national-opera-athens",
@@ -6006,28 +5769,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.nationalopera.gr/en/",
-    "description": "Greece's premier lyric theatre, founded in 1940 where 17-year-old Maria Callas made her professional operatic debut (singing Beatrice in Boccaccio in 1941 and Fidelio in 1944). Relocated in 2017 to Renzo Piano's breathtaking SNFCC complex overlooking Phaleron Bay.",
-    "inauguratedYear": 1940,
+    "description": "Founded in 1940, where Maria Callas made her early professional operatic appearances between 1941 and 1944 (including Boccaccio and Fidelio). Relocated in 2017 to Renzo Piano's Stavros Niarchos Foundation Cultural Center overlooking Phaleron Bay.",
+    "inauguratedYear": 2017,
     "architect": "Renzo Piano",
-    "architecturalStyle": "Contemporary Mediterranean Pritzker Architecture with Custom Acoustic Wood Horseshoe",
+    "architecturalStyle": "Contemporary Mediterranean Architecture with Custom Acoustic Wood Horseshoe",
     "capacity": "1,400 seats",
-    "historicSignificance": "The sole national opera company of Greece; professional launching pad of Maria Callas and home of the modern Greek lyric repertory.",
+    "historicSignificance": "Sole national opera company of Greece; site of Maria Callas's early professional stage appearances and center for modern Greek opera.",
     "historicPremieres": [
-            {
-                  "title": "The Mother's Ring (To dachtylidi tis manas)",
-                  "composer": "Manolis Kalomiris",
-                  "premiereYear": 1943,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational masterpiece of modern Greek national opera."
-            },
-            {
-                  "title": "Kostas Karyotakis",
-                  "composer": "Mikis Theodorakis",
-                  "premiereYear": 1987,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Modern Greek grand opera world premiere by legendary composer Mikis Theodorakis."
-            }
-      ]
+      {
+        "title": "Kostas Karyotakis",
+        "composer": "Mikis Theodorakis",
+        "premiereYear": 1987,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Greek National Opera at the Olympia Theatre (predecessor house); two-act opera on the Greek poet Kostas Karyotakis."
+      }
+    ]
   },
   {
     "id": "apollon-theatre-syros",
@@ -6040,21 +5796,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://apollontheater.gr/en/",
-    "description": "Famous miniature replica of Milan's Teatro alla Scala on the island of Syros in the Cyclades. Inaugurated in 1864 with Verdi's Rigoletto, it preserves an exquisite four-tiered wooden box horseshoe auditorium with painted ceiling medallions of Verdi, Mozart, Rossini, and Bellini.",
+    "description": "Built in 1864 in Ermoupoli on the Cycladic island of Syros, the Apollon Theatre is a small-scale Neoclassical theatre modeled after Milan's Teatro alla Scala. Inaugurated with Verdi's Rigoletto, its four-tiered wooden horseshoe auditorium retains painted ceiling medallions depicting Verdi, Mozart, Rossini, and Bellini.",
     "inauguratedYear": 1864,
     "architect": "Pietro Sampo",
-    "architecturalStyle": "Italianate Neoclassical Jewel Box Horseshoe (Modelled after La Scala)",
+    "architecturalStyle": "Italianate Neoclassical Horseshoe Theatre (Modelled after La Scala)",
     "capacity": "350 seats",
-    "historicSignificance": "Symbol of the 19th-century Aegean cultural renaissance; celebrated as the premier historic jewel box theatre of the Greek islands.",
+    "historicSignificance": "Nineteenth-century Cycladic theatre symbolizing the post-independence cultural revival of the Aegean islands.",
     "historicPremieres": [
-            {
-                  "title": "Rigoletto (Historic Aegean Premiere)",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1864,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Historic island inauguration staging igniting Italian opera tradition across the Aegean archipelago."
-            }
-      ]
+      {
+        "title": "Rigoletto (Historic Aegean Premiere)",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1864,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural staging that introduced Italian repertory opera to the Cycladic archipelago."
+      }
+    ]
   },
   {
     "id": "municipal-theatre-piraeus",
@@ -6067,21 +5823,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://dithepi.gr/",
-    "description": "One of the finest surviving 19th-century Neoclassical theatre buildings in southeastern Europe, designed by Ioannis Lazarimos with a monumental Corinthian portico and a French-style horseshoe auditorium. Historic host to international opera companies and Greek national lyric troupes.",
+    "description": "Opened in 1895 and designed by Ioannis Lazarimos, the Municipal Theatre of Piraeus features a Neoclassical Corinthian portico and a French-style horseshoe auditorium. Historically it has hosted international touring opera companies and Greek lyric troupes.",
     "inauguratedYear": 1895,
     "architect": "Ioannis Lazarimos",
-    "architecturalStyle": "Grand Neoclassical Corinthian Portico with French Horseshoe Auditorium",
+    "architecturalStyle": "Neoclassical Corinthian Portico with French Horseshoe Auditorium",
     "capacity": "600 seats",
-    "historicSignificance": "Architectural landmark of maritime Greece; historic venue for Hellenic lyric premieres.",
-    "historicPremieres": [
-            {
-                  "title": "Perouze",
-                  "composer": "Theophilus Sakellaridis",
-                  "premiereYear": 1911,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational Greek lyric drama premiere exploring rural Greek folklore and romance."
-            }
-      ]
+    "historicSignificance": "Surviving nineteenth-century Neoclassical theatre of maritime Greece."
   },
   {
     "id": "odeon-herodes-atticus-athens",
@@ -6094,28 +5841,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "websiteUrl": "https://aefestival.gr/?lang=en",
-    "description": "Built in 161 AD on the southern slope of the Acropolis and restored in the 1950s, this ancient Roman Pentelic marble amphitheatre serves as the summer open-air opera home of the Greek National Opera. Revered for Maria Callas's legendary 1957 triumph in Bellini's Norma.",
+    "description": "Built in 161 AD on the southern slope of the Acropolis and restored in the 1950s, this ancient Roman Pentelic marble amphitheatre serves as the summer open-air opera venue of the Greek National Opera and the Athens Epidaurus Festival.",
     "inauguratedYear": 161,
     "architect": "Herodes Atticus / Restored by Anastasios Orlandos",
     "architecturalStyle": "Ancient Roman Pentelic Marble Open-Air Amphitheatre Beneath the Acropolis",
     "capacity": "5,000 seats",
-    "historicSignificance": "Incomparable open-air theatrical setting in the shadow of the Parthenon; historic venue for landmark summer operatic festivals.",
-    "historicPremieres": [
-            {
-                  "title": "Antigone",
-                  "composer": "Manolis Kalomiris",
-                  "premiereYear": 1957,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Monumental outdoor premiere celebrating ancient Athenian drama beneath the Acropolis."
-            },
-            {
-                  "title": "Medea",
-                  "composer": "Mikis Theodorakis",
-                  "premiereYear": 1991,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Monumental open-air world premiere under the Parthenon, conducted by the composer."
-            }
-      ]
+    "historicSignificance": "Historic open-air classical theatre beneath the Parthenon; site of Maria Callas's 1944 appearances (including Beethoven's Fidelio and Kalomiris's The Master Builder) and her 1957 Athens Festival orchestral recital."
   },
   {
     "id": "national-theatre-belgrade",
@@ -6128,28 +5859,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.narodnopozoriste.rs/en",
-    "description": "The principal opera house of Serbia, situated on Republic Square. Opera division established in 1919 by composer and conductor Stanislav Binički; historical home of Serbian lyric art, verismo opera, and Slavic national classics.",
+    "description": "Located on Republic Square in Belgrade, the National Theatre serves as Serbia's principal opera house, with its permanent opera company established in 1919 by composer and conductor Stanislav Binički. Its repertory centers on Serbian national opera, verismo works, and Slavic repertoire.",
     "inauguratedYear": 1869,
     "architect": "Aleksandar Bugarski",
     "architecturalStyle": "Renaissance Revival & Neoclassical with Red Velvet Tiered Horseshoe",
-    "capacity": "944 seats",
-    "historicSignificance": "The primary national opera house of Serbia; birthplace of Serbian grand opera.",
+    "capacity": "703 seats",
+    "historicSignificance": "Primary national opera house of Serbia and site of early Serbian-language operatic premieres.",
     "historicPremieres": [
-            {
-                  "title": "Na uranku (At Dawn)",
-                  "composer": "Stanislav Binički",
-                  "premiereYear": 1903,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first Serbian opera in history, setting a libretto by Branislav Nušić."
-            },
-            {
-                  "title": "Koštana",
-                  "composer": "Petar Konjović",
-                  "premiereYear": 1931,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Masterpiece of Serbian musical verismo based on Borisav Stanković’s play."
-            }
-      ]
+      {
+        "title": "Na uranku (At Dawn)",
+        "composer": "Stanislav Binički",
+        "premiereYear": 1903,
+        "type": "WORLD_PREMIERE",
+        "details": "First Serbian-language opera, setting a libretto by Branislav Nušić."
+      },
+      {
+        "title": "Koštana",
+        "composer": "Petar Konjović",
+        "premiereYear": 1931,
+        "type": "NATIONAL_PREMIERE",
+        "details": "Belgrade premiere (following its world premiere in Zagreb earlier in 1931) of the Serbian verismo opera based on the play by Borisav Stanković."
+      }
+    ]
   },
   {
     "id": "serbian-national-theatre-novi-sad",
@@ -6162,28 +5893,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.snp.org.rs/?lang=en",
-    "description": "The oldest professional theatre in Serbia and across the South Slavic lands, founded in 1861. A pivotal historical cradle of Serbian operatic, choral, and symphonic music in Vojvodina, operating on Theatre Square.",
-    "inauguratedYear": 1861,
+    "description": "Founded in 1861, the Serbian National Theatre in Novi Sad is the oldest professional theatre in Serbia. Operating since 1981 in a Modernist complex on Theatre Square designed by Viktor Jackiewicz, it remains a principal center for Serbian operatic, choral, and symphonic performance in Vojvodina.",
+    "inauguratedYear": 1981,
     "architect": "Viktor Jackiewicz",
     "architecturalStyle": "Modernist Performing Arts Complex on Theatre Square",
-    "capacity": "940 seats",
-    "historicSignificance": "Oldest institutional theatre in Serbia; crucial guardian of national lyric heritage.",
-    "historicPremieres": [
-            {
-                  "title": "Knez Ivo od Semberije",
-                  "composer": "Isidor Bajić",
-                  "premiereYear": 1911,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Serbian heroic opera world premiere celebrating Balkan liberation."
-            },
-            {
-                  "title": "Suton (Dusk)",
-                  "composer": "Stevan Hristić",
-                  "premiereYear": 1925,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Lyrical verismo opera premiere based on Ivo Vojnović."
-            }
-      ]
+    "capacity": "935 seats",
+    "historicSignificance": "Oldest professional theatre institution in Serbia and long-standing center for national operatic repertoire."
   },
   {
     "id": "sofia-national-opera-ballet",
@@ -6196,28 +5911,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operasofia.bg/en",
-    "description": "Bulgaria’s national opera house, renowned as the historic crucible that produced the world’s greatest operatic basses: Boris Christoff, Nicolai Ghiaurov, and Nicola Ghiuselev, alongside dramatic soprano Ghena Dimitrova.",
-    "inauguratedYear": 1890,
+    "description": "Tracing its origins to 1890, Bulgaria's national opera company inaugurated its current Neoclassical building in central Sofia in 1953. The company trained and featured Bulgarian basses Boris Christoff, Nicolai Ghiaurov, and Nicola Ghiuselev, as well as dramatic soprano Ghena Dimitrova.",
+    "inauguratedYear": 1953,
     "architect": "Lazar Parashkevanov",
     "architecturalStyle": "Neoclassical Colonnade with Gilded Tiered Horseshoe",
     "capacity": "948 seats",
-    "historicSignificance": "The supreme vocal cradle of Bulgarian grand opera and home to the Bulgarian national operatic repertoire.",
+    "historicSignificance": "National opera house of Bulgaria and training ground for several internationally active 20th-century Bulgarian singers.",
     "historicPremieres": [
-            {
-                  "title": "Borislav",
-                  "composer": "Georgi Atanasov",
-                  "premiereYear": 1911,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational Bulgarian historical national opera world premiere."
-            },
-            {
-                  "title": "Tsar Kaloyan",
-                  "composer": "Pancho Vladigerov",
-                  "premiereYear": 1936,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Bulgaria’s greatest 20th-century opera masterpiece world premiere."
-            }
-      ]
+      {
+        "title": "Borislav",
+        "composer": "Georgi Atanasov",
+        "premiereYear": 1911,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered in Sofia by the Bulgarian Opera Fellowship (predecessor to the Sofia National Opera) prior to the 1953 building; foundational Bulgarian historical opera."
+      },
+      {
+        "title": "Tsar Kaloyan",
+        "composer": "Pancho Vladigerov",
+        "premiereYear": 1936,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Sofia National Opera company in Sofia prior to the 1953 opening of its current building, conducted by Asen Naydenov."
+      }
+    ]
   },
   {
     "id": "romanian-national-opera-bucharest",
@@ -6230,28 +5945,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operanb.ro/?lang=en",
-    "description": "Flagship opera institution of Romania; inaugurated its dedicated opera house in 1953 with Tchaikovsky's Queen of Spades. Intimately connected with George Enescu’s legacy and Romania's lyric golden age.",
-    "inauguratedYear": 1885,
-    "architect": "Horia Maicu",
-    "architecturalStyle": "Classical Socialist Realist Facade with Monumental Portico and Gilded Lyres",
+    "description": "Tracing its institutional origins to 1885, Romania's national opera company completed its purpose-built Bucharest opera house in 1953, opening with Tchaikovsky's The Queen of Spades in January 1954. It maintains close institutional ties to the legacy of George Enescu and the George Enescu Festival.",
+    "inauguratedYear": 1953,
+    "architect": "Octav Doicescu & Paraschiva Iubu",
+    "architecturalStyle": "Classical Socialist Realist Facade with Portico and Gilded Lyres",
     "capacity": "952 seats",
-    "historicSignificance": "The foremost operatic stage of Romania; home to the Enescu Festival's flagship productions.",
+    "historicSignificance": "Principal national opera house of Romania and main operatic venue of the George Enescu Festival.",
     "historicPremieres": [
-            {
-                  "title": "Oedipe (Romanian Premiere Production)",
-                  "composer": "George Enescu",
-                  "premiereYear": 1958,
-                  "type": "NATIONAL_PREMIERE",
-                  "details": "Historic national stage premiere of Enescu’s supreme operatic masterwork."
-            },
-            {
-                  "title": "Hamlet",
-                  "composer": "Pascal Bentoiu",
-                  "premiereYear": 1969,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Major modern Romanian Shakespearean opera premiere."
-            }
-      ]
+      {
+        "title": "Oedipe (Romanian Premiere Production)",
+        "composer": "George Enescu",
+        "premiereYear": 1958,
+        "type": "NATIONAL_PREMIERE",
+        "details": "First Romanian stage production of George Enescu's opera Oedipe, conducted by Constantin Silvestri."
+      },
+      {
+        "title": "Hamlet",
+        "composer": "Pascal Bentoiu",
+        "premiereYear": 1975,
+        "type": "NATIONAL_PREMIERE",
+        "details": "Romanian stage premiere of Bentoiu's 1969 Shakespearean opera (following its 1974 world stage premiere in Marseille)."
+      }
+    ]
   },
   {
     "id": "cluj-napoca-romanian-national-opera",
@@ -6264,28 +5979,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operacluj.ro/en/",
-    "description": "The first Romanian state opera institution in Transylvania, founded in 1919 and operating in a magnificent 1906 theatre designed by Viennese masters Fellner & Helmer on Avram Iancu Square.",
-    "inauguratedYear": 1919,
+    "description": "Founded in 1919 as the first Romanian state opera company in Transylvania, the institution occupies a 1906 theatre on Avram Iancu Square designed by Viennese architects Ferdinand Fellner and Hermann Helmer.",
+    "inauguratedYear": 1906,
     "architect": "Ferdinand Fellner & Hermann Helmer",
     "architecturalStyle": "Viennese Neo-Baroque & Art Nouveau on Avram Iancu Square",
     "capacity": "928 seats",
-    "historicSignificance": "Pivotal cultural institution in the history of Romanian Transylvania, producing historic folkloric operas.",
+    "historicSignificance": "First Romanian state opera company in Transylvania, historically active in staging folkloric national repertoire.",
     "historicPremieres": [
-            {
-                  "title": "La Șezătoare",
-                  "composer": "Tiberiu Brediceanu",
-                  "premiereYear": 1920,
-                  "type": "WORLD_PREMIERE",
-                  "details": "First Romanian national opera presented in Transylvania."
-            },
-            {
-                  "title": "Năpasta",
-                  "composer": "Sabin Drăgoi",
-                  "premiereYear": 1928,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Masterpiece of Romanian musical drama based on Caragiale."
-            }
-      ]
+      {
+        "title": "La Șezătoare",
+        "composer": "Tiberiu Brediceanu",
+        "premiereYear": 1920,
+        "type": "HISTORIC_STAGING",
+        "details": "Early Cluj staging by the newly founded Romanian Opera troupe (work originally premiered in Sibiu in 1908)."
+      },
+      {
+        "title": "Năpasta",
+        "composer": "Sabin Drăgoi",
+        "premiereYear": 1928,
+        "type": "WORLD_PREMIERE",
+        "details": "Romanian musical drama based on a play by Ion Luca Caragiale."
+      }
+    ]
   },
   {
     "id": "slovenian-national-opera-ljubljana",
@@ -6298,28 +6013,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.si/en/",
-    "description": "The premier lyric theatre of Slovenia, built in 1892; celebrated for its rich Austro-Slavic heritage, acoustic warmth, and exquisite historic jewel-box auditorium designed by Czech architects Jan Vladimír Hráský and Anton Hruby.",
+    "description": "Built in 1892 to designs by Czech architects Jan Vladimír Hráský and Anton Hruby, the Neo-Renaissance theatre houses Slovenia's principal national opera and ballet company. Its repertory reflects both Austro-Slavic operatic traditions and Slovenian national works.",
     "inauguratedYear": 1892,
     "architect": "Jan Vladimír Hráský & Anton Hruby",
     "architecturalStyle": "Neo-Renaissance with Gilded Ionic Portico & Allegorical Statues",
     "capacity": "550 seats",
-    "historicSignificance": "The primary national lyric institution of Slovenia; home to the Slovenian operatic canon.",
+    "historicSignificance": "Primary national opera and ballet institution of Slovenia and home to the Slovenian operatic repertoire.",
     "historicPremieres": [
-            {
-                  "title": "Gorenjski slavček (The Nightingale of Gorenjska)",
-                  "composer": "Anton Foerster",
-                  "premiereYear": 1896,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Beloved national comic opera world premiere based on Gorenjska folk life."
-            },
-            {
-                  "title": "Črne maske (Black Masks)",
-                  "composer": "Marij Kogoj",
-                  "premiereYear": 1929,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Groundbreaking Slovenian expressionist opera masterpiece."
-            }
-      ]
+      {
+        "title": "Gorenjski slavček (The Nightingale of Gorenjska)",
+        "composer": "Anton Foerster",
+        "premiereYear": 1896,
+        "type": "WORLD_PREMIERE",
+        "details": "Revised three-act opera world premiere depicting folk life in Gorenjska (originally premiered as an operetta in 1872)."
+      },
+      {
+        "title": "Črne maske (Black Masks)",
+        "composer": "Marij Kogoj",
+        "premiereYear": 1929,
+        "type": "WORLD_PREMIERE",
+        "details": "Slovenian expressionist opera world premiere."
+      }
+    ]
   },
   {
     "id": "croatian-national-theatre-split",
@@ -6331,28 +6046,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 16.4382,
     "tier": 4,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "Premier lyric theatre of Dalmatia, inaugurated in 1893. Permanent home of the Split Summer Festival, which famously stages grand operas including Verdi's Aida in the ancient Roman Peristyle of Diocletian's Palace.",
+    "description": "Inaugurated in 1893, the Croatian National Theatre in Split is Dalmatia's principal lyric theatre, featuring an ochre Neo-Renaissance facade and gilded loges. It serves as the permanent home of the Split Summer Festival, which stages open-air operas such as Verdi's Aida in the Peristyle of Diocletian's Palace.",
     "inauguratedYear": 1893,
     "architect": "Emilio Vecchietti & Ante Bezić",
     "architecturalStyle": "Mediterranean Neo-Renaissance with Ochre Facade and Gilded Loges",
     "capacity": "660 seats",
-    "historicSignificance": "The cultural capital of Dalmatia; celebrated for historic open-air Roman palace opera stagings.",
-    "historicPremieres": [
-            {
-                  "title": "Povratak (The Return)",
-                  "composer": "Josip Hatze",
-                  "premiereYear": 1911,
-                  "type": "WORLD_PREMIERE",
-                  "details": "First Dalmatian verismo opera world premiere."
-            },
-            {
-                  "title": "Adel i Mara",
-                  "composer": "Josip Hatze",
-                  "premiereYear": 1932,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epic Croatian national opera premiere set in historic Split and Klis."
-            }
-      ]
+    "historicSignificance": "Principal opera theatre of Dalmatia and organizer of open-air operatic performances in Diocletian's Palace."
   },
   {
     "id": "albanian-national-opera-tirana",
@@ -6365,28 +6064,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://tkob.gov.al/?lang=en",
-    "description": "Albania’s national lyric theatre, situated on historic Skanderbeg Square in the Palace of Culture. Founded in 1953, it is the cradle of Albanian operatic culture, premiering Prenkë Jakova's Mrika and national epics.",
-    "inauguratedYear": 1953,
+    "description": "Founded in 1953, Albania's national opera and ballet theatre moved in 1966 into the Palace of Culture on Skanderbeg Square in Tirana. It serves as the country's primary venue for Albanian national opera, including the works of Prenkë Jakova.",
+    "inauguratedYear": 1966,
     "architect": "Soviet-Albanian Architectural Design",
-    "architecturalStyle": "Socialist Realist Monumentalism in the Palace of Culture on Skanderbeg Square",
+    "architecturalStyle": "Socialist Realist Architecture in the Palace of Culture on Skanderbeg Square",
     "capacity": "800 seats",
-    "historicSignificance": "The primary lyric stage of Albania; home to the Albanian national opera and ballet companies.",
+    "historicSignificance": "Principal national opera and ballet stage of Albania, central to the establishment of an Albanian operatic repertoire.",
     "historicPremieres": [
-            {
-                  "title": "Mrika",
-                  "composer": "Prenkë Jakova",
-                  "premiereYear": 1958,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first full-length opera in Albanian history."
-            },
-            {
-                  "title": "Skënderbeu",
-                  "composer": "Prenkë Jakova",
-                  "premiereYear": 1968,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epic national opera world premiere celebrating national hero Gjergj Kastrioti Skanderbeg."
-            }
-      ]
+      {
+        "title": "Mrika",
+        "composer": "Prenkë Jakova",
+        "premiereYear": 1959,
+        "type": "HISTORIC_STAGING",
+        "details": "Revised three-act version staged in Tirana at TKOB's predecessor venue prior to the 1966 Palace of Culture opening (original version premiered at the Migjeni Theatre in Shkodër in 1958)."
+      },
+      {
+        "title": "Skënderbeu",
+        "composer": "Prenkë Jakova",
+        "premiereYear": 1968,
+        "type": "WORLD_PREMIERE",
+        "details": "Albanian national opera world premiere based on the historical figure Gjergj Kastrioti Skanderbeg."
+      }
+    ]
   },
   {
     "id": "national-opera-north-macedonia",
@@ -6399,28 +6098,30 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operabalet.mk/en/",
-    "description": "Principal lyric theatre of North Macedonia, housed in a striking white modernist complex on the Vardar River. Founded in 1947, it has hosted the international May Opera Evenings festival annually since 1972.",
-    "inauguratedYear": 1947,
-    "architect": "Biro 77 (Radovan Radonjić)",
-    "architecturalStyle": "Striking White Modernist Brutalism on the Vardar River",
-    "capacity": "800 seats",
-    "historicSignificance": "Guardian of the Macedonian operatic canon; host to international May Opera Evenings.",
+    "description": "Founded in 1947, the National Opera and Ballet of North Macedonia occupies a white modernist concrete complex opened in 1979 on the Vardar River in Skopje. Since 1972 the company has presented the annual May Opera Evenings festival.",
+    "inauguratedYear": 1979,
+    "architect": "Biro 71 (Štefan Kacin, Jurij Princes, Bogdan Spindler, Marjan Uršič)",
+    "architecturalStyle": "White Modernist Brutalist Complex on the Vardar River",
+    "capacity": "811 seats",
+    "historicSignificance": "National opera company of North Macedonia and organizer of the annual May Opera Evenings festival.",
     "historicPremieres": [
-            {
-                  "title": "Goce",
-                  "composer": "Kiril Makedonski",
-                  "premiereYear": 1954,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first Macedonian national opera world premiere."
-            },
-            {
-                  "title": "Kuzman Kapidan",
-                  "composer": "Trajko Prokopiev",
-                  "premiereYear": 1954,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Beloved national opera based on Grigor Prlichev's poem."
-            }
-      ]
+      {
+        "title": "Goce",
+        "composer": "Kiril Makedonski",
+        "premiereYear": 1954,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Todor Skalovski",
+        "details": "Premiered at the former Macedonian National Theatre (predecessor venue in Skopje prior to the 1963 earthquake and the 1979 building); first Macedonian-language national opera."
+      },
+      {
+        "title": "Kuzman Kapidan",
+        "composer": "Trajko Prokopiev",
+        "premiereYear": 1981,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Tomislav Šopov",
+        "details": "World-premiered on 4 April 1981; Macedonian national opera based on the epic poem by Grigor Prlichev and dramatic works of Vasil Iljoski."
+      }
+    ]
   },
   {
     "id": "ankara-state-opera-ballet",
@@ -6433,28 +6134,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operabale.gov.tr/en",
-    "description": "The national cradle of Turkish opera founded under the direct vision of Mustafa Kemal Atatürk. Converted into an opera house by German architect Paul Bonatz, with master training directed by Carl Ebert and Paul Hindemith.",
+    "description": "Established under the cultural reforms of Mustafa Kemal Atatürk, the Ankara opera house was converted into a dedicated theatre in 1948 by German architect Paul Bonatz. Early vocal and stage training at the Ankara State Conservatory was guided by Carl Ebert and Paul Hindemith.",
     "inauguratedYear": 1948,
     "architect": "Şevki Balmumcu & Paul Bonatz",
     "architecturalStyle": "Turkish National Movement with Mid-Century Travertine Facade",
     "capacity": "700 seats",
-    "historicSignificance": "The foundational national stage of the Turkish Republic; birthplace of the Turkish grand opera repertoire.",
+    "historicSignificance": "Foundational national opera stage of the Turkish Republic, central to the creation of Turkish-language opera.",
     "historicPremieres": [
-            {
-                  "title": "Özsoy",
-                  "composer": "Ahmed Adnan Saygun",
-                  "premiereYear": 1934,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first Turkish opera in history, commissioned by Atatürk for the state visit of the Shah of Iran."
-            },
-            {
-                  "title": "Kerem",
-                  "composer": "Ahmed Adnan Saygun",
-                  "premiereYear": 1953,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Major Turkish grand opera premiere based on the epic folk romance of Kerem and Aslı."
-            }
-      ]
+      {
+        "title": "Özsoy",
+        "composer": "Ahmed Adnan Saygun",
+        "premiereYear": 1934,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Ankara Halkevi (People's House), predecessor venue prior to the 1948 opening of the Büyük Tiyatro; first opera of the Turkish Republic, commissioned by Mustafa Kemal Atatürk for the state visit of Reza Shah Pahlavi of Iran."
+      },
+      {
+        "title": "Kerem",
+        "composer": "Ahmed Adnan Saygun",
+        "premiereYear": 1953,
+        "type": "WORLD_PREMIERE",
+        "details": "Turkish opera premiere based on the folk romance of Kerem and Aslı."
+      }
+    ]
   },
   {
     "id": "sureyya-opera-house-istanbul",
@@ -6467,21 +6168,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://sureyyaoperasi.kadikoy.bel.tr/en/",
-    "description": "The premier historic opera house on the Asian side of Istanbul in the Kadıköy district. Built in 1927 by Süreyya İlmen and modeled after Paris's Palais Garnier, it was restored in 2007 as a dedicated lyric theatre for Istanbul State Opera.",
+    "description": "Opened in 1927 in Istanbul's Kadıköy district on the Asian shore of the Bosphorus, the Süreyya Opera House was commissioned by Süreyya İlmen with Art Deco and Neoclassical foyers modeled after the Palais Garnier. Restored in 2007, it serves as a dedicated lyric theatre for the Istanbul State Opera and Ballet.",
     "inauguratedYear": 1927,
     "architect": "Kegham Kavafian",
     "architecturalStyle": "Art Deco & Neoclassical with Parisian Palais Garnier Foyers and Frescoes",
     "capacity": "570 seats",
-    "historicSignificance": "Historic cultural gem of Kadıköy on the Bosphorus Asian shore; premier chamber opera venue of Istanbul.",
-    "historicPremieres": [
-            {
-                  "title": "Lüküs Hayat (Luxurious Life)",
-                  "composer": "Cemal Reşit Rey",
-                  "premiereYear": 1933,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Legendary Turkish operetta world premiere celebrating the transformation of Istanbul society."
-            }
-      ]
+    "historicSignificance": "Historic 1927 theatre in Kadıköy, restored in 2007 as Istanbul's chamber opera venue on the Asian side."
   },
   {
     "id": "izmir-state-opera-ballet",
@@ -6494,21 +6186,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.operabale.gov.tr/en",
-    "description": "Located in the historic Elhamra Theatre on the Aegean coast; designed by architect Tahsin Sermet in the First National Architectural Movement style with exquisite Ottoman ceramic tiles and pointed arches.",
+    "description": "Housed in the 1926 Elhamra Theatre in İzmir on the Aegean coast, the building was designed by architect Tahsin Sermet in Turkey's First National Architectural Movement style with Ottoman ceramic tiles and pointed arches. It has operated as the home stage of İzmir State Opera and Ballet since 1982.",
     "inauguratedYear": 1926,
     "architect": "Tahsin Sermet",
     "architecturalStyle": "First National Architectural Movement with Ottoman Ceramic Tiles & Pointed Arches",
     "capacity": "840 seats",
-    "historicSignificance": "The primary lyric opera house of the Turkish Aegean coast, active since 1982.",
-    "historicPremieres": [
-            {
-                  "title": "Yusuf ile Züleyha",
-                  "composer": "Okan Demiriş",
-                  "premiereYear": 1990,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Turkish lyric opera world premiere based on traditional poetic legends."
-            }
-      ]
+    "historicSignificance": "Primary lyric opera venue on Turkey's Aegean coast since the company's founding in 1982."
   },
   {
     "id": "israeli-opera-tel-aviv",
@@ -6521,28 +6204,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.israel-opera.co.il/eng/",
-    "description": "The principal opera company of Israel, situated in the Tel Aviv Performing Arts Center. Succeeded the historic Israel National Opera (where Plácido Domingo began his career from 1962 to 1965) and inaugurated its state-of-the-art opera house in 1994.",
-    "inauguratedYear": 1985,
+    "description": "Established in 1985 as the successor to the earlier Israel National Opera—where Plácido Domingo sang from 1962 to 1965—the Israeli Opera serves as Israel's principal opera company and inaugurated its permanent auditorium at the Tel Aviv Performing Arts Center in October 1994.",
+    "inauguratedYear": 1994,
     "architect": "Yaakov Rechter",
-    "architecturalStyle": "Modernist Mediterranean Lyric Hall with Warm Beech Acoustic Shell",
+    "architecturalStyle": "Modernist Mediterranean Lyric Hall with Beech Acoustic Shell",
     "capacity": "1,652 seats",
-    "historicSignificance": "National opera house of Israel, hosting leading international vocalists and pioneering Hebrew-language opera premieres.",
+    "historicSignificance": "National opera company of Israel, presenting international repertoire alongside Hebrew-language opera premieres.",
     "historicPremieres": [
-            {
-                  "title": "Josef",
-                  "composer": "Josef Tal",
-                  "premiereYear": 1995,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Major Israeli contemporary opera world premiere conducted by Gary Bertini."
-            },
-            {
-                  "title": "The Lady and the Peddler",
-                  "composer": "Haim Permont",
-                  "premiereYear": 1995,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Chamber opera world premiere based on S.Y. Agnon’s parable."
-            }
-      ]
+      {
+        "title": "Josef",
+        "composer": "Josef Tal",
+        "premiereYear": 1995,
+        "type": "WORLD_PREMIERE",
+        "details": "Israeli contemporary opera world premiere conducted by Gary Bertini."
+      },
+      {
+        "title": "The Lady and the Peddler",
+        "composer": "Haim Permont",
+        "premiereYear": 2015,
+        "type": "WORLD_PREMIERE",
+        "details": "Chamber opera world premiere based on S.Y. Agnon's story, conducted by Eithan Schmeisser."
+      }
+    ]
   },
   {
     "id": "damascus-opera-house",
@@ -6555,28 +6238,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operabase.com/companies/syria/damascus-opera-house-1002334/en",
-    "description": "The national opera house of Syria and the premier multi-hall performing arts complex in the Levant, situated on Umayyad Square. Inaugurated in 2004, it houses an 1,335-seat main opera auditorium with acoustic wood and brass ornamentation.",
+    "description": "Opened in 2004 on Umayyad Square in Damascus, the complex houses a 1,335-seat main opera auditorium finished with wood and brass acoustic paneling. It serves as Syria's national opera house and multi-hall performing arts center.",
     "inauguratedYear": 2004,
     "architect": "Collaborative Syrian-British architectural group",
     "architecturalStyle": "Modernist Middle Eastern Lyric Complex on Umayyad Square",
     "capacity": "1,335 seats",
-    "historicSignificance": "The primary lyric opera house of Syria and the Levant, home to the Syrian National Symphony Orchestra.",
-    "historicPremieres": [
-            {
-                  "title": "Ibn Sina (Avicenna)",
-                  "composer": "Nouri Iskandar",
-                  "premiereYear": 2004,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural Syrian national grand opera world premiere."
-            },
-            {
-                  "title": "Gilgamesh",
-                  "composer": "Zaid Jabri",
-                  "premiereYear": 2008,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Operatic world premiere based on the Ancient Mesopotamian epic."
-            }
-      ]
+    "historicSignificance": "Principal opera house of Syria and home venue of the Syrian National Symphony Orchestra."
   },
   {
     "id": "al-bustan-festival-beirut",
@@ -6589,21 +6256,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "websiteUrl": "https://albustanfestival.com/?lang=en",
-    "description": "Lebanon's premier annual winter festival dedicated to opera, sacred music, and orchestral masterpieces, founded in 1994. Staged in the Emile Bustani Auditorium overlooking the Mediterranean from the hills of Mount Lebanon.",
+    "description": "Founded in 1994, Lebanon's annual winter festival presents opera, liturgical music, and orchestral works. Performances are held in the Emile Bustani Auditorium in Beit Mery, overlooking the Mediterranean from Mount Lebanon.",
     "inauguratedYear": 1994,
-    "architect": "Pierre Neema",
     "architecturalStyle": "Terraced Mountain Auditorium with Panoramic Mediterranean Vistas",
     "capacity": "450 seats",
-    "historicSignificance": "Celebrated international winter festival bringing world-class opera conductors, orchestras, and vocalists to Lebanon.",
-    "historicPremieres": [
-            {
-                  "title": "Inaugural Festival Opera Series (Mozart Stagings)",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1994,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Historic winter festival inaugural opera productions introducing regular international classical seasons to Lebanon."
-            }
-      ]
+    "historicSignificance": "International winter classical music festival bringing visiting orchestras, conductors, and opera productions to Lebanon."
   },
   {
     "id": "astana-opera-kazakhstan",
@@ -6616,28 +6273,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://astanaopera.kz/en",
-    "description": "Opened in 2013 on the left bank of the Ishim River, Astana Opera is one of the largest and most architecturally lavish neoclassical opera houses built in the 21st century. Designed by Manfredi Nicoletti, it features an imposing 1,250-seat Italian horseshoe auditorium with state-of-the-art acoustics.",
+    "description": "Opened in 2013 on the left bank of the Ishim River and designed by Manfredi Nicoletti. Features a 1,250-seat Italian horseshoe auditorium serving Kazakhstan's national opera and ballet company.",
     "inauguratedYear": 2013,
     "architect": "Manfredi Nicoletti",
-    "architecturalStyle": "Monumental Neoclassical Greco-Roman Portico with Kazakh National Ornamentation",
+    "architecturalStyle": "Neoclassical Greco-Roman Portico with Kazakh National Ornamentation",
     "capacity": "1,250 seats",
-    "historicSignificance": "The flagship national opera house of Central Asia, established as a modern cultural crossroads between European grand opera traditions and nomadic musical heritage.",
+    "historicSignificance": "National opera house of Kazakhstan, pairing European repertory staging with Kazakh classical vocal works.",
     "historicPremieres": [
-            {
-                  "title": "Birzhan and Sara",
-                  "composer": "Mukan Tulebayev",
-                  "premiereYear": 2013,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural national grand opera production celebrating Kazakh classical vocal repertoire."
-            },
-            {
-                  "title": "Qalqaman and Mamyr",
-                  "composer": "Balnur Kydyrbek",
-                  "premiereYear": 2019,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epic modern Kazakh opera world premiere based on Shakarim Qudaiberdiuly's poem."
-            }
-      ]
+      {
+        "title": "Birzhan and Sara",
+        "composer": "Mukan Tulebayev",
+        "premiereYear": 2013,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural national opera production opening the new Astana Opera house (originally premiered in Almaty in 1946)."
+      },
+      {
+        "title": "Qalqaman and Mamyr",
+        "composer": "Balnur Kydyrbek",
+        "premiereYear": 2022,
+        "type": "WORLD_PREMIERE",
+        "details": "Modern Kazakh opera-ballet adapted from Shakarim Qudaiberdiuly's narrative poem, premiered at Astana Opera in December 2022."
+      }
+    ]
   },
   {
     "id": "abay-opera-almaty",
@@ -6650,28 +6307,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://abaykazntob.kz/en/home-page/",
-    "description": "Founded in 1934 in the historical capital of Almaty, this celebrated theatre was inaugurated in 1941 in a distinctive blend of Italian Neoclassicism and traditional Kazakh national ornamental motifs. Named after legendary poet and philosopher Abay Qunanbayuly.",
+    "description": "Founded in 1934 in Almaty and moved into its permanent building in 1941, the theatre combines Italian Neoclassical proportions with Kazakh ornamental motifs. It is named after the Kazakh poet and philosopher Abay Qunanbayuly.",
     "inauguratedYear": 1941,
     "architect": "Nikolai Kruglov, Nikolai Prostakov & Toleu Basenov",
-    "architecturalStyle": "Soviet Neoclassical infused with Traditional Kazakh Folk Ornament",
+    "architecturalStyle": "Soviet Neoclassical with Traditional Kazakh Folk Ornament",
     "capacity": "793 seats",
-    "historicSignificance": "The historic cradle of Kazakh professional opera and ballet; birthplace of the national operatic repertoire.",
+    "historicSignificance": "Foundational institution for Kazakh professional opera and ballet and home to the national operatic repertoire.",
     "historicPremieres": [
-            {
-                  "title": "Kyz Zhibek",
-                  "composer": "Yevgeny Brusilovsky",
-                  "premiereYear": 1934,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The very first Kazakh national opera in history, setting traditional folk tunes in operatic form."
-            },
-            {
-                  "title": "Abai",
-                  "composer": "Akhmet Zhubanov & Latif Khamidi",
-                  "premiereYear": 1944,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational masterpiece of Kazakh national opera, celebrating the life of Abay Qunanbayuly."
-            }
-      ]
+      {
+        "title": "Kyz Zhibek",
+        "composer": "Yevgeny Brusilovsky",
+        "premiereYear": 1934,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Kazakh State Musical Theatre in Almaty prior to the 1941 opening of its permanent building; first Kazakh national opera, incorporating traditional Kazakh folk melodies into Western operatic form."
+      },
+      {
+        "title": "Abai",
+        "composer": "Akhmet Zhubanov & Latif Khamidi",
+        "premiereYear": 1944,
+        "type": "WORLD_PREMIERE",
+        "details": "Kazakh national opera depicting the life of poet Abay Qunanbayuly."
+      }
+    ]
   },
   {
     "id": "navoi-theater-tashkent",
@@ -6683,28 +6340,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 69.2736,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "Designed by celebrated architect Alexey Shchusev and inaugurated in 1947, the Navoi Theater is an architectural marvel featuring six opulent thematic foyers carved by master craftsmen representing Samarkand, Bukhara, Khiva, Termez, Fergana, and Tashkent.",
+    "description": "Designed by architect Alexey Shchusev and inaugurated in 1947, the Navoi Theater features six thematic foyers with carved gypsum plasterwork representing Samarkand, Bukhara, Khiva, Termez, Fergana, and Tashkent. It serves as Uzbekistan's national opera and ballet theatre.",
     "inauguratedYear": 1947,
     "architect": "Alexey Shchusev",
-    "architecturalStyle": "Soviet Orientalist Neoclassicism with Intricate Ganch Carving and Uzbek Calligraphy",
+    "architecturalStyle": "Soviet Orientalist Neoclassicism with Ganch Carving and Uzbek Calligraphy",
     "capacity": "1,440 seats",
-    "historicSignificance": "The primary national opera house of Uzbekistan and historic lyric flagship of Soviet Central Asia.",
+    "historicSignificance": "Principal national opera house of Uzbekistan and major Soviet-era Central Asian lyric theatre.",
     "historicPremieres": [
-            {
-                  "title": "Gulsara",
-                  "composer": "Reinhold Glière & Talibjon Sadykov",
-                  "premiereYear": 1949,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational Uzbek musical drama transformed into full grand opera."
-            },
-            {
-                  "title": "Maysara's Pranks (Maysaraning ishi)",
-                  "composer": "Suleiman Yudakov",
-                  "premiereYear": 1959,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first Uzbek comic opera world premiere, beloved across Central Asia."
-            }
-      ]
+      {
+        "title": "Gulsara",
+        "composer": "Reinhold Glière & Talibjon Sadykov",
+        "premiereYear": 1949,
+        "type": "WORLD_PREMIERE",
+        "details": "Uzbek musical drama adapted into a full-length opera."
+      },
+      {
+        "title": "Maysara's Pranks (Maysaraning ishi)",
+        "composer": "Suleiman Yudakov",
+        "premiereYear": 1959,
+        "type": "WORLD_PREMIERE",
+        "details": "First Uzbek comic opera world premiere."
+      }
+    ]
   },
   {
     "id": "kyrgyz-national-opera-bishkek",
@@ -6717,28 +6374,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://ticket.kg/en",
-    "description": "Founded in 1937 and moving into its grand Greek-Revival peristyle palace in 1955, this celebrated theatre is named after composer Abdylas Maldybaev. It sits facing Oak Park in downtown Bishkek and serves as the cultural fountainhead of Kyrgyz national lyric art.",
+    "description": "Founded in 1937 and housed since 1955 in a Neoclassical peristyle building facing Oak Park in central Bishkek, the theatre is named after composer Abdylas Maldybaev. It serves as Kyrgyzstan's principal institution for national opera and ballet.",
     "inauguratedYear": 1955,
-    "architect": "Pavel Ivanov & Nikolai Laburenko",
+    "architect": "Pavel Ivanov & A. I. Laburenko",
     "architecturalStyle": "Soviet Neoclassical Peristyle with Kyrgyz Geometric and Floral Friezes",
-    "capacity": "1,000 seats",
-    "historicSignificance": "The premier lyric stage of Kyrgyzstan; home to the pioneering fusion of Central Asian epic recitation (Manaschi) and symphonic opera.",
+    "capacity": "approx. 1,000 seats",
+    "historicSignificance": "Primary opera stage of Kyrgyzstan, notable for adapting Central Asian oral epic recitation to symphonic opera.",
     "historicPremieres": [
-            {
-                  "title": "Aichurek",
-                  "composer": "Abdylas Maldybaev, Vasily Vlasov & Vladimir Fere",
-                  "premiereYear": 1939,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The foundational first Kyrgyz national opera in history, derived from the Epic of Manas."
-            },
-            {
-                  "title": "Manas",
-                  "composer": "Abdylas Maldybaev & Vladimir Fere",
-                  "premiereYear": 1946,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Monumental Kyrgyz national epic grand opera celebrating the heroic protector of the Kyrgyz nation."
-            }
-      ]
+      {
+        "title": "Aichurek",
+        "composer": "Abdylas Maldybaev, Vladimir Vlasov & Vladimir Fere",
+        "premiereYear": 1939,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Kyrgyz State Musical Drama Theatre in Frunze (predecessor venue prior to the 1955 building); first Kyrgyz national opera, derived from the Epic of Manas."
+      },
+      {
+        "title": "Manas",
+        "composer": "Abdylas Maldybaev, Vladimir Vlasov & Vladimir Fere",
+        "premiereYear": 1946,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the company's predecessor venue in Frunze prior to the 1955 building; Kyrgyz national opera based on the Epic of Manas."
+      }
+    ]
   },
   {
     "id": "ayni-opera-theatre-dushanbe",
@@ -6751,28 +6408,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "http://operabalet.tj",
-    "description": "Constructed in 1942 on Rudaki Avenue, this stately neoclassical theatre incorporates elegant Persian column capitals and exquisite handcrafted ganch plaster reliefs, serving as Tajikistan's temple of opera, ballet, and symphonic music.",
+    "description": "Completed in 1942 on Rudaki Avenue in Dushanbe, the Neoclassical building incorporates Persian column capitals and hand-carved gypsum plasterwork. It serves as Tajikistan's national theatre for opera, ballet, and symphonic music.",
     "inauguratedYear": 1942,
-    "architect": "Dmitry Bilibin & V. Golitsyn",
-    "architecturalStyle": "Soviet Neoclassical with Persian Column Capitals and Intricate Ganch Carvings",
+    "architect": "Dmitry Bilibin & V. Golli (Golitsyn)",
+    "architecturalStyle": "Soviet Neoclassical with Persian Column Capitals and Ganch Carvings",
     "capacity": "800 seats",
-    "historicSignificance": "The primary lyric stage of Tajikistan, preserving Tajik classical musical drama and Persian poetic opera.",
+    "historicSignificance": "Principal opera stage of Tajikistan, dedicated to Tajik musical drama and Persian-language poetic opera.",
     "historicPremieres": [
-            {
-                  "title": "The Vose Uprising",
-                  "composer": "Sergei Balasanyan",
-                  "premiereYear": 1939,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The very first Tajik national opera in history, depicting the heroic peasant revolt of 1885."
-            },
-            {
-                  "title": "Kova the Blacksmith (Kova Ohangar)",
-                  "composer": "Sergei Balasanyan & Bobokalonov",
-                  "premiereYear": 1941,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epic Tajik national opera world premiere based on Ferdowsi's legendary Persian Shahnameh."
-            }
-      ]
+      {
+        "title": "The Vose Uprising",
+        "composer": "Sergei Balasanyan",
+        "premiereYear": 1939,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Tajik Musical Theatre in Stalinabad (Dushanbe) prior to the 1942 opening of the permanent opera house; first Tajik national opera, depicting the late 19th-century peasant revolt."
+      },
+      {
+        "title": "Kova the Blacksmith (Kova Ohangar)",
+        "composer": "Sergei Balasanyan & Sharif Bobokalonov",
+        "premiereYear": 1941,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered by the Tajik opera company in Stalinabad (Dushanbe) prior to the 1942 opening of the permanent building; Tajik national opera based on Ferdowsi's Shahnameh."
+      }
+    ]
   },
   {
     "id": "azerbaijan-state-opera-baku",
@@ -6785,28 +6442,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://iticket.az/en/venues/azerbaijan-state-academic-opera-and-ballet-theatre",
-    "description": "Built in 1910 by architect Nikolai Bayev for the oil baron Mailov brothers, this Art Nouveau masterpiece is famous in world musical history as the cradle where composer Uzeyir Hajibeyov staged Leyli and Majnun—the very first opera in the entire Islamic world.",
+    "description": "Built in 1910–1911 by architect Nikolai Bayev for the Mailov brothers, this Art Nouveau and Renaissance Revival theatre houses the Azerbaijan State Academic Opera and Ballet company. Its repertory features the foundational Azerbaijani works of Uzeyir Hajibeyov, whose 1908 Leyli and Majnun inaugurated mugham-opera.",
     "inauguratedYear": 1911,
     "architect": "Nikolai Bayev",
     "architecturalStyle": "Art Nouveau & Renaissance Revival with Gilded Proscenium and Imperial Boxes",
-    "capacity": "1,010 seats",
-    "historicSignificance": "Historic cradle of opera in the Muslim world, where Azerbaijani traditional mugham music merged with Western classical opera form.",
+    "capacity": "600 seats",
+    "historicSignificance": "Principal opera house of Azerbaijan, closely associated with Uzeyir Hajibeyov's synthesis of Azerbaijani mugham and Western operatic form.",
     "historicPremieres": [
-            {
-                  "title": "Leyli and Majnun",
-                  "composer": "Uzeyir Hajibeyov",
-                  "premiereYear": 1908,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The first opera produced in the Islamic and Eastern worlds, pioneering mugham-opera."
-            },
-            {
-                  "title": "Koroghlu (The Blind Man's Son)",
-                  "composer": "Uzeyir Hajibeyov",
-                  "premiereYear": 1937,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Azerbaijan's greatest national heroic grand opera, awarded the USSR State Prize."
-            }
-      ]
+      {
+        "title": "Leyli and Majnun",
+        "composer": "Uzeyir Hajibeyov",
+        "premiereYear": 1908,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the Taghiyev Theatre in Baku prior to the 1911 opening of the Mailov Theatre; first opera composed in the Muslim world, combining Azerbaijani mugham singing with Western operatic form."
+      },
+      {
+        "title": "Koroghlu (The Blind Man's Son)",
+        "composer": "Uzeyir Hajibeyov",
+        "premiereYear": 1937,
+        "type": "WORLD_PREMIERE",
+        "details": "Azerbaijani national opera by Uzeyir Hajibeyov, awarded the USSR State Prize."
+      }
+    ]
   },
   {
     "id": "yerevan-opera-theatre-armenia",
@@ -6819,28 +6476,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera.am/en",
-    "description": "Designed by master Armenian architect Alexander Tamanian, this monumental circular dual-auditorium complex constructed from native volcanic tufa stone anchors Freedom Square in central Yerevan. Inaugurated in 1933, it houses the Aram Khachaturian Concert Hall and Alexander Spendiaryan Opera Theatre.",
+    "description": "Designed by Armenian architect Alexander Tamanian and inaugurated in 1933, this circular dual-auditorium complex built from native volcanic tufa anchors Freedom Square in central Yerevan. It houses both the Aram Khachaturian Concert Hall and the Alexander Spendiaryan Opera Theatre.",
     "inauguratedYear": 1933,
     "architect": "Alexander Tamanian",
-    "architecturalStyle": "Monumental Neoclassical Armenian Revival in Volcanic Tufa Stone",
+    "architecturalStyle": "Neoclassical Armenian Revival in Volcanic Tufa Stone",
     "capacity": "1,260 seats",
-    "historicSignificance": "The primary lyric stage of Armenia; permanent home to the masterworks of Komitas, Spendiaryan, and Tigranian.",
+    "historicSignificance": "Principal opera house of Armenia and permanent home for the works of Komitas, Alexander Spendiaryan, and Armen Tigranian.",
     "historicPremieres": [
-            {
-                  "title": "Almast",
-                  "composer": "Alexander Spendiaryan",
-                  "premiereYear": 1933,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural operatic production opening the Armenian state opera house."
-            },
-            {
-                  "title": "Anoush",
-                  "composer": "Armen Tigranian",
-                  "premiereYear": 1935,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic official stage premiere of Armenia's supreme national opera based on Hovhannes Tumanyan's tragedy."
-            }
-      ]
+      {
+        "title": "Almast",
+        "composer": "Alexander Spendiaryan",
+        "premiereYear": 1933,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural opera production opening the Armenian state opera house on 20 January 1933 (following its 1930 world premiere in Moscow)."
+      },
+      {
+        "title": "Anoush",
+        "composer": "Armen Tigranian",
+        "premiereYear": 1935,
+        "type": "HISTORIC_STAGING",
+        "details": "First professional staging in a revised orchestrated version at the Yerevan Opera Theatre (original premiere in Alexandropol/Gyumri in 1912)."
+      }
+    ]
   },
   {
     "id": "tbilisi-opera-theatre-georgia",
@@ -6853,28 +6510,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.opera.ge/eng/home",
-    "description": "Founded in 1851 on Rustaveli Avenue, this breathtaking Moorish Revival palace designed by Victor Schröter was acclaimed by Alexandre Dumas as one of the most magnificent opera halls in the Russian Empire. Home to Zakaria Paliashvili’s timeless Georgian masterworks.",
+    "description": "Established in 1851, the Tbilisi Opera company occupies an 1896 Moorish Revival theatre on Rustaveli Avenue designed by Victor Schröter. It serves as Georgia's principal opera house and permanent home for the national operas of Zakaria Paliashvili.",
     "inauguratedYear": 1896,
     "architect": "Victor Schröter",
-    "architecturalStyle": "Exquisite Moorish Revival with Horseshoe Arches, Stucco Arabesques & Crystal Chandeliers",
+    "architecturalStyle": "Moorish Revival with Horseshoe Arches, Stucco Arabesques, and Crystal Chandeliers",
     "capacity": "1,065 seats",
-    "historicSignificance": "Historic jewel of the Caucasus; celebrated for its unique Moorish architecture and foundational Georgian national opera repertoire.",
+    "historicSignificance": "Principal opera theatre of Georgia and the Caucasus, noted for its Moorish Revival architecture and Georgian national repertory.",
     "historicPremieres": [
-            {
-                  "title": "Abesalom and Eteri",
-                  "composer": "Zakaria Paliashvili",
-                  "premiereYear": 1919,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational masterpiece of Georgian national opera, whose overture serves as the national anthem of Georgia."
-            },
-            {
-                  "title": "Daisi (Twilight)",
-                  "composer": "Zakaria Paliashvili",
-                  "premiereYear": 1923,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Beloved Georgian lyric-drama world premiere blending Italian bel canto with polyphonic Georgian folk song."
-            }
-      ]
+      {
+        "title": "Abesalom and Eteri",
+        "composer": "Zakaria Paliashvili",
+        "premiereYear": 1919,
+        "type": "WORLD_PREMIERE",
+        "details": "Foundational Georgian national opera whose overture motifs were incorporated into Georgia's national anthem."
+      },
+      {
+        "title": "Daisi (Twilight)",
+        "composer": "Zakaria Paliashvili",
+        "premiereYear": 1923,
+        "type": "WORLD_PREMIERE",
+        "details": "Georgian lyric drama blending Italian bel canto vocal writing with Georgian polyphonic folk traditions."
+      }
+    ]
   },
   {
     "id": "bolshoi-theatre-belarus",
@@ -6887,28 +6544,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://bolshoibelarus.by/eng/",
-    "description": "Rising majestically over Paris Commune Square on Trinity Hill, the Bolshoi Theatre of Belarus was designed by prominent Soviet constructivist architect Iosif Langbard and inaugurated in 1939. It is the cultural apex of Belarus and one of Eastern Europe's most prolific opera stages.",
+    "description": "Designed by Soviet constructivist architect Iosif Langbard and inaugurated in 1939 on Trinity Hill in Minsk. Serves as the national opera and ballet theatre of Belarus.",
     "inauguratedYear": 1939,
     "architect": "Iosif Langbard",
-    "architecturalStyle": "Soviet Monumental Constructivism with Classical Peristyle and Marble Foyers",
+    "architecturalStyle": "Soviet Constructivism with Classical Peristyle and Marble Foyers",
     "capacity": "1,200 seats",
-    "historicSignificance": "The supreme national opera house of Belarus, recognized with the Grand State Prize and renowned for its grand lyric acoustics.",
+    "historicSignificance": "Principal national opera house of Belarus since 1939.",
     "historicPremieres": [
-            {
-                  "title": "Mikhas Padholny",
-                  "composer": "Yevgeny Tikotsky",
-                  "premiereYear": 1939,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic inaugural Belarusian national opera opening the newly completed Bolshoi theatre in Minsk."
-            },
-            {
-                  "title": "Kastus Kalinouski",
-                  "composer": "Dzmitry Lukas",
-                  "premiereYear": 1947,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epic Belarusian historical grand opera commemorating the leader of the 1863 national liberation uprising."
-            }
-      ]
+      {
+        "title": "Mikhas Padhorny",
+        "composer": "Yevgeny Tikotsky",
+        "premiereYear": 1939,
+        "type": "WORLD_PREMIERE",
+        "details": "Belarusian national opera staged to inaugurate the newly completed Minsk theatre."
+      },
+      {
+        "title": "Kastus Kalinouski",
+        "composer": "Dzmitry Lukas",
+        "premiereYear": 1947,
+        "type": "WORLD_PREMIERE",
+        "details": "Historical opera portraying the leader of the 1863 uprising."
+      }
+    ]
   },
   {
     "id": "gran-teatro-de-la-habana",
@@ -6921,28 +6578,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operabase.com/companies/cuba/gran-teatro-de-la-habana-alicia-alonso-1002325/en",
-    "description": "Originally inaugurated in 1838 as the legendary Teatro Tacón and reconstructed in 1914 by Belgian architect Paul Belau, this monumental Neo-Baroque palace facing the Capitolio in Havana is one of the historic operatic shrines of the Americas, having hosted Enrico Caruso, Adelina Patti, and Luisa Tetrazzini.",
+    "description": "Originally inaugurated in 1838 as the Teatro Tacón and reconstructed in 1914 by Belgian architect Paul Belau facing the Capitolio in Havana. Hosted touring international singers in the 19th and early 20th centuries, including Adelina Patti, Enrico Caruso, and Luisa Tetrazzini.",
     "inauguratedYear": 1838,
-    "architect": "Antonio Carrer (1838) / Paul Belau (1914)",
-    "architecturalStyle": "Monumental Spanish Neo-Baroque with Carrara Marble Sculptures by Giuseppe Moretti",
+    "architect": "Antonio Mayo (1838) / Paul Belau (1914)",
+    "architecturalStyle": "Spanish Neo-Baroque with Carrara Marble Sculptures by Giuseppe Moretti",
     "capacity": "1,500 seats",
-    "historicSignificance": "One of the greatest historical opera houses of the New World, renowned for superior acoustic resonance rivaling European imperial theatres.",
+    "historicSignificance": "Major 19th- and early 20th-century opera theatre in the Caribbean and the Americas.",
     "historicPremieres": [
-            {
-                  "title": "La Esclava (The Slave)",
-                  "composer": "José Mauri Esteve",
-                  "premiereYear": 1921,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark Cuban grand opera world premiere set during the Cuban independence struggle."
-            },
-            {
-                  "title": "El Caminante",
-                  "composer": "Eduardo Sánchez de Fuentes",
-                  "premiereYear": 1921,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Cuban lyric opera premiere starring soprano Maria Barrientos."
-            }
-      ]
+      {
+        "title": "La Esclava (The Slave)",
+        "composer": "José Mauri Esteve",
+        "premiereYear": 1921,
+        "type": "WORLD_PREMIERE",
+        "details": "Cuban opera set during the 19th-century Cuban independence struggle."
+      },
+      {
+        "title": "El Caminante",
+        "composer": "Eduardo Sánchez de Fuentes",
+        "premiereYear": 1921,
+        "type": "WORLD_PREMIERE",
+        "details": "One-act Cuban lyric opera premiered on 7 June 1921, featuring soprano Ofelia Nieto and tenor Tito Schipa."
+      }
+    ]
   },
   {
     "id": "teatro-tapia-san-juan",
@@ -6955,28 +6612,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://sanjuan.pr",
-    "description": "Inaugurated in 1824 and overlooking Plaza Colón in Old San Juan, Teatro Tapia is the oldest continuously operating municipal theater in Puerto Rico and one of the oldest theatres in the Western Hemisphere. Designed in traditional Italian horseshoe form with three tiers of wooden balconies.",
-    "inauguratedYear": 1824,
-    "architect": "Spanish Colonial Military Engineers",
+    "description": "Begun in 1824 and inaugurated in 1832 overlooking Plaza Colón in Old San Juan, Teatro Tapia is the oldest continuously operating municipal theatre in Puerto Rico. It is built on a traditional Italian horseshoe plan with three tiers of wooden balconies.",
+    "inauguratedYear": 1832,
+    "architect": "José Navarro y Herrero",
     "architecturalStyle": "Spanish Colonial Neoclassical with Italian Horseshoe Lyric Auditorium",
-    "capacity": "598 seats",
-    "historicSignificance": "The cradle of classical performing arts in Puerto Rico, hosting 19th-century Italian bel canto troupes and landmark Puerto Rican zarzuelas and operas.",
-    "historicPremieres": [
-            {
-                  "title": "El Cuarteto de la Muerte",
-                  "composer": "Alejandro Tapia y Rivera",
-                  "premiereYear": 1856,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Foundational Puerto Rican musical drama premiere by the father of Puerto Rican national literature."
-            },
-            {
-                  "title": "La Bruja (The Witch)",
-                  "composer": "Felipe Gutiérrez y Espinosa",
-                  "premiereYear": 1871,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Puerto Rican lyric premiere by San Juan Cathedral's celebrated maestro de capilla."
-            }
-      ]
+    "capacity": "approx. 647–700 seats",
+    "historicSignificance": "Early center for classical music theatre in Puerto Rico, hosting 19th-century Italian touring opera companies alongside Puerto Rican zarzuelas and dramatic works."
   },
   {
     "id": "teatro-nacional-eduardo-brito",
@@ -6989,28 +6630,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://teatronacional.gob.do/",
-    "description": "Opened in 1973 in the Plaza de la Cultura in Santo Domingo, the Teatro Nacional Eduardo Brito is the leading lyric and symphonic stage in the Caribbean, boasting the 1,589-seat Sala Principal Carlos Piantini. Named in honor of the legendary Dominican operatic baritone Eduardo Brito.",
+    "description": "Opened in 1973 in the Plaza de la Cultura in Santo Domingo, the theatre houses the 1,589-seat Sala Principal Carlos Piantini. It is named in honor of Dominican operatic baritone Eduardo Brito and serves as the country's primary opera and symphonic venue.",
     "inauguratedYear": 1973,
     "architect": "Teófilo Carbonell",
-    "architecturalStyle": "Civic Modernist Travertine Monument with State-of-the-Art Proscenium Stage",
+    "architecturalStyle": "Civic Modernist Travertine Theatre with Proscenium Stage",
     "capacity": "1,589 seats",
-    "historicSignificance": "The premier opera and classical stage of the Dominican Republic, home to the National Symphony Orchestra and biennial opera seasons.",
-    "historicPremieres": [
-            {
-                  "title": "Inés",
-                  "composer": "Manuel Marino Miniño",
-                  "premiereYear": 1975,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Early Dominican lyric drama premiere staged in the inaugural seasons of the national theatre."
-            },
-            {
-                  "title": "1791",
-                  "composer": "Bienvenido Bustamante",
-                  "premiereYear": 1992,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark Dominican national grand opera premiere commemorating the 500th anniversary of the encounter of cultures."
-            }
-      ]
+    "historicSignificance": "Principal opera and concert hall of the Dominican Republic, housing the National Symphony Orchestra and biennial opera seasons."
   },
   {
     "id": "queens-hall-trinidad",
@@ -7023,28 +6648,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://queenshalltt.com/",
-    "description": "Opened in 1959 on St. Ann's Road in Port of Spain, Queen's Hall is the historic cultural nucleus of Trinidad and Tobago. Its celebrated parabolic vault structure designed by architect Colin Laird created exceptional natural acoustics, hosting international classical singers and pioneering Caribbean operatic stagings.",
+    "description": "Opened in 1959 on St. Ann's Road in Port of Spain, Queen's Hall was designed by architect Colin Laird with a parabolic vault roof engineered for natural acoustics. It serves as a central performing arts hall in Trinidad and Tobago for classical vocalists and Caribbean music theatre.",
     "inauguratedYear": 1959,
     "architect": "Colin Laird",
     "architecturalStyle": "Tropical Modernist Parabolic Vault with Open Acoustic Promenade",
     "capacity": "750 seats",
-    "historicSignificance": "The premier lyric stage of the English-speaking Southern Caribbean; home to landmark productions by the Marionettes Chorale and Caribbean steelband-infused operas.",
-    "historicPremieres": [
-            {
-                  "title": "Spirit of the Nation",
-                  "composer": "Pat Castagne & Olive Walke",
-                  "premiereYear": 1962,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural gala independence musical drama celebrating the independence of Trinidad & Tobago."
-            },
-            {
-                  "title": "Mass of the Diaspora",
-                  "composer": "Desmond Waithe & Gretta Taylor",
-                  "premiereYear": 1999,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed Caribbean choral-operatic world premiere fusing orchestral steelpan polyphony with classical liturgical voice."
-            }
-      ]
+    "historicSignificance": "Principal concert and opera auditorium of the English-speaking Southern Caribbean, hosting productions by the Marionettes Chorale and steelpan-accompanied operatic works."
   },
   {
     "id": "teatro-nacional-costa-rica",
@@ -7057,28 +6666,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.teatronacional.go.cr/",
-    "description": "Inaugurated in 1897 and financed by a voluntary tax on coffee exports, the Teatro Nacional de Costa Rica is the jewel of Central American architecture. Modeled on the Palais Garnier in Paris, it features Belgian wrought ironwork, Italian Carrara marble statues by Pietro Bulgarelli, and the famous ceiling fresco 'Alegoría del Café y el Banano' by Aleardo Villa.",
+    "description": "Inaugurated in 1897 and funded by a tax on coffee exports. Modeled partly on the Palais Garnier, it features Belgian ironwork, Carrara marble sculptures by Pietro Bulgarelli, and Aleardo Villa's ceiling painting 'Alegoría del Café y el Banano'.",
     "inauguratedYear": 1897,
     "architect": "Cristóbal Molinari & Nicolás Chavarría",
     "architecturalStyle": "Beaux-Arts & Neoclassical with Italian Carrara Marble and Gilded Rococo Salons",
     "capacity": "1,040 seats",
-    "historicSignificance": "The preeminent lyric theatre of Central America; opened with Gounod's Faust performed by the Aubry French Opera Company.",
+    "historicSignificance": "Principal historic lyric theatre in Central America; opened in 1897 with Gounod's Faust by the visiting Aubry French Opera Company.",
     "historicPremieres": [
-            {
-                  "title": "Faust (Costa Rican National Gala Premiere)",
-                  "composer": "Charles Gounod",
-                  "premiereYear": 1897,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Gala inaugural production opening the National Theatre of Costa Rica on October 19, 1897."
-            },
-            {
-                  "title": "La Caída de la Inquisición",
-                  "composer": "Julio Fonseca",
-                  "premiereYear": 1914,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Costa Rican dramatic opera premiere by the country's celebrated classical composer."
-            }
-      ]
+      {
+        "title": "Faust (Costa Rican National Gala Premiere)",
+        "composer": "Charles Gounod",
+        "premiereYear": 1897,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural production opening the National Theatre of Costa Rica on 19 October 1897."
+      }
+    ]
   },
   {
     "id": "teatro-nacional-panama",
@@ -7090,28 +6692,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -79.5336,
     "tier": 2,
     "venueType": "HISTORIC_GEM",
-    "description": "Constructed in Casco Viejo on the site of an 18th-century monastery, the Teatro Nacional opened in 1908 alongside the Presidential Palace to celebrate the birth of the Republic. Designed by Italian architect Gennaro Ruggieri, it features an Italian horseshoe hall and ceiling frescoes by master Roberto Lewis.",
+    "description": "Built in Casco Viejo on the site of an 18th-century monastery, the Teatro Nacional opened in 1908 alongside the Presidential Palace following the establishment of the Republic of Panama. Designed by Italian architect Gennaro Ruggieri, it features an Italian horseshoe auditorium with ceiling frescoes by Panamanian painter Roberto Lewis.",
     "inauguratedYear": 1908,
     "architect": "Gennaro Ruggieri",
     "architecturalStyle": "Italian Neo-Renaissance & Academic Beaux-Arts with Gilded Proscenium and Lewis Ceiling Frescoes",
     "capacity": "853 seats",
-    "historicSignificance": "The historic national lyric jewel of the Isthmus of Panama, opened with Verdi's Aida performed by the Mario Lombardi Opera Company.",
+    "historicSignificance": "National opera house of Panama, inaugurated in 1908 with Verdi's Aida by the Mario Lombardi Opera Company.",
     "historicPremieres": [
-            {
-                  "title": "Aida (Panama Inaugural National Staging)",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1908,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Gala opening opera of the Republic of Panama, performed on October 1, 1908."
-            },
-            {
-                  "title": "La Campesina Panameña",
-                  "composer": "Alberto Galimany",
-                  "premiereYear": 1916,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Panamanian lyric premiere celebrating Isthmian folkloric and classical traditions."
-            }
-      ]
+      {
+        "title": "Aida (Panama Inaugural National Staging)",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1908,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural opera performance for the Republic of Panama on 1 October 1908."
+      }
+    ]
   },
   {
     "id": "teatro-teresa-carreno-caracas",
@@ -7123,28 +6718,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -66.8986,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "Inaugurated in 1983 in Caracas's cultural park district, this monumental complex covers over 80,000 square meters, making it the second-largest performing arts center in South America. Its 2,400-seat Ríos Reyna hall features kinetic art by Jesús Soto and world-class mechanical stage lifts.",
+    "description": "Inaugurated in 1983 in central Caracas, covering more than 80,000 square meters and ranking as the second-largest performing arts complex in South America. Its 2,400-seat Sala Ríos Reyna incorporates suspended kinetic sculptures by Jesús Soto and mechanized stage lifts.",
     "inauguratedYear": 1983,
     "architect": "Tomás Lugo Marcano, Jesús Sandoval & Dietrich Kunckel",
-    "architecturalStyle": "Brutalist Monumentalism with Kinetic Art Suspended Sculptures by Jesús Soto",
+    "architecturalStyle": "Brutalist Complex with Suspended Kinetic Sculptures by Jesús Soto",
     "capacity": "2,405 seats (Sala Ríos Reyna)",
-    "historicSignificance": "The primary lyric stage of Venezuela, named after legendary Venezuelan pianist and opera composer Teresa Carreño.",
+    "historicSignificance": "Principal opera and concert complex of Venezuela, named after pianist and composer Teresa Carreño.",
     "historicPremieres": [
-            {
-                  "title": "El Empedrado",
-                  "composer": "Inocente Carreño",
-                  "premiereYear": 1988,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Venezuelan lyric drama premiere celebrating regional coastal musical traditions."
-            },
-            {
-                  "title": "Los Martirios de Colón",
-                  "composer": "Federico Ruiz",
-                  "premiereYear": 1993,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed Venezuelan satirical grand opera world premiere, celebrated across Latin America."
-            }
-      ]
+      {
+        "title": "Los Martirios de Colón",
+        "composer": "Federico Ruiz",
+        "premiereYear": 1993,
+        "type": "WORLD_PREMIERE",
+        "details": "Satirical Venezuelan comic opera with libretto based on texts by Aquiles Nazoa."
+      }
+    ]
   },
   {
     "id": "asmara-theatre-eritrea",
@@ -7157,28 +6745,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "description": "Completed in 1918 by Italian architect Odoardo Cavagnari on Harnet Avenue, the Asmara Opera House is one of the most remarkable Art Nouveau buildings in Africa. Combining Romanesque revival arcades with an Italian horseshoe lyric hall and ceiling frescoes by Saverio Fresa depicting scenes from Puccini and Verdi.",
-    "inauguratedYear": 1918,
+    "description": "Completed in 1920 to designs prepared from 1918 by Italian architect Odoardo Cavagnari on Harnet Avenue. The building pairs Neo-Romanesque exterior arcades with an Italian horseshoe auditorium featuring Art Nouveau ceiling paintings by Saverio Fresa depicting dancing figures.",
+    "inauguratedYear": 1920,
     "architect": "Odoardo Cavagnari",
     "architecturalStyle": "Italian Art Nouveau & Neo-Romanesque with Painted Gilded Proscenium and Loggias",
     "capacity": "750 seats",
-    "historicSignificance": "The jewel of UNESCO World Heritage-listed Asmara ('Piccola Roma'); a preserved Italian colonial Art Nouveau monument where touring Italian companies performed in the 1920s–30s.",
-    "historicPremieres": [
-            {
-                  "title": "Il Giuramento di Pontida (Asmara Gala Staging)",
-                  "composer": "Saverio Mercadante",
-                  "premiereYear": 1920,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Historic colonial era gala staging inaugurating the Italian lyric repertory in the Horn of Africa."
-            },
-            {
-                  "title": "Eritrean National Drama of Liberation",
-                  "composer": "Solomon Dirar & Traditional Ensembles",
-                  "premiereYear": 1993,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural post-independence musical drama celebrating Eritrean statehood."
-            }
-      ]
+    "historicSignificance": "Located within the UNESCO World Heritage-listed modernist and colonial district of Asmara, it hosted touring Italian opera companies during the 1920s and 1930s."
   },
   {
     "id": "national-theatre-of-namibia",
@@ -7190,28 +6762,20 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 17.0858,
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
-    "description": "Originally founded in 1960 on Robert Mugabe Avenue, the NTN is Namibia’s premier multi-purpose civic performing arts center. While primarily staging spoken drama, choral festivals, and cultural assemblies, it has hosted pioneering cross-cultural Namibian operatic works such as Chief Hosea Kutako and Chief Hijangua.",
+    "description": "Established in 1960 in Windhoek as the Arts Theatre and reconstituted as the National Theatre of Namibia in 1989, the theatre is the country's principal multi-purpose civic performing arts venue. Alongside spoken drama and choral concerts, its stage hosted the world premiere of Namibia's first indigenous opera, Chief Hijangua, in 2022.",
     "inauguratedYear": 1960,
-    "architect": "Windhoek Civic Municipal Architects",
     "architecturalStyle": "Modernist African Civic Theatre with Proscenium Arch and Acoustic Shell",
     "capacity": "470 seats",
-    "historicSignificance": "Namibia’s primary civic performing arts stage; host venue for pioneering indigenous operatic collaborations.",
+    "historicSignificance": "Namibia's primary civic theatre and venue for Namibia's first indigenous opera, Chief Hijangua.",
     "historicPremieres": [
-            {
-                  "title": "The Namibian Messiah",
-                  "composer": "Ernst van Biljon (Arr.)",
-                  "premiereYear": 1995,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Pioneering African choral-operatic fusion work staged at the NTN."
-            },
-            {
-                  "title": "Chief Hosea Kutako Opera",
-                  "composer": "Axali Doëseb & Namibian Composers Guild",
-                  "premiereYear": 2010,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark Namibian biographical grand opera celebrating anti-colonial leader Hosea Kutako."
-            }
-      ]
+      {
+        "title": "Chief Hijangua",
+        "composer": "Eslon Hindundu / Nikolaus Frei",
+        "premiereYear": 2022,
+        "type": "WORLD_PREMIERE",
+        "details": "Namibia's first indigenous opera, sung in Otjiherero and German, premiered at the National Theatre of Namibia on 9 September 2022."
+      }
+    ]
   },
   {
     "id": "grand-theatre-national-dakar",
@@ -7224,28 +6788,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://culture.gouv.sn",
-    "description": "Opened in 2011 near the historic Dakar railway station with Chinese architectural partnership, this monumental 1,800-seat theater is West Africa’s flagship multi-purpose national performing arts center. Named after master drummer Doudou Ndiaye Rose, it primarily hosts Senegalese music, national dance, and cultural assemblies, while serving as a host venue for pan-African musical drama and initiatives like the Opéra du Sahel.",
+    "description": "Opened in 2011 in Dakar through a Senegalese-Chinese cooperation project, this 1,800-seat multi-purpose national theatre is named after percussionist Doudou Ndiaye Rose. It serves as West Africa's largest theatre, presenting Senegalese and international music, dance, drama, and civic events.",
     "inauguratedYear": 2011,
-    "architect": "Beijing Institute of Architectural Design (BIAD)",
-    "architecturalStyle": "Contemporary Monumentalism with Sahelian Motifs and Panoramic Glass Atrium",
+    "architecturalStyle": "Contemporary Theatre with Sahelian Motifs and Panoramic Glass Atrium",
     "capacity": "1,800 seats",
-    "historicSignificance": "West Africa’s flagship national multi-purpose performing arts center; host venue for pan-African musical drama.",
-    "historicPremieres": [
-            {
-                  "title": "Opéra du Sahel (Bintou Were)",
-                  "composer": "Wasis Diop & Koulsy Lamko",
-                  "premiereYear": 2011,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark pan-African grand opera world premiere recounting the journey of African migration."
-            },
-            {
-                  "title": "Chaka Zulu: L'Épopée Africaine",
-                  "composer": "Alioune Badara Diagne",
-                  "premiereYear": 2014,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Epic Senegalese lyric drama premiered at the Grand Théâtre."
-            }
-      ]
+    "historicSignificance": "Senegal's national multi-purpose performing arts theatre and West Africa's largest performance hall."
   },
   {
     "id": "grand-theatre-de-rabat",
@@ -7258,28 +6805,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://theatreroyalrabat.ma/en/home/",
-    "description": "Designed by legendary architect Zaha Hadid on the banks of the Bou Regreg River, the Grand Théâtre de Rabat is one of the most sensational architectural wonders in modern Africa and the Arab world. Its fluid, calligraphic curves house an 1,822-seat state-of-the-art lyric opera auditorium.",
+    "description": "Designed by Zaha Hadid along the Bou Regreg River and completed in 2024. Its curvilinear exterior houses an 1,822-seat opera and concert auditorium.",
     "inauguratedYear": 2024,
     "architect": "Zaha Hadid Architects",
-    "architecturalStyle": "Futuristic Parametricism echoing Arabic Calligraphy and Bou Regreg River Dunes",
+    "architecturalStyle": "Parametric Concrete and Glass Architecture echoing Arabic Calligraphy and Bou Regreg River Dunes",
     "capacity": "1,822 seats",
-    "historicSignificance": "The crown jewel of Morocco's cultural renaissance; the most architecturally advanced opera house on the African continent.",
-    "historicPremieres": [
-            {
-                  "title": "Ibn Battuta: The Great Journey",
-                  "composer": "Nabil Benabdeljalil",
-                  "premiereYear": 2024,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural Moroccan grand opera production celebrating the medieval explorer's travels across the Islamic world."
-            },
-            {
-                  "title": "Al-Andalus",
-                  "composer": "Ahmed Essyad",
-                  "premiereYear": 2024,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere lyric masterpiece weaving Andalusian classical poetry with contemporary orchestration."
-            }
-      ]
+    "historicSignificance": "Major 21st-century opera and performing arts complex in Morocco and North Africa."
   },
   {
     "id": "bahrain-national-theatre",
@@ -7292,28 +6823,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://culture.gov.bh/en/authority/cultural_sites/BahrainNationalTheatre/",
-    "description": "Inaugurated in 2012 along the waterfront lagoon between the Bahrain National Museum and the sea, this 1,001-seat lyric auditorium was designed by Architecture-Studio, drawing inspiration from the Tales of 1001 Arabian Nights. Its curved interior is paneled in warm elm wood to resemble the hull of a traditional Bahraini dhow boat.",
+    "description": "Inaugurated in 2012 along the waterfront lagoon in Manama between the Bahrain National Museum and the sea, this 1,001-seat auditorium was designed by Architecture-Studio. Its curved elm-wood interior panels recall the hull of a traditional Bahraini dhow boat, while the seat count alludes to One Thousand and One Nights.",
     "inauguratedYear": 2012,
     "architect": "Architecture-Studio (Paris)",
     "architecturalStyle": "Contemporary Waterfront Glass Pavilion with Hand-Carved Elm-Wood Dhow Auditorium",
     "capacity": "1,001 seats",
-    "historicSignificance": "The national lyric opera venue of Bahrain and the third-largest performing arts auditorium in the Arabian Gulf.",
+    "historicSignificance": "National theatre and opera venue of Bahrain, and the third-largest performing arts auditorium in the Arabian Gulf.",
     "historicPremieres": [
-            {
-                  "title": "Plácido Domingo Inaugural Gala",
-                  "composer": "Various (Inaugural Opera Gala)",
-                  "premiereYear": 2012,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Landmark grand gala opening the Kingdom of Bahrain's national opera house."
-            },
-            {
-                  "title": "Gilgamesh: The Epic of Dilmun",
-                  "composer": "Mohammed Haddad",
-                  "premiereYear": 2016,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Bahraini national symphonic opera world premiere based on the Ancient Dilmun civilization."
-            }
-      ]
+      {
+        "title": "Plácido Domingo Inaugural Gala",
+        "composer": "Various (Inaugural Opera Gala)",
+        "premiereYear": 2012,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural opera gala opening the Bahrain National Theatre."
+      }
+    ]
   },
   {
     "id": "vahdat-hall-tehran",
@@ -7326,28 +6850,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://roudakifoundation.com/en/",
-    "description": "Inaugurated in 1967 as Roudaki Hall and modeled directly on the Vienna State Opera, Vahdat Hall is Iran's preeminent opera house. Designed by Eugene Aftandilian, it features a horseshoe auditorium with three tiers of curved balconies, crystal chandeliers, and an acoustic shell that hosted the Tehran Opera Company.",
+    "description": "Inaugurated in 1967 as Roudaki Hall and designed by Eugene Aftandilian on the model of the Vienna State Opera, Vahdat Hall is Iran's principal opera house. Its horseshoe auditorium features three tiers of curved balconies, crystal chandeliers, and an acoustic shell built for the Tehran Opera Company.",
     "inauguratedYear": 1967,
     "architect": "Eugene Aftandilian",
     "architecturalStyle": "Mid-Century Modernist Exterior with Viennese Horseshoe Opera Interior and Crystal Chandeliers",
     "capacity": "900 seats",
-    "historicSignificance": "The historic national opera house of Iran; birthplace of modern Iranian classical opera and ballet.",
+    "historicSignificance": "National opera house of Iran and central venue for mid-20th-century Iranian classical opera and ballet.",
     "historicPremieres": [
-            {
-                  "title": "Zal and Rudabeh",
-                  "composer": "Samin Baghtcheban",
-                  "premiereYear": 1967,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural Iranian grand opera world premiere based on Ferdowsi's Shahnameh, opening Roudaki Hall."
-            },
-            {
-                  "title": "Khosrow and Shirin",
-                  "composer": "Hossein Dehlavi",
-                  "premiereYear": 1970,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark Persian classical opera world premiere setting Nizami Ganjavi's romantic epic."
-            }
-      ]
+      {
+        "title": "Zal and Rudabeh",
+        "composer": "Samin Baghtcheban",
+        "premiereYear": 1967,
+        "type": "WORLD_PREMIERE",
+        "details": "Inaugural Iranian opera world premiere based on Ferdowsi's Shahnameh, written for the opening of Roudaki Hall and conducted by Heshmat Sanjari."
+      },
+      {
+        "title": "Khosrow and Shirin",
+        "composer": "Hossein Dehlavi",
+        "premiereYear": 1970,
+        "type": "WORLD_PREMIERE",
+        "details": "Persian opera world premiere setting Nizami Ganjavi's verse narrative."
+      }
+    ]
   },
   {
     "id": "gaiety-theatre-shimla",
@@ -7359,28 +6883,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 77.1734,
     "tier": 4,
     "venueType": "HISTORIC_GEM",
-    "description": "Constructed in 1887 on the Ridge in Shimla, the summer capital of the British Raj, Gaiety Theatre is an exquisite Victorian Gothic jewel box designed by Henry Irwin. Modeled on London's Gaiety Theatre, it features a miniature horseshoe auditorium lined in Burmese teak and paper-mâché decorations, famous for colonial stagings of Gilbert & Sullivan and Victorian operettas.",
+    "description": "Opened in 1887 on the Ridge in Shimla, the summer capital of the British Raj, the Gaiety Theatre was designed by Henry Irwin in Victorian Gothic style. Modeled after London's Gaiety Theatre, its miniature horseshoe auditorium is lined with Burmese teak and papier-mâché ornament and historically staged Gilbert and Sullivan and Victorian operettas.",
     "inauguratedYear": 1887,
     "architect": "Henry Irwin",
-    "architecturalStyle": "Victorian Gothic Jewel Box with Miniature Horseshoe Proscenium and Teak Balconies",
+    "architecturalStyle": "Victorian Gothic Theatre with Miniature Horseshoe Proscenium and Teak Balconies",
     "capacity": "300 seats",
-    "historicSignificance": "The legendary cultural heart of the British Raj's summer capital in the Himalayas; historic venue for colonial operettas, light operas, and performances by Rudyard Kipling and Lord Baden-Powell.",
-    "historicPremieres": [
-            {
-                  "title": "Time Will Tell",
-                  "composer": "F. E. Phillips",
-                  "premiereYear": 1887,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark gala inaugural stage production opening the British Raj's Himalayan jewel box theatre."
-            },
-            {
-                  "title": "The Charmed Ring",
-                  "composer": "Shimla ADC",
-                  "premiereYear": 1891,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Original Raj-era operatic burlesque written and produced for the Shimla stage."
-            }
-      ]
+    "historicSignificance": "Nineteenth-century British Raj civic theatre in the Himalayas, hosting colonial theatricals involving Rudyard Kipling and Robert Baden-Powell."
   },
   {
     "id": "teatro-dom-pedro-v-macau",
@@ -7393,28 +6901,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.wh.mo/theatre/en/",
-    "description": "Built in 1860 by the Portuguese community to commemorate King Pedro V, this UNESCO World Heritage landmark at St. Augustine's Square is the very first European-style Western opera house built in East Asia. Featuring a pastel green neoclassical facade with Ionic portico and an intimate horseshoe auditorium.",
+    "description": "Built in 1860 by the local Portuguese community to commemorate King Pedro V, this theatre on St. Augustine's Square forms part of the Historic Centre of Macau UNESCO World Heritage site. It features a pastel green Neoclassical facade with an Ionic portico and an intimate horseshoe auditorium.",
     "inauguratedYear": 1860,
     "architect": "Pedro Germano Marques",
     "architecturalStyle": "Portuguese Colonial Neoclassical in Pastel Green with Ionic Portico and Teakwood Gallery",
     "capacity": "276 seats",
-    "historicSignificance": "The first Western-style theater in China and East Asia; hosted Giacomo Puccini's Madama Butterfly East Asian premiere.",
+    "historicSignificance": "Earliest European-style proscenium theatre built in China and East Asia; site of an early East Asian staging of Puccini's Madama Butterfly.",
     "historicPremieres": [
-            {
-                  "title": "Madama Butterfly (East Asian Staging Premiere)",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1910,
-                  "type": "CONTINENTAL_PREMIERE",
-                  "details": "Historic first full-scale staging of Puccini's Asian masterpiece in greater China."
-            },
-            {
-                  "title": "Soror Mariana",
-                  "composer": "Júlio Dantas",
-                  "premiereYear": 1928,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic Portuguese lyric drama premiered in Macau's landmark theater."
-            }
-      ]
+      {
+        "title": "Madama Butterfly (East Asian Staging Premiere)",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1910,
+        "type": "CONTINENTAL_PREMIERE",
+        "details": "Early full-scale staging of Puccini's opera in East Asia."
+      }
+    ]
   },
   {
     "id": "gedung-kesenian-jakarta",
@@ -7426,28 +6927,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 106.8344,
     "tier": 2,
     "venueType": "HISTORIC_GEM",
-    "description": "Originally erected in 1814 as a bamboo theatre under British Governor-General Stamford Raffles and rebuilt in permanent Dutch Neoclassical brick in 1821 as the Schouwburg van Batavia, this elegant proscenium theatre in Pasar Baru was the premier colonial venue for European opera touring companies in the Dutch East Indies.",
+    "description": "Originally erected in 1814 as a bamboo theatre under British Lieutenant-Governor Stamford Raffles and rebuilt in brick in 1821 as the Schouwburg van Batavia, this Neoclassical proscenium theatre stands in Pasar Baru, Jakarta. Throughout the 19th and early 20th centuries, it served as the primary venue for European touring opera companies in the Dutch East Indies.",
     "inauguratedYear": 1821,
     "architect": "J.C. Schultze",
     "architecturalStyle": "Empire Neoclassical with Doric Portico and Classical Horseshoe Hall",
     "capacity": "475 seats",
-    "historicSignificance": "The historic cradle of Western performing arts and lyric opera in Indonesia, hosting European touring troupes throughout the 19th and early 20th centuries.",
+    "historicSignificance": "Colonial-era center for Western opera and theatre in Indonesia, hosting European touring companies from the 1820s onward.",
     "historicPremieres": [
-            {
-                  "title": "The Barber of Seville (Batavia Grand Gala)",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1835,
-                  "type": "CONTINENTAL_PREMIERE",
-                  "details": "First documented full European grand opera season produced in Batavia (Jakarta)."
-            },
-            {
-                  "title": "Oeroeg: The Lyric Drama",
-                  "composer": "Indonesian-Dutch Ensemble",
-                  "premiereYear": 1948,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic dramatic-lyric staging performed at Gedung Kesenian Jakarta."
-            }
-      ]
+      {
+        "title": "The Barber of Seville (Early Batavia Staging)",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1836,
+        "type": "HISTORIC_STAGING",
+        "details": "Early European opera staging in Batavia during the 1836 residency of Ferdinand Minard's French troupe."
+      }
+    ]
   },
   {
     "id": "istana-budaya-kuala-lumpur",
@@ -7459,28 +6953,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 101.7036,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "Inaugurated in 1999 on Jalan Tun Razak, Istana Budaya was the first theatre in Southeast Asia equipped with world-class stage machinery rivaling London's Royal Opera House. Designed by Muhammad Kamar Ya'akub, its stunning origami-like folded turquoise roof is inspired by the traditional Malay betel-nut leaf (Sirih Junjung).",
+    "description": "Opened in 1999 on Jalan Tun Razak and designed by Muhammad Kamar Ya'akub, with a folded turquoise roof derived from the traditional Malay betel-leaf arrangement (Sirih Junjung). Equipped with mechanized stage-wagon systems modeled on European opera houses.",
     "inauguratedYear": 1999,
     "architect": "Muhammad Kamar Ya'akub",
     "architecturalStyle": "Modern Traditional Malay Vernacular inspired by Sirih Junjung with Turquoise Zinc Roofs",
     "capacity": "1,412 seats (Panggung Sari)",
-    "historicSignificance": "The national lyric theatre of Malaysia; permanent home to national opera productions, international touring companies, and traditional musical dramas.",
+    "historicSignificance": "National lyric theatre of Malaysia, hosting national musical-dramatic productions and visiting international opera companies.",
     "historicPremieres": [
-            {
-                  "title": "Puteri Gunung Ledang (The Musical-Opera)",
-                  "composer": "Dick Lee",
-                  "premiereYear": 2006,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Spectacular Malaysian lyric epic world premiere based on the mythical fairy princess of Mount Ophir."
-            },
-            {
-                  "title": "The Merry Widow (Malaysian National Opera Staging)",
-                  "composer": "Franz Lehár",
-                  "premiereYear": 2014,
-                  "type": "NATIONAL_PREMIERE",
-                  "details": "First full-scale international operatic co-production staged at Istana Budaya."
-            }
-      ]
+      {
+        "title": "Puteri Gunung Ledang: The Musical",
+        "composer": "Dick Lee",
+        "premiereYear": 2006,
+        "type": "WORLD_PREMIERE",
+        "details": "Malaysian musical based on the folktale of the princess of Mount Ophir."
+      }
+    ]
   },
   {
     "id": "cultural-center-of-the-philippines",
@@ -7493,28 +6980,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://culturalcenter.gov.ph/",
-    "description": "Opened in 1969 on reclaimed land along Manila Bay, this brutalist masterpiece by National Artist Leandro Locsin features a monumental floating concrete block anchored on an open plaza. Its main theater, Tanghalang Nicanor Abelardo, is an 1,815-seat auditorium renowned for warm, crystal-clear acoustic quality.",
+    "description": "Opened in 1969 on reclaimed land along Manila Bay and designed by Leandro Locsin as a cantilevered concrete volume above an open plaza. Its main hall, the 1,815-seat Tanghalang Nicanor Abelardo, serves as the principal lyric theatre in the Philippines.",
     "inauguratedYear": 1969,
     "architect": "Leandro Locsin",
-    "architecturalStyle": "Monumental Brutalism in Travertine and Concrete with Floating Cantilever",
+    "architecturalStyle": "Brutalism in Travertine and Concrete with Floating Cantilever",
     "capacity": "1,815 seats",
-    "historicSignificance": "The premier lyric house of the Philippines; cradle of the Philippine Opera Company and world premieres of national operas.",
+    "historicSignificance": "Primary performing arts venue of the Philippines, hosting the Philippine Opera Company and premieres of Filipino national operas.",
     "historicPremieres": [
-            {
-                  "title": "El Filibusterismo",
-                  "composer": "Felipe Padilla de León",
-                  "premiereYear": 1970,
-                  "type": "WORLD_PREMIERE",
-                  "details": "World premiere of the second national grand opera based on Rizal's anti-colonial saga."
-            },
-            {
-                  "title": "Noli Me Tángere (Grand Opera)",
-                  "composer": "Felipe Padilla de León",
-                  "premiereYear": 1974,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark complete grand opera production of José Rizal's revolutionary novel."
-            }
-      ]
+      {
+        "title": "El Filibusterismo",
+        "composer": "Felipe Padilla de León",
+        "premiereYear": 1970,
+        "type": "WORLD_PREMIERE",
+        "details": "World premiere of the second opera in Felipe Padilla de León's adaptation of José Rizal's novels."
+      },
+      {
+        "title": "Noli Me Tángere (Grand Opera)",
+        "composer": "Felipe Padilla de León",
+        "premiereYear": 1974,
+        "type": "HISTORIC_STAGING",
+        "details": "CCP Main Theater debut production of Felipe Padilla de León's opera based on José Rizal's 1887 novel (originally premiered at FEU Auditorium in 1957)."
+      }
+    ]
   },
   {
     "id": "thailand-cultural-centre-bangkok",
@@ -7527,28 +7014,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.bangkokopera.com/",
-    "description": "Opened in 1987 in Huai Khwang, Bangkok, the Thailand Cultural Centre boasts a 2,000-seat Main Hall that serves as the permanent home of the Royal Bangkok Symphony Orchestra and Bangkok Opera (Opera Siam), spearheaded by composer Somtow Sucharitkul.",
+    "description": "Opened in 1987 in Huai Khwang, Bangkok, the Thailand Cultural Centre houses a 2,000-seat Main Hall. It serves as the regular stage for the Royal Bangkok Symphony Orchestra and Opera Siam, led by composer Somtow Sucharitkul.",
     "inauguratedYear": 1987,
     "architect": "Associated Architects & Planners",
-    "architecturalStyle": "Postmodern Thai Civic Monument with Steep Gable Pavilions and Grand Peristyle",
+    "architecturalStyle": "Postmodern Thai Civic Complex with Steep Gable Pavilions and Peristyle",
     "capacity": "2,000 seats",
-    "historicSignificance": "The primary lyric stage of Thailand; home to Somtow Sucharitkul's groundbreaking opera cycles including the first Ring Cycle in Southeast Asia.",
+    "historicSignificance": "Principal opera venue in Thailand, hosting the Bangkok Opera and Southeast Asia's first staging of Wagner's Ring cycle.",
     "historicPremieres": [
-            {
-                  "title": "Madana",
-                  "composer": "Somtow Sucharitkul",
-                  "premiereYear": 2001,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The very first Western-style grand opera composed by a Thai composer, based on King Rama VI's play."
-            },
-            {
-                  "title": "Mae Naak",
-                  "composer": "Somtow Sucharitkul",
-                  "premiereYear": 2003,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed Thai ghost story grand opera world premiere, subsequently toured to London."
-            }
-      ]
+      {
+        "title": "Madana",
+        "composer": "Somtow Sucharitkul",
+        "premiereYear": 2001,
+        "type": "WORLD_PREMIERE",
+        "details": "First Western-style opera composed by a Thai composer, based on a play by King Rama VI."
+      },
+      {
+        "title": "Mae Naak",
+        "composer": "Somtow Sucharitkul",
+        "premiereYear": 2003,
+        "type": "WORLD_PREMIERE",
+        "details": "Thai opera world premiere based on a traditional ghost legend, later toured to London."
+      }
+    ]
   },
   {
     "id": "teatru-manoel-malta",
@@ -7561,28 +7048,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://teatrumanoel.mt/",
-    "description": "Commissioned in 1731 by Grand Master António Manoel de Vilhena of the Knights of Malta, Teatru Manoel is Europe's third-oldest working theatre. A stunning Baroque jewel box with pale-blue wooden tiers, trompe-l'œil ceiling, and gilded Rococo carvings, it was also the British Mediterranean Fleet's opera center.",
+    "description": "Commissioned in 1731 by Grand Master António Manoel de Vilhena of the Knights of Malta and inaugurated in 1732, Teatru Manoel is Europe's third-oldest continuously operating theatre. Its oval Baroque auditorium features pale-blue wooden tiers, a trompe-l'œil ceiling, and gilded Rococo carvings, and later served the British Mediterranean Fleet's opera seasons.",
     "inauguratedYear": 1732,
-    "architect": "François de Mondion & Romano Carapecchia",
+    "architect": "Charles François de Mondion",
     "architecturalStyle": "Baroque & Rococo Oval Auditorium with Trompe-l'Œil Ceiling and Gilded Wooden Boxes",
-    "capacity": "623 seats",
-    "historicSignificance": "Europe's third-oldest functioning theater; national theatre of Malta and home of the annual Valletta Baroque Opera Festival.",
+    "capacity": "547 seats",
+    "historicSignificance": "Europe's third-oldest working theatre, serving as Malta's national theatre and venue for the annual Valletta Baroque Opera Festival.",
     "historicPremieres": [
-            {
-                  "title": "Il Merope",
-                  "composer": "Scipione Maffei (Music: Domenico Sarro)",
-                  "premiereYear": 1732,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural Baroque opera tragedy opening the theatre on January 9, 1732."
-            },
-            {
-                  "title": "In-Nassaba Malti (The Maltese Bird Catcher)",
-                  "composer": "Pietro Paolo Bugeja",
-                  "premiereYear": 1846,
-                  "type": "WORLD_PREMIERE",
-                  "details": "First documented Maltese lyric opera world premiere sung in local language."
-            }
-      ]
+      {
+        "title": "Merope",
+        "composer": "Scipione Maffei (spoken tragedy)",
+        "premiereYear": 1732,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural stage performance opening the theatre on 19 January 1732, performed by the Knights of the Order of St. John."
+      }
+    ]
   },
   {
     "id": "grand-theatre-de-luxembourg",
@@ -7595,28 +7075,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://theatres.lu/",
-    "description": "Inaugurated in 1964 at the Rond-Point Schuman to celebrate the millennium of Luxembourg City, the Grand Théâtre was designed by French architect Alain Bourbonnais. With its striking sculpted concrete brutalist volume and warm 943-seat Grande Salle, it is the premier lyric stage of the Grand Duchy, renowned for innovative European co-productions.",
+    "description": "Inaugurated in 1964 at the Rond-Point Schuman to mark the millennium of Luxembourg City, the Grand Théâtre was designed by French architect Alain Bourbonnais. Its Brutalist sculpted concrete exterior encloses a 943-seat Grande Salle used primarily for international opera co-productions.",
     "inauguratedYear": 1964,
     "architect": "Alain Bourbonnais",
     "architecturalStyle": "Sculpted Mid-Century Modernist Concrete with Panoramic Glass Atrium",
     "capacity": "943 seats",
-    "historicSignificance": "The primary lyric opera and performing arts house of the Grand Duchy of Luxembourg, acclaimed for international opera co-productions across Europe.",
-    "historicPremieres": [
-            {
-                  "title": "Münchhausen",
-                  "composer": "Camille Kerger",
-                  "premiereYear": 1997,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Celebrated contemporary Luxembourgish national opera commission."
-            },
-            {
-                  "title": "Like Flesh",
-                  "composer": "Sivan Eldar & Cordelia Lynn",
-                  "premiereYear": 2022,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Acclaimed 21st-century opera co-premiere and winner of the prestigious Fedora Opera Prize."
-            }
-      ]
+    "historicSignificance": "Principal opera and performing arts venue of the Grand Duchy of Luxembourg, active in European opera co-productions."
   },
   {
     "id": "estonian-national-opera-tallinn",
@@ -7629,28 +7093,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera.ee/en/",
-    "description": "Opened in 1913 on Estonia Avenue in Tallinn, this imposing Art Nouveau and Classicist landmark was designed by Finnish architects Armas Lindgren and Wivi Lönn. Funded by public donations, it was the largest building in Tallinn at the time and hosted the founding assembly of the Republic of Estonia in 1919.",
+    "description": "Opened in 1913 on Estonia Avenue in Tallinn, this Nordic Art Nouveau and Classicist building was designed by Finnish architects Armas Lindgren and Wivi Lönn. Funded by public subscription, it was Tallinn's largest building upon completion and hosted the Estonian Constituent Assembly in 1919.",
     "inauguratedYear": 1913,
     "architect": "Armas Lindgren & Wivi Lönn (reconstructed by Alar Kotli)",
     "architecturalStyle": "Nordic Art Nouveau & Neoclassical with Twin Hall Complex and Marble Foyer",
-    "capacity": "690 seats",
-    "historicSignificance": "The historic national cradle of Estonian musical theater and statehood, where the Estonian Constituent Assembly convened in 1919.",
+    "capacity": "800 seats",
+    "historicSignificance": "National opera house of Estonia and site of the 1919 Estonian Constituent Assembly.",
     "historicPremieres": [
-            {
-                  "title": "Vikerlased (The Vikings)",
-                  "composer": "Evald Aav",
-                  "premiereYear": 1928,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The definitive first Estonian national opera in history, depicting the 1187 Viking raid on Sigtuna."
-            },
-            {
-                  "title": "Cyrano de Bergerac",
-                  "composer": "Eino Tamberg",
-                  "premiereYear": 1976,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Estonia's most internationally performed 20th-century opera masterpiece."
-            }
-      ]
+      {
+        "title": "Vikerlased (The Vikings)",
+        "composer": "Evald Aav",
+        "premiereYear": 1928,
+        "type": "WORLD_PREMIERE",
+        "details": "First Estonian national opera, depicting the 1187 raid on Sigtuna."
+      },
+      {
+        "title": "Cyrano de Bergerac",
+        "composer": "Eino Tamberg",
+        "premiereYear": 1976,
+        "type": "WORLD_PREMIERE",
+        "details": "Twentieth-century Estonian opera frequently staged internationally."
+      }
+    ]
   },
   {
     "id": "harpa-eldborg-reykjavik",
@@ -7663,21 +7127,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.harpa.is/en",
-    "description": "Inaugurated in 2011 on Reykjavík's Old Harbour, Harpa's mesmerizing geometric glass facade by artist Olafur Eliasson echoes the crystalline basalt columns of volcanic Iceland. Its premier lyric hall, Eldborg ('Fire Castle'), is lined in glowing red volcanic acoustic panels and serves as the permanent home of the Icelandic Opera.",
+    "description": "Inaugurated in 2011 on Reykjavík's Old Harbour, Harpa features a geometric glass facade designed by artist Olafur Eliasson after Icelandic basalt columns. Its main hall, Eldborg, is lined in red acoustic panels and serves as the home venue of the Icelandic Opera.",
     "inauguratedYear": 2011,
     "architect": "Henning Larsen Architects, Batteríið & Olafur Eliasson",
-    "architecturalStyle": "Crystalline Basalt Glass Facade with Volcanic Red Lacquered Acoustic Shell",
+    "architecturalStyle": "Geometric Basalt-Inspired Glass Facade with Red Lacquered Acoustic Shell",
     "capacity": "1,800 seats",
-    "historicSignificance": "The national lyric opera and symphonic palace of Iceland, winner of the prestigious Mies van der Rohe European Architecture Award.",
+    "historicSignificance": "National concert hall and opera venue of Iceland, recipient of the European Union Prize for Contemporary Architecture (Mies van der Rohe Award).",
     "historicPremieres": [
-            {
-                  "title": "Ragnheiður",
-                  "composer": "Gunnar Þórðarson",
-                  "premiereYear": 2014,
-                  "type": "WORLD_PREMIERE",
-                  "details": "The definitive modern Icelandic grand opera world premiere, based on the historical 17th-century bishop's daughter."
-            }
-      ]
+      {
+        "title": "Ragnheiður",
+        "composer": "Gunnar Þórðarson",
+        "premiereYear": 2014,
+        "type": "WORLD_PREMIERE",
+        "details": "Modern Icelandic opera world premiere based on the historical life of a 17th-century bishop's daughter."
+      }
+    ]
   },
   {
     "id": "cuvillies-theater-munich",
@@ -7690,33 +7154,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.residenz-muenchen.de/englisch/cuv/index.htm",
-    "description": "The supreme Rococo court theatre of the Bavarian Wittelsbach dynasty, commissioned in 1751 by Prince-Elector Maximilian III Joseph. Designed by François de Cuvilliés, it is renowned worldwide as the premiere stage for Mozart's Idomeneo (1781) and the intimate sanctuary where King Ludwig II commanded private midnight solo performances of Wagner's operas.",
+    "description": "Rococo court theatre of the Bavarian Wittelsbach dynasty within the Munich Residence, commissioned in 1751 by Elector Maximilian III Joseph, designed by François de Cuvilliés, and inaugurated in 1753. The carved-wood four-tier auditorium was dismantled during World War II and reconstructed after the war.",
     "inauguratedYear": 1753,
     "architect": "François de Cuvilliés",
     "architecturalStyle": "High Rococo Carved Gilded Wood & Crimson Damask",
     "capacity": "523 seats",
-    "historicSignificance": "Wittelsbach royal court jewel box; premiere venue for Mozart's Idomeneo (1781) and King Ludwig II's private midnight Wagner stagings.",
+    "historicSignificance": "Venue of the 1781 world premiere of Mozart's Idomeneo and of private nocturnal court performances (Separatvorstellungen) staged for King Ludwig II.",
     "historicPremieres": [
-            {
-                  "title": "Idomeneo, re di Creta",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1781,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Mozart's opera seria breakthrough, conducted by the 25-year-old composer on 29 January 1781.",
-                  "commissionContext": "Commissioned by Prince-Elector Karl Theodor of Bavaria for the Munich Carnival. Financed entirely by the Bavarian electoral treasury with Europe's most virtuosic orchestra, granting Mozart unprecedented orchestral freedom."
-            },
-            {
-                  "title": "Private Royal Wagner Stagings",
-                  "composer": "Richard Wagner",
-                  "premiereYear": 1884,
-                  "type": "HISTORIC_STAGING",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Private solo operatic performances arranged in total secrecy exclusively for King Ludwig II of Bavaria.",
-                  "commissionContext": "Financed by King Ludwig II's royal privy purse for his personal solitary enjoyment in the dead of night."
-            }
-      ],
+      {
+        "title": "Idomeneo, re di Creta",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1781,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wolfgang Amadeus Mozart",
+        "patronageType": "ROYAL_COURT",
+        "details": "Opera seria premiere conducted by Mozart on 29 January 1781.",
+        "commissionContext": "Commissioned by Elector Karl Theodor of Bavaria for the Munich Carnival and performed by the former Mannheim court orchestra, enabling expanded woodwind and brass scoring."
+      }
+    ],
     "buildingStatus": "HISTORIC_MONUMENT"
   },
   {
@@ -7730,21 +7185,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.teatrostabiletorino.it/en/teatro-carignano/",
-    "description": "The aristocratic court theatre of the Princes of Carignano, the cadet branch of the House of Savoy that went on to unify Italy and assume the royal crown. Commissioned in 1753 by Prince Luigi Vittorio of Savoy-Carignano and designed by Benedetto Alfieri directly facing Palazzo Carignano.",
+    "description": "Theatre built opposite Palazzo Carignano in Turin, commissioned in 1753 by Prince Luigi Vittorio of Savoy-Carignano and designed by Benedetto Alfieri. Its horseshoe auditorium with tiered boxes served the Savoy-Carignano court before passing to municipal ownership.",
     "inauguratedYear": 1753,
     "architect": "Benedetto Alfieri",
     "architecturalStyle": "Piedmontese Late Baroque & Rococo Horseshoe",
     "capacity": "614 seats",
-    "historicSignificance": "Aristocratic court theatre of the House of Savoy-Carignano; historic venue for Rossini and early Italian bel canto.",
-    "historicPremieres": [
-            {
-                  "title": "Ciro in Babilonia",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1813,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Celebrated early performance presented under the direct patronage of the Prince of Carignano."
-            }
-      ]
+    "historicSignificance": "Principal 18th- and early 19th-century Turin stage for early bel canto repertory, including works by Rossini."
   },
   {
     "id": "teatro-farnese-parma",
@@ -7757,21 +7203,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://complessopilotta.it/en/the-farnese-theatre/",
-    "description": "One of the most consequential court theatres in human history, constructed in 1618 for Duke Ranuccio I Farnese inside the Palazzo della Pilotta. Renowned for introducing the world's first permanent proscenium arch and an arena floor capable of being flooded for mock naval battles (naumachia).",
-    "inauguratedYear": 1618,
+    "description": "Wooden court theatre constructed in 1618 by Giovanni Battista Aleotti for Duke Ranuccio I Farnese inside the Palazzo della Pilotta and inaugurated in 1628. Its U-shaped seating encloses an arena floor designed to be flooded for staged aquatic spectacles, facing a framed proscenium stage.",
+    "inauguratedYear": 1628,
     "architect": "Giovanni Battista Aleotti",
-    "architecturalStyle": "Monumental Renaissance & Early Baroque Carved Wood & Trompe-l’œil",
-    "capacity": "1,500 seats",
-    "historicSignificance": "First permanent proscenium arch in world theatre; ducal monument of the Farnese dynasty; inaugurated with Claudio Monteverdi.",
+    "architecturalStyle": "Renaissance & Early Baroque Carved Wood & Trompe-l’œil",
+    "capacity": "Approx. 3,000 spectators",
+    "historicSignificance": "Earliest surviving theatre with a permanent proscenium arch, inaugurated in 1628 with Claudio Monteverdi's Mercurio e Marte.",
     "historicPremieres": [
-            {
-                  "title": "Mercurio e Marte",
-                  "composer": "Claudio Monteverdi",
-                  "premiereYear": 1628,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Tournament opera with libretto by Claudio Achillini celebrating the marriage of Duke Odoardo Farnese and Margherita de' Medici."
-            }
-      ]
+      {
+        "title": "Mercurio e Marte",
+        "composer": "Claudio Monteverdi",
+        "premiereYear": 1628,
+        "type": "WORLD_PREMIERE",
+        "details": "Tournament spectacle (torneo) with music by Monteverdi to a libretto by Claudio Achillini, staged for the marriage of Duke Odoardo Farnese and Margherita de' Medici."
+      }
+    ]
   },
   {
     "id": "teatro-bibiena-mantua",
@@ -7784,21 +7230,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://teatrobibiena.it",
-    "description": "The architectural pinnacle of the Bibiena family dynasty, built in 1769 for the Royal Virgilian Academy in the historic Gonzaga ducal capital. Wolfgang Amadeus Mozart played an acclaimed inaugural concert here on January 16, 1770 at age 14, prompting his father Leopold to remark that he had never seen anything more lovely.",
+    "description": "Bell-shaped court and academic theatre in Mantua, designed by Antonio Galli Bibiena and completed in 1769 for the Accademia degli Timidi. Its interior features four tiers of stuccoed loges and monochrome frescoes.",
     "inauguratedYear": 1769,
     "architect": "Antonio Galli da Bibiena",
     "architecturalStyle": "Late Baroque Bell-Shaped Hall with 4 Tiers of Monolithic Stucco Boxes",
     "capacity": "360 seats",
-    "historicSignificance": "Bibiena architectural masterwork in the Gonzaga ducal capital; site of Mozart's celebrated 1770 inaugural recital.",
+    "historicSignificance": "Prominent late-18th-century Bibiena theatre design, notable as the site of a concert by the young Wolfgang Amadeus Mozart on 16 January 1770.",
     "historicPremieres": [
-            {
-                  "title": "Inaugural Mozart Recital",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1770,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Astounding recital by 14-year-old Mozart on harpsichord and violin during his first Italian tour."
-            }
-      ]
+      {
+        "title": "Mantua Concert (Wolfgang Amadeus Mozart)",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1770,
+        "type": "HISTORIC_STAGING",
+        "details": "Harpsichord and violin concert by Wolfgang Amadeus Mozart on 16 January 1770 during his first Italian tour, shortly after the theatre's December 1769 inauguration."
+      }
+    ]
   },
   {
     "id": "teatro-corte-caserta",
@@ -7811,21 +7257,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://reggiadicaserta.cultura.gov.it/en/",
-    "description": "The private royal court theatre situated within the monumental Royal Palace of Caserta, designed by Luigi Vanvitelli for King Charles VII and Ferdinand IV of Bourbon. A jewel of acoustical precision modeled after Naples' Teatro di San Carlo for intimate court operatic productions.",
-    "inauguratedYear": 1768,
+    "description": "Private court theatre within the Royal Palace of Caserta, designed by Luigi Vanvitelli for the Bourbon court, completed in 1768, and inaugurated in January 1769. Modeled in miniature on Naples's Teatro di San Carlo, its horseshoe auditorium features five tiers of boxes framed by alabaster half-columns.",
+    "inauguratedYear": 1769,
     "architect": "Luigi Vanvitelli",
     "architecturalStyle": "Bourbon Late Baroque Horseshoe with Monolithic Columns & Royal Box",
     "capacity": "450 seats",
-    "historicSignificance": "Royal court theatre of the Bourbon monarchy of the Two Sicilies; designed by Luigi Vanvitelli inside Europe's largest royal palace.",
-    "historicPremieres": [
-            {
-                  "title": "Festa Teatrale di Corte",
-                  "composer": "Giovanni Paisiello",
-                  "premiereYear": 1770,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Private royal court performance for King Ferdinand IV and Queen Maria Carolina of Austria."
-            }
-      ]
+    "historicSignificance": "Bourbon royal court theatre of the Kingdom of Naples, hosting private chamber operas and court entertainments in the late 18th century."
   },
   {
     "id": "schlosstheater-schoenbrunn",
@@ -7838,21 +7275,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.schoenbrunn.at/en/",
-    "description": "The private imperial palace theatre of the Habsburg dynasty, commissioned by Empress Maria Theresa inside Schönbrunn Palace. Christoph Willibald Gluck, Joseph Haydn, and Wolfgang Amadeus Mozart performed and conducted works here for the imperial Habsburg court.",
+    "description": "Private Habsburg palace theatre in Schönbrunn Palace, commissioned by Empress Maria Theresa and opened in 1747. Christoph Willibald Gluck premiered court works here and Joseph Haydn conducted the Esterházy orchestra at the theatre in 1777.",
     "inauguratedYear": 1747,
     "architect": "Nicolò Pacassi",
     "architecturalStyle": "Imperial Austrian Rococo with Gilded Heraldic Carvings",
     "capacity": "400 seats",
-    "historicSignificance": "Habsburg imperial court theatre; premiere site of Mozart's Der Schauspieldirektor (1786) alongside Salieri.",
-    "historicPremieres": [
-            {
-                  "title": "Der Schauspieldirektor (The Impresario)",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1786,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned by Emperor Joseph II for an imperial banquet, staged in musical competition with Salieri's Prima la musica."
-            }
-      ]
+    "historicSignificance": "Imperial court stage where Christoph Willibald Gluck premiered works such as L'arbre enchanté (1759) and Il Parnaso confuso (1765), and where Erich Wolfgang Korngold's incidental music to Much Ado About Nothing (Op. 11) premiered in 1920."
   },
   {
     "id": "schlosstheater-ludwigsburg",
@@ -7865,21 +7293,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.schloss-ludwigsburg.de/en/",
-    "description": "Europe's oldest preserved palace theatre containing its original 1758 stage machinery, capstans, and wave barrels completely intact. Constructed for Duke Carl Eugen of Württemberg, it was the creative center for composer Niccolò Jommelli and ballet innovator Jean-Georges Noverre.",
+    "description": "Ducal palace theatre at Ludwigsburg Palace built in 1758 for Duke Carl Eugen of Württemberg. It retains its original auditorium and 18th-century wooden stage machinery, including capstans and wave barrels.",
     "inauguratedYear": 1758,
     "architect": "Philippe de La Guêpière",
     "architecturalStyle": "Intact 18th-Century Ducal Rococo Palace Theatre",
     "capacity": "350 seats",
-    "historicSignificance": "Europe's oldest court theatre with intact, functioning 18th-century wooden stage machinery; hub of Jommelli's operatic reforms.",
-    "historicPremieres": [
-            {
-                  "title": "L'olimpiade",
-                  "composer": "Niccolò Jommelli",
-                  "premiereYear": 1761,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Landmark court opera composed for Duke Carl Eugen's birthday celebration."
-            }
-      ]
+    "historicSignificance": "Principal court theatre of Württemberg during the tenure of composer Niccolò Jommelli and choreographer Jean-Georges Noverre, central to mid-18th-century operatic and ballet reform."
   },
   {
     "id": "schlosstheater-schwetzingen",
@@ -7892,21 +7311,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.schloss-schwetzingen.de/en/",
-    "description": "The summer residence theatre of Prince-Elector Karl Theodor of the Palatinate, celebrated as the oldest surviving palace theatre in Europe built with tiered boxes. Served as the summer home of the legendary Mannheim Orchestra, hosting Voltaire and the young Mozart.",
-    "inauguratedYear": 1752,
+    "description": "Summer court theatre at Schwetzingen Palace built from 1752 and inaugurated in June 1753 for Elector Karl Theodor of the Palatinate. Its tiered-box auditorium served as the summer venue for the Mannheim court orchestra, hosting visits by Voltaire and Wolfgang Amadeus Mozart.",
+    "inauguratedYear": 1753,
     "architect": "Nicolas de Pigage",
     "architecturalStyle": "Rococo to Neoclassical Transition Horseshoe with Tiered Boxes",
     "capacity": "512 seats",
-    "historicSignificance": "Oldest surviving palace theatre with boxes; summer seat of Karl Theodor's Mannheim Court; home of the Schwetzingen SWR Festival.",
+    "historicSignificance": "Preserved 18th-century Electoral Palatinate court theatre and regular venue for the annual Schwetzingen Festival.",
     "historicPremieres": [
-            {
-                  "title": "Il figlio delle selve",
-                  "composer": "Ignaz Holzbauer",
-                  "premiereYear": 1753,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Inaugural opera composed by the Mannheim court Kapellmeister for the Elector."
-            }
-      ]
+      {
+        "title": "Il figlio delle selve",
+        "composer": "Ignaz Holzbauer",
+        "premiereYear": 1753,
+        "type": "WORLD_PREMIERE",
+        "details": "Pastoral opera composed by the Mannheim court Kapellmeister for the Elector."
+      }
+    ]
   },
   {
     "id": "ekhof-theater-gotha",
@@ -7919,21 +7338,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.friedenstein.de/ekhof-theater/ekhof-festival/",
-    "description": "The oldest palace theatre in the world with fully preserved, functioning original 1681 wooden stage machinery operated manually by windlasses under the stage. Founded by Duke Frederick I of Saxe-Gotha-Altenburg and directed by Konrad Ekhof, the Father of German Acting.",
+    "description": "Baroque court theatre housed inside Friedenstein Castle, built in 1681–1683 for Duke Frederick I of Saxe-Gotha-Altenburg. It retains its original 17th-century manually operated wooden wing-changing machinery driven by under-stage windlasses.",
     "inauguratedYear": 1681,
     "architect": "Caspar Lindemann",
     "architecturalStyle": "Intact 17th-Century Baroque Court Theatre with Original Wooden Machines",
     "capacity": "165 seats",
-    "historicSignificance": "World's oldest court theatre with original 17th-century wooden machinery; foundational cradle of the German ensemble theatrical tradition.",
+    "historicSignificance": "Earliest surviving Baroque court theatre with intact 17th-century stage machinery; under actor-director Konrad Ekhof in the 1770s, it became a permanent court theatre ensemble.",
     "historicPremieres": [
-            {
-                  "title": "Romeo und Julie",
-                  "composer": "Georg Anton Benda",
-                  "premiereYear": 1776,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Celebrated German Singspiel composed for the court of Duke Ernst II of Saxe-Gotha-Altenburg."
-            }
-      ]
+      {
+        "title": "Romeo und Julie",
+        "composer": "Georg Anton Benda",
+        "premiereYear": 1776,
+        "type": "WORLD_PREMIERE",
+        "details": "German Singspiel composed for the court of Duke Ernst II of Saxe-Gotha-Altenburg."
+      }
+    ]
   },
   {
     "id": "schlosstheater-neues-palais-potsdam",
@@ -7946,12 +7365,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.spsg.de/en/palaces-gardens/object/new-palace",
-    "description": "The private royal court theatre of King Frederick the Great of Prussia, situated in the south wing of the New Palace at Sanssouci. Characterized by red damask, gilded curving balustrades, and elaborate rococo stucco figures of satyrs and bacchantes.",
-    "inauguratedYear": 1768,
+    "description": "Private court theatre of King Frederick II of Prussia in the south wing of the New Palace at Sanssouci, completed in 1769. The amphitheatrical auditorium is decorated with red damask, gilded balustrades, and Rococo stucco figures.",
+    "inauguratedYear": 1769,
     "architect": "Carl von Gontard",
     "architecturalStyle": "Frederickian Rococo with Tiered Amphitheater and Gilded Herms",
     "capacity": "226 seats",
-    "historicSignificance": "Frederick the Great's personal royal palace theatre; one of the most sumptuously preserved 18th-century court stages in Germany."
+    "historicSignificance": "Preserved 18th-century Prussian royal palace theatre reflecting the courtly theatrical patronage of Frederick II."
   },
   {
     "id": "cesky-krumlov-castle-theatre",
@@ -7964,12 +7383,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.zamek-ceskykrumlov.cz/en/",
-    "description": "A UNESCO World Heritage monument and, along with Drottningholm, one of only two completely intact 18th-century Baroque court theatres in existence. Preserves hundreds of original stage sets, wings, backdrops, costumes, mechanical sound devices, and hand-cranked scenery-shifting machinery.",
+    "description": "Eighteenth-century Baroque castle theatre reconstructed in 1766 for the Schwarzenberg family inside Český Krumlov Castle. It preserves its original auditorium, painted wing-and-backdrop scenery, costumes, lighting fixtures, sound-effect devices, and under-stage scenery-shifting machinery.",
     "inauguratedYear": 1766,
     "architect": "Andrea Altomonte",
     "architecturalStyle": "Intact 18th-Century Baroque Castle Theatre with Authentic Period Machinery",
     "capacity": "300 seats",
-    "historicSignificance": "UNESCO World Heritage; world-renowned intact Baroque court theatre preserving hundreds of original 1766 sets, props, and machines."
+    "historicSignificance": "Part of the UNESCO World Heritage-listed historic center of Český Krumlov; rare surviving 18th-century court theatre retaining a comprehensive collection of original sets, props, and period machinery."
   },
   {
     "id": "hermitage-theatre-st-petersburg",
@@ -7981,21 +7400,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 30.3175,
     "tier": 5,
     "venueType": "HISTORIC_GEM",
-    "description": "The private court theatre of Empress Catherine the Great, constructed directly across the Winter Canal from the Winter Palace and connected by an enclosed archway bridge. Catherine herself authored comic librettos staged here for an intimate audience of Romanov imperial family and foreign ambassadors.",
-    "inauguratedYear": 1787,
+    "description": "Private court theatre built for Empress Catherine II across the Winter Canal from the Winter Palace and linked to it by an enclosed bridge. Designed by Giacomo Quarenghi as a semicircular Classical amphitheater and ceremonially opened in 1785, it hosted operas and plays—including librettos written by Catherine II—for the imperial court and foreign diplomats.",
+    "inauguratedYear": 1785,
     "architect": "Giacomo Quarenghi",
     "architecturalStyle": "Imperial Russian Neoclassical Semicircular Amphitheater",
     "capacity": "250 seats",
-    "historicSignificance": "Imperial Romanov private court theatre; Catherine the Great's personal cultural stage designed by Giacomo Quarenghi.",
+    "historicSignificance": "Neoclassical Romanov court theatre designed by Giacomo Quarenghi, central to late-18th-century Russian imperial opera patronage.",
     "historicPremieres": [
-            {
-                  "title": "The Early Reign of Oleg",
-                  "composer": "Giuseppe Sarti & Carlo Canobbio",
-                  "premiereYear": 1790,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Grand patriotic court opera with original libretto penned directly by Empress Catherine the Great."
-            }
-      ]
+      {
+        "title": "The Early Reign of Oleg",
+        "composer": "Carlo Canobbio, Vasily Pashkevich & Giuseppe Sarti",
+        "premiereYear": 1790,
+        "type": "WORLD_PREMIERE",
+        "details": "Historical Russian court drama with music and choruses, set to a libretto written by Empress Catherine II."
+      }
+    ]
   },
   {
     "id": "yusupov-palace-theatre-st-petersburg",
@@ -8008,12 +7427,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://yusupov-palace.ru/en/",
-    "description": "The legendary private palace theatre of the immensely wealthy Yusupov princely dynasty inside the Moika Palace. Decorated with miniature royal boxes, gilded caryatids, and painted ceilings, it hosted private recitals by Franz Liszt, Feodor Chaliapin, and Mikhail Glinka.",
+    "description": "Private aristocratic theatre inside the Moika Palace of the Yusupov family, decorated with tiered boxes, gilded caryatids, and ceiling paintings. During the 19th and early 20th centuries it hosted private concerts and operatic recitals by Mikhail Glinka, Franz Liszt, and Feodor Chaliapin.",
     "inauguratedYear": 1836,
-    "architect": "Bernardo de Médici",
+    "architect": "Andrey Mikhailov II",
     "architecturalStyle": "High Rococo Revival Princely Boxed Theatre",
     "capacity": "180 seats",
-    "historicSignificance": "Supreme surviving private aristocratic palace theatre of imperial Russia; venue for elite private performances for the Tsarist court."
+    "historicSignificance": "Preserved 19th-century private noble palace theatre in St. Petersburg, illustrating aristocratic musical patronage in imperial Russia."
   },
   {
     "id": "confidencen-ulriksdal-palace",
@@ -8026,12 +7445,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://confidencen.se/",
-    "description": "Sweden's oldest preserved Rococo theatre, built inside Ulriksdal Palace for Queen Lovisa Ulrika (sister of Frederick the Great of Prussia). Named for its table à confidence—a mechanical table that rose through the floor allowing the royal family to dine without servants eavesdropping.",
+    "description": "Rococo palace theatre established in 1753 inside Ulriksdal Palace for Queen Lovisa Ulrika of Sweden. Its name derives from a mechanical dining table in the adjacent anteroom that could be lowered and raised through the floor so the royal family could dine without servants present.",
     "inauguratedYear": 1753,
     "architect": "Carl Fredrik Adelcrantz",
-    "architecturalStyle": "Swedish Gustavian Rococo Palace Theatre with Table à Confidence",
+    "architecturalStyle": "Swedish Gustavian Rococo Palace Theatre with Mechanical Dining Table",
     "capacity": "210 seats",
-    "historicSignificance": "Oldest rococo theatre in Scandinavia; royal court venue of Queen Lovisa Ulrika and King Gustav III."
+    "historicSignificance": "Oldest surviving Rococo theatre in Sweden, associated with the 18th-century court patronage of Queen Lovisa Ulrika and King Gustav III."
   },
   {
     "id": "meininger-staatstheater",
@@ -8044,21 +7463,22 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://www.staatstheater-meiningen.de/",
-    "description": "The celebrated court theatre of the Duchy of Saxe-Meiningen, where Duke George II (The Theater Duke) pioneered modern theatrical ensemble directing, historically authentic staging, and lighting. Johannes Brahms premiered his Fourth Symphony here, and Richard Strauss served as court music director.",
-    "inauguratedYear": 1831,
+    "description": "Opened in 1909 after fire destroyed the 1831 court theatre of the Duchy of Saxe-Meiningen, the Meininger Staatstheater served as the ducal stage for drama, opera, and orchestral concerts. Under Duke Georg II, the theatre became a center for ensemble directing, historically grounded stage design, and lighting reform.",
+    "inauguratedYear": 1909,
     "architect": "Karl Behlert",
     "architecturalStyle": "Neoclassical Ducal Court Theatre with Colonnaded Portico",
     "capacity": "726 seats",
-    "historicSignificance": "Ducal court theatre that revolutionized European theatrical staging; home of the Meiningen Court Orchestra under Brahms and Strauss.",
+    "historicSignificance": "Ducal court theatre influential in nineteenth-century European stagecraft; its orchestra premiered Brahms's Fourth Symphony and was led by Richard Strauss.",
     "historicPremieres": [
-            {
-                  "title": "Symphony No. 4 in E Minor",
-                  "composer": "Johannes Brahms",
-                  "premiereYear": 1885,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Premiered by the Meiningen Court Orchestra conducted by the composer."
-            }
-      ]
+      {
+        "title": "Symphony No. 4 in E Minor",
+        "composer": "Johannes Brahms",
+        "premiereYear": 1885,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Johannes Brahms",
+        "details": "Premiered at the 1831 Meiningen Court Theatre (predecessor building destroyed by fire in 1908) by the Meiningen Court Orchestra conducted by the composer."
+      }
+    ]
   },
   {
     "id": "landestheater-coburg",
@@ -8071,12 +7491,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.landestheater-coburg.de/",
-    "description": "The historic ducal court theatre of the House of Saxe-Coburg and Gotha, situated on the Schlossplatz opposite Ehrenburg Palace. Duke Ernst II was himself an accomplished opera composer whose works were premiered here.",
+    "description": "Opened in 1840 on the Schlossplatz opposite Ehrenburg Palace, the Landestheater Coburg served as the ducal court theatre of the House of Saxe-Coburg and Gotha.",
     "inauguratedYear": 1840,
     "architect": "Carl Balthasar Harres",
     "architecturalStyle": "Neoclassical Ducal Residence Theatre",
     "capacity": "550 seats",
-    "historicSignificance": "Historic court theatre of the Saxe-Coburg and Gotha dynasty, closely tied to the British and Belgian royal houses."
+    "historicSignificance": "Nineteenth-century court theatre of the Saxe-Coburg and Gotha dynasty, closely connected with the British and Belgian royal houses and staging operas composed by Duke Ernst II."
   },
   {
     "id": "badisches-staatstheater-karlsruhe",
@@ -8089,11 +7509,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatstheater-karlsruhe.de/",
-    "description": "The historic Grand Ducal Court Theatre (Großherzogliches Hoftheater) of Baden. Renowned for its Badische Staatskapelle (founded in 1662) and as the host of the prestigious International Handel Festival (Internationale Händel-Festspiele).",
-    "inauguratedYear": 1808,
-    "historicSignificance": "Grand Ducal Court Theatre of Baden; historic home of Hermann Levi and Felix Mottl; international Handel Festival venue.",
+    "description": "Successor to the Grand Ducal Court Theatre of Baden (established 1808) and housed since 1975 in Helmut Bätzner's Modernist complex, the Badisches Staatstheater Karlsruhe includes the Badische Staatskapelle (founded 1662) and hosts the annual International Handel Festival (Internationale Händel-Festspiele).",
+    "inauguratedYear": 1975,
+    "historicSignificance": "Former Grand Ducal Court Theatre of Baden where conductors Hermann Levi and Felix Mottl worked; current venue of the International Handel Festival.",
     "capacity": "1,002 seats (Großes Haus) / 330 (Kleines Haus)",
-    "architecturalStyle": "Post-War Modernist Dual Theatre Complex"
+    "architecturalStyle": "Post-War Modernist Dual Theatre Complex",
+    "architect": "Helmut Bätzner"
   },
   {
     "id": "staatstheater-darmstadt",
@@ -8106,11 +7527,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatstheater-darmstadt.de/",
-    "description": "The historic Grand Ducal Court Theatre of Hesse-Darmstadt. Promoted by Grand Duke Ludewig I, a passionate musician whose court was an incubator for Carl Maria von Weber and Giacomo Meyerbeer under Abbé Vogler.",
-    "inauguratedYear": 1711,
-    "historicSignificance": "Grand Ducal Court Theatre of Hesse; early artistic home of Weber and Meyerbeer; landmark institution of post-war modernist architecture.",
+    "description": "Originating as the Grand Ducal Court Theatre of Hesse-Darmstadt (1711) and housed since 1972 in Rolf Prange's Modernist complex, the institution expanded under Grand Duke Ludewig I, a trained musician whose court supported the early studies of Carl Maria von Weber and Giacomo Meyerbeer under Abbé Vogler.",
+    "inauguratedYear": 1972,
+    "historicSignificance": "Former Grand Ducal Court Theatre of Hesse associated with Weber and Meyerbeer, now housed in a post-war Modernist complex.",
     "capacity": "956 seats (Großes Haus) / 482 (Kleines Haus)",
-    "architecturalStyle": "Modernist Brutalist Theatrical Complex"
+    "architecturalStyle": "Modernist Brutalist Theatrical Complex",
+    "architect": "Rolf Prange"
   },
   {
     "id": "staatstheater-kassel",
@@ -8123,11 +7545,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatstheater-kassel.de/",
-    "description": "Heir to one of Germany's oldest theatrical traditions, originating with the Ottoneum in 1603. In the 19th century it was the Kurfürstliches Hoftheater (Electoral Court Theatre) where composer and violinist Louis Spohr served as Generalmusikdirektor for 37 years, turning Kassel into a European musical capital.",
-    "inauguratedYear": 1568,
-    "historicSignificance": "Court theatre of Hesse-Kassel; center of Louis Spohr's pioneering orchestral conducting with baton and score.",
+    "description": "Continuing a theatrical lineage dating back to the 1603 Ottoneum and operating since 1959 in a Modernist building by Paul Bode and Ernst Brunding, the Kassel court theatre served in the 19th century as the Electoral Court Theatre. Composer and violinist Louis Spohr served there as general music director for 37 years.",
+    "inauguratedYear": 1959,
+    "historicSignificance": "Former court theatre of Hesse-Kassel where Louis Spohr conducted for 37 years and helped establish modern baton conducting from full score.",
     "capacity": "953 seats (Opernhaus) / 540 (Schauspielhaus)",
-    "architecturalStyle": "Post-War Modernist Asymmetric Theatre"
+    "architecturalStyle": "Post-War Modernist Asymmetric Theatre",
+    "architect": "Paul Bode & Ernst Brunding"
   },
   {
     "id": "hessisches-staatstheater-wiesbaden",
@@ -8140,12 +7563,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatstheater-wiesbaden.de/",
-    "description": "Commissioned as the Royal Court Theatre (Königliches Hoftheater) at the personal insistence and financial backing of German Emperor Kaiser Wilhelm II, who spent his annual May holidays in Wiesbaden. Features one of the most sumptuously gilded Neo-Rococo foyers in Europe and hosts the Internationale Maifestspiele.",
+    "description": "Built in 1894 as the Royal Court Theatre under the patronage and financial backing of German Emperor Wilhelm II, who attended performances during his annual May visits to Wiesbaden. Designed by Ferdinand Fellner and Hermann Helmer with a gilded Neo-Rococo foyer, the theatre hosts the annual Internationale Maifestspiele.",
     "inauguratedYear": 1894,
     "architect": "Ferdinand Fellner & Hermann Helmer",
     "architecturalStyle": "Neo-Baroque Imperial Court Theatre with Gilded Foyer",
     "capacity": "1,041 seats",
-    "historicSignificance": "Imperial court theatre of Kaiser Wilhelm II; pinnacle of Fellner & Helmer theatrical architecture; host of the May Festival."
+    "historicSignificance": "Imperial court theatre built for Emperor Wilhelm II by Fellner & Helmer and continuing home of the Wiesbaden May Festival."
   },
   {
     "id": "mecklenburgisches-staatstheater-schwerin",
@@ -8158,12 +7581,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.mecklenburgisches-staatstheater.de/",
-    "description": "The magnificent Grand Ducal Court Theatre of Mecklenburg-Schwerin, positioned on the Alter Garten opposite the fairy-tale Schwerin Castle. Home to the Mecklenburgische Staatskapelle, one of the oldest continuing orchestras in the world, founded in 1563.",
+    "description": "Inaugurated in 1886 on the Alter Garten opposite Schwerin Castle, the theatre served as the Grand Ducal Court Theatre of Mecklenburg-Schwerin. It houses the Mecklenburgische Staatskapelle, an orchestra founded in 1563.",
     "inauguratedYear": 1886,
     "architect": "Georg Daniel",
     "architecturalStyle": "Neo-Renaissance Ducal Court Theatre",
     "capacity": "540 seats",
-    "historicSignificance": "Grand Ducal court theatre of Mecklenburg; home to one of the world's oldest orchestras (founded 1563)."
+    "historicSignificance": "Former Grand Ducal Court Theatre of Mecklenburg-Schwerin and home to an orchestra founded in 1563."
   },
   {
     "id": "staatstheater-braunschweig",
@@ -8176,20 +7599,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.staatstheater-braunschweig.de/",
-    "description": "Founded in 1690 by Duke Anton Ulrich as one of the very first public court opera houses in Germany. Staged the world premiere of Johann Wolfgang von Goethe's Faust I in 1829 and the German premiere of Verdi's Il trovatore.",
-    "inauguratedYear": 1690,
-    "historicSignificance": "Ducal court theatre of Brunswick founded 1690; venue for the world premiere of Goethe's Faust Part I.",
+    "description": "Founded in 1690 by Duke Anton Ulrich of Brunswick-Wolfenbüttel and housed since 1861 in the Großes Haus designed by Carl Wolf and Heinrich Ahlburg (rebuilt after World War II), the institution is one of Germany's earliest public court opera houses. Its predecessor court theatre staged the world premiere of Johann Wolfgang von Goethe's Faust, Part One in 1829 and the first German performance of Verdi's Il trovatore in 1855.",
+    "inauguratedYear": 1861,
+    "historicSignificance": "Ducal court theatre of Brunswick founded in 1690 and site of the 1829 world premiere of Goethe's Faust, Part One.",
     "historicPremieres": [
-            {
-                  "title": "Faust, Part One",
-                  "composer": "Johann Wolfgang von Goethe",
-                  "premiereYear": 1829,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Historic first theatrical staging of Goethe's tragedy directed by August Klingemann."
-            }
-      ],
+      {
+        "title": "Faust, Part One",
+        "composer": "Johann Wolfgang von Goethe",
+        "premiereYear": 1829,
+        "type": "WORLD_PREMIERE",
+        "details": "Premiered at the predecessor ducal court theatre in Braunschweig prior to the 1861 Großes Haus; first theatrical staging of Goethe's tragedy, directed by August Klingemann."
+      }
+    ],
     "capacity": "896 seats (Großes Haus) / 297 (Kleines Haus)",
-    "architecturalStyle": "Neoclassical Ducal Theatre / Post-War Rebuild"
+    "architecturalStyle": "Neoclassical Ducal Theatre / Post-War Rebuild",
+    "architect": "Carl Wolf & Heinrich Ahlburg"
   },
   {
     "id": "national-opera-of-ukraine-kyiv",
@@ -8202,28 +7626,28 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera.com.ua/en",
-    "description": "The supreme flagship temple of Ukrainian opera, established in 1867. Housed in Victor Schröter's palatial Neo-Renaissance opera house on vulytsia Volodymyrska, celebrated for world-class acoustics, grand staging, and championing Ukrainian national opera by Mykola Lysenko alongside international canonical masterpieces.",
-    "inauguratedYear": 1867,
+    "description": "Established in 1867 and housed since 1901 in Victor Schröter's Neo-Renaissance theatre on Volodymyrska Street. The company performs international repertory alongside Ukrainian national operas by Mykola Lysenko and other Ukrainian composers.",
+    "inauguratedYear": 1901,
     "architect": "Victor Schröter",
     "architecturalStyle": "Neo-Renaissance with Gilded Neo-Classical Horseshoe Auditorium",
     "capacity": "1,650 seats",
-    "historicSignificance": "Flagship national opera house of Ukraine; cradle of Ukrainian grand opera and premier stage for Lysenko's Taras Bulba.",
+    "historicSignificance": "National opera house of Ukraine and central venue for Ukrainian national opera including Lysenko's Taras Bulba.",
     "historicPremieres": [
-            {
-                  "title": "Taras Bulba",
-                  "composer": "Mykola Lysenko",
-                  "premiereYear": 1924,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Landmark staging of Ukraine's definitive national epic opera, orchestrated by Levko Revutsky."
-            },
-            {
-                  "title": "Natalka Poltavka",
-                  "composer": "Mykola Lysenko",
-                  "premiereYear": 1936,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Iconic classical Ukrainian folk opera performed by the National Opera company."
-            }
-      ]
+      {
+        "title": "Taras Bulba",
+        "composer": "Mykola Lysenko",
+        "premiereYear": 1927,
+        "type": "HISTORIC_STAGING",
+        "details": "First Kyiv staging of Lysenko's historical opera (later revised and re-orchestrated by Levko Revutsky and Borys Lyatoshynsky in 1937)."
+      },
+      {
+        "title": "Natalka Poltavka",
+        "composer": "Mykola Lysenko",
+        "premiereYear": 1936,
+        "type": "HISTORIC_STAGING",
+        "details": "Production of Lysenko's Ukrainian folk-inspired opera by the National Opera company."
+      }
+    ]
   },
   {
     "id": "kharkiv-national-opera-ballet",
@@ -8236,21 +7660,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://kharkivopera.com.ua/en/",
-    "description": "One of the oldest operatic institutions in Ukraine, tracing its origins to 1780. Currently based in a monumental postmodern cultural complex with a floating cantilevered roof on Sumska Street, housing a massive 1,500-seat grand opera auditorium and vibrant repertory ensemble.",
-    "inauguratedYear": 1780,
+    "description": "Tracing its institutional origins to 1780 and established as a permanent Ukrainian state opera in 1925–1926, the Kharkiv company moved in 1991 into a Postmodern and Neo-Brutalist complex on Sumska Street designed by Serhiy Mirhorodsky with a cantilevered roof and a 1,500-seat main auditorium.",
+    "inauguratedYear": 1991,
     "architect": "Serhiy Mirhorodsky",
-    "architecturalStyle": "Monumental Postmodern & Neo-Brutalist Cantilevered Complex",
+    "architecturalStyle": "Postmodern & Neo-Brutalist Cantilevered Complex",
     "capacity": "1,500 seats",
-    "historicSignificance": "First permanent opera stage in Ukraine; premier cultural institution of eastern Ukraine.",
+    "historicSignificance": "Earliest permanent opera institution in Ukraine and principal opera house of eastern Ukraine.",
     "historicPremieres": [
-            {
-                  "title": "Zaporozhets za Dunayem (A Cossack Beyond the Danube)",
-                  "composer": "Semen Hulak-Artemovsky",
-                  "premiereYear": 1926,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Seminal staging of the beloved Ukrainian comic opera."
-            }
-      ]
+      {
+        "title": "Zaporozhets za Dunayem (A Cossack Beyond the Danube)",
+        "composer": "Semen Hulak-Artemovsky",
+        "premiereYear": 1926,
+        "type": "HISTORIC_STAGING",
+        "details": "Staged at the company's predecessor venue in Kharkiv prior to the 1991 opening of the current complex; notable repertory staging of Semen Hulak-Artemovsky's Ukrainian comic opera."
+      }
+    ]
   },
   {
     "id": "dnipro-academic-opera-ballet",
@@ -8263,12 +7687,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://opera-ballet.com.ua/",
-    "description": "The cultural pride of central Ukraine, inaugurated in 1974 on Dmytro Yavornytsky Avenue. Features an expansive 1,148-seat auditorium, state-of-the-art stage machinery, and an active year-round opera company celebrated for both Ukrainian classics and Verdi masterpieces.",
+    "description": "Inaugurated in 1974 on Dmytro Yavornytsky Avenue, the Dnipro theatre contains a 1,148-seat auditorium equipped with mechanical stage systems. Its resident company maintains a year-round repertory of Ukrainian operas and standard Italian works.",
     "inauguratedYear": 1974,
     "architect": "Boris Zhezherin",
     "architecturalStyle": "Late Soviet Modernist Theatre with Sculptural Facade",
     "capacity": "1,148 seats",
-    "historicSignificance": "Major cultural and operatic center of central Ukraine on the Dnieper River."
+    "historicSignificance": "Principal opera and ballet theatre of central Ukraine on the Dnieper River."
   },
   {
     "id": "donetsk-opera-ballet-theatre",
@@ -8281,12 +7705,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://donbassopera.ru/",
-    "description": "Historic cultural landmark of the Donbas region, inaugurated in 1941. Named in tribute to the legendary Ukrainian tenor Anatoliy Solovyanenko, the theatre is built in Soviet Classical style with Corinthian colonnades and a gilded horseshoe auditorium.",
+    "description": "Inaugurated in 1941 in Donetsk and later named after Ukrainian tenor Anatoliy Solovyanenko, the building features a Soviet Classical exterior with Corinthian colonnades and a gilded horseshoe auditorium.",
     "inauguratedYear": 1941,
     "architect": "Ludwig Kotovsky",
     "architecturalStyle": "Soviet Neo-Classical with Corinthian Colonnade",
     "capacity": "976 seats",
-    "historicSignificance": "Historic cultural institution of eastern Ukraine; artistic home of world-famous tenor Anatoliy Solovyanenko."
+    "historicSignificance": "Regional opera house of the Donbas region, closely associated with tenor Anatoliy Solovyanenko."
   },
   {
     "id": "state-opera-plovdiv",
@@ -8299,21 +7723,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operaplovdiv.bg/en/site/index",
-    "description": "Founded in 1953 in Europe's oldest continuously inhabited city (European Capital of Culture 2019). Renowned worldwide for staging the spectacular open-air Opera Open festival at the breathtaking 2nd-century Roman Theatre of Philippopolis alongside regular seasons in the Boris Christoff House of Culture.",
+    "description": "Founded in 1953 in Plovdiv, the company presents indoor seasons at the Boris Christoff House of Culture and open-air summer performances for the Opera Open festival in the 2nd-century Roman Theatre of Philippopolis.",
     "inauguratedYear": 1953,
     "architect": "Ancient Roman Theatre (2nd Century) & Boris Christoff Hall",
     "architecturalStyle": "Ancient Roman Marble Amphitheatre & Mid-Century Cultural Complex",
     "capacity": "3,000 (Roman Theatre) / 600 seats",
-    "historicSignificance": "Home of the international Opera Open festival in a preserved 2nd-century Roman Theatre; cultural crown of Plovdiv.",
+    "historicSignificance": "Bulgarian regional opera company known for staging its annual Opera Open festival in the 2nd-century Roman Theatre of Plovdiv.",
     "historicPremieres": [
-            {
-                  "title": "Opera Open Festival Highlights",
-                  "composer": "Giuseppe Verdi & Giacomo Puccini",
-                  "premiereYear": 2014,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Monumental open-air productions of Aida and Turandot amidst ancient Roman marble colonnades."
-            }
-      ]
+      {
+        "title": "Opera Open Festival Highlights",
+        "composer": "Giuseppe Verdi & Giacomo Puccini",
+        "premiereYear": 2014,
+        "type": "HISTORIC_STAGING",
+        "details": "Open-air productions of Verdi's Aida and Puccini's Turandot staged in the ancient Roman theatre."
+      }
+    ]
   },
   {
     "id": "state-opera-varna",
@@ -8326,21 +7750,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operavarna.com/?lang=en",
-    "description": "The premier Black Sea opera company, founded in 1947 and housed in Dabko Dabkov's magnificent Viennese Neo-Baroque theatre building on Independence Square. Central pillar of the Varna Summer International Music Festival (Bulgaria's oldest music festival, founded 1926).",
-    "inauguratedYear": 1947,
-    "architect": "Dabko Dabkov",
+    "description": "Founded in 1947, Bulgaria's main Black Sea opera company performs in the 1932 Viennese Neo-Baroque theatre on Independence Square completed by Dabko Dabkov and Zhelyazko Bogdanov after designs by Nikola Lazarov. The company participates regularly in the Varna Summer International Music Festival, established in 1926.",
+    "inauguratedYear": 1932,
+    "architect": "Nikola Lazarov, Dabko Dabkov & Zhelyazko Bogdanov",
     "architecturalStyle": "Viennese Neo-Baroque with Gilded Horseshoe Hall",
     "capacity": "600 seats",
-    "historicSignificance": "Principal opera house of the Bulgarian Black Sea coast; cornerstone of the Varna Summer International Music Festival.",
+    "historicSignificance": "Principal opera house of the Bulgarian Black Sea coast and regular participant in the Varna Summer International Music Festival.",
     "historicPremieres": [
-            {
-                  "title": "The Bartered Bride (Bulgarian Premiere)",
-                  "composer": "Bedřich Smetana",
-                  "premiereYear": 1947,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Inaugural performance of the Varna People's Opera conducted by Asen Naydenov."
-            }
-      ]
+      {
+        "title": "The Bartered Bride (Inaugural Production)",
+        "composer": "Bedřich Smetana",
+        "premiereYear": 1947,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural production of the Varna People's Opera on 7 September 1947, conducted by Ruslan Raychev."
+      }
+    ]
   },
   {
     "id": "state-opera-ruse",
@@ -8353,21 +7777,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.ruseopera.com/",
-    "description": "Located in \"Little Vienna\" on the Danube River, where Western opera was first performed in Bulgaria in 1891. Established as a state institution in 1949, it was the launching pad for legendary Bulgarian bass Nicolai Ghiaurov and hosted composer Dmitri Shostakovich during rehearsals of Katerina Ismailova.",
-    "inauguratedYear": 1949,
-    "architect": "Danubian Classicist Hall",
+    "description": "Housed in the historic Dohodno Zdanie completed in 1902 by architect Peter Paul Brang on Freedom Square, the Ruse State Opera was established as a state institution in 1949 in a city with organized musical societies dating to 1891. Bass Nicolai Ghiaurov began his stage career there, and Dmitri Shostakovich attended rehearsals for its 1965 production of Katerina Ismailova.",
+    "inauguratedYear": 1902,
+    "architect": "Peter Paul Brang",
     "architecturalStyle": "Central European Danubian Classical Revival",
     "capacity": "600 seats",
-    "historicSignificance": "Birthplace of professional operatic performance in Bulgaria; artistic cradle of legendary bass Nicolai Ghiaurov.",
+    "historicSignificance": "Site of the earliest Western opera performances in Bulgaria (1891) and early stage home of bass Nicolai Ghiaurov.",
     "historicPremieres": [
-            {
-                  "title": "Katerina Ismailova (Bulgarian Premiere)",
-                  "composer": "Dmitri Shostakovich",
-                  "premiereYear": 1965,
-                  "type": "NATIONAL_PREMIERE",
-                  "details": "Staged in the presence of Dmitri Shostakovich, who praised the Ruse ensemble as one of Europe's finest."
-            }
-      ]
+      {
+        "title": "Katerina Ismailova (Bulgarian Premiere)",
+        "composer": "Dmitri Shostakovich",
+        "premiereYear": 1965,
+        "type": "NATIONAL_PREMIERE",
+        "details": "Bulgarian national premiere attended by composer Dmitri Shostakovich during rehearsals."
+      }
+    ]
   },
   {
     "id": "state-opera-stara-zagora",
@@ -8380,12 +7804,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://operasz.bg/en",
-    "description": "Founded in 1925 as the very first provincial opera house in Bulgaria outside the capital. Known as the \"City of Poets and Opera\", Stara Zagora hosts the country's oldest annual Festival of Opera and Ballet Arts (founded 1967) in its handsome modern opera complex.",
-    "inauguratedYear": 1925,
-    "architect": "Boris Kamilarov",
+    "description": "Founded in 1925 as Bulgaria's first provincial opera company outside Sofia, the Stara Zagora opera occupies a dedicated Modernist opera house inaugurated in 1971 (reopened in 2010 following reconstruction after a 1991 fire). Since 1967 it has hosted the annual Festival of Opera and Ballet Arts.",
+    "inauguratedYear": 1971,
+    "architect": "Mikhail Sokolovski, Boris Kamilarov & Tsanko Hadzhizhistoychev",
     "architecturalStyle": "Modernist European Hall with Symmetrical Wings",
-    "capacity": "750 seats",
-    "historicSignificance": "First opera company founded outside Sofia; host of Bulgaria's Festival of Opera and Ballet Arts since 1967."
+    "capacity": "605 seats",
+    "historicSignificance": "First opera company established outside Sofia and host of Bulgaria's annual Festival of Opera and Ballet Arts since 1967."
   },
   {
     "id": "state-opera-burgas",
@@ -8398,12 +7822,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://operabourgas.com/en/",
-    "description": "Major cultural institution of the southern Bulgarian Black Sea coast, founded in 1955. Organizes the annual Emil Tchakarov Summer Music Holidays in the city's open-air seaside theatre, named after the renowned conductor who was born in Burgas.",
-    "inauguratedYear": 1955,
-    "architect": "Black Sea Municipal Hall",
+    "description": "Founded in 1955, State Opera Burgas moved into its current modernist theatre building on 22 May 1983 and serves as the principal opera institution on Bulgaria's southern Black Sea coast. Each summer it organizes the Emil Tchakarov Music Holidays in the city's open-air seaside theatre, named in honor of the Burgas-born conductor.",
+    "inauguratedYear": 1983,
     "architecturalStyle": "Post-War Modernist Maritime Auditorium",
-    "capacity": "700 seats",
-    "historicSignificance": "Southern Black Sea opera center; home of the Emil Tchakarov Summer Music Festival."
+    "capacity": "750+ seats",
+    "historicSignificance": "Southern Bulgarian Black Sea opera company and organizer of the Emil Tchakarov Summer Music Festival."
   },
   {
     "id": "romanian-national-opera-timisoara",
@@ -8415,21 +7838,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 21.2261,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "description": "Housed in the monumental Palace of Culture overlooking Victory Square, built in 1875 by celebrated theatre architects Fellner & Helmer. In December 1989, the balcony of this very opera house served as the focal point where the Romanian Revolution proclaimed Timișoara the first city free of communism.",
+    "description": "Housed in the Palace of Culture overlooking Victory Square, the theatre was built in 1875 by Viennese architects Ferdinand Fellner and Hermann Helmer. In December 1989, demonstrators used the building's balcony to proclaim Timișoara free of communist rule during the Romanian Revolution.",
     "inauguratedYear": 1875,
     "architect": "Ferdinand Fellner & Hermann Helmer (reconstructed Duiliu Marcu)",
-    "architecturalStyle": "Renaissance Revival with Monumental Neo-Byzantine Facade",
-    "capacity": "650 seats",
-    "historicSignificance": "Fellner & Helmer opera monument; historic balcony cradle of the 1989 Romanian Revolution; European Capital of Culture 2023.",
+    "architecturalStyle": "Renaissance Revival with Neo-Byzantine Facade",
+    "capacity": "686 seats",
+    "historicSignificance": "1875 Fellner & Helmer theatre whose balcony served as a focal point of the 1989 Romanian Revolution.",
     "historicPremieres": [
-            {
-                  "title": "Aida (Inaugural Opera)",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1947,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Gala performance inaugurating the Romanian State Opera of Timișoara."
-            }
-      ]
+      {
+        "title": "Aida (Inaugural Opera)",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1947,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural performance establishing the Romanian State Opera of Timișoara."
+      }
+    ]
   },
   {
     "id": "romanian-national-opera-iasi",
@@ -8442,21 +7865,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.operaiasi.ro/en/events/",
-    "description": "Located in the historic capital of Moldavia inside the Vasile Alecsandri National Theatre, completed in 1896 by Viennese architects Fellner & Helmer. Universally celebrated as one of the most sumptuously gilded and acoustically pristine Neo-Rococo jewel boxes in Central and Eastern Europe.",
+    "description": "Occupying the Vasile Alecsandri National Theatre in Iași, completed in 1896 by Viennese architects Ferdinand Fellner and Hermann Helmer, the company operates in a Neo-Rococo and French Eclectic auditorium with gilded stucco decoration.",
     "inauguratedYear": 1896,
     "architect": "Ferdinand Fellner & Hermann Helmer",
-    "architecturalStyle": "High Viennese Neo-Rococo & French Eclectic Gilded Theatre",
+    "architecturalStyle": "Viennese Neo-Rococo & French Eclectic Gilded Theatre",
     "capacity": "740 seats",
-    "historicSignificance": "Fellner & Helmer masterpiece considered among Europe's most beautiful historic theatres; cultural heart of Romanian Moldavia.",
+    "historicSignificance": "Principal opera company of Romanian Moldavia, housed in an 1896 Fellner & Helmer theatre.",
     "historicPremieres": [
-            {
-                  "title": "Tosca (Inaugural Opera)",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1956,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Inaugural gala performance of the Iași Romanian State Opera conducted by Radu Botez."
-            }
-      ]
+      {
+        "title": "Tosca (Inaugural Opera)",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1956,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural performance of the Iași Romanian State Opera conducted by Radu Botez."
+      }
+    ]
   },
   {
     "id": "hungarian-opera-of-cluj",
@@ -8469,21 +7892,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://www.magyaropera.ro/",
-    "description": "The unique state-funded Hungarian-language opera house in Transylvania, founded in 1948. Operating in a distinctive Art Nouveau theatre built in 1910 by Géza Márkus, the company preserves and champions Hungarian and Central European operatic treasures by Ferenc Erkel, Béla Bartók, and Zoltán Kodály.",
-    "inauguratedYear": 1948,
+    "description": "Founded in 1948 as a state-funded Hungarian-language opera house in Transylvania, the company performs in a 1910 Art Nouveau theatre designed by Géza Márkus and Frigyes Spiegel. Its repertory emphasizes Hungarian and Central European operas by Ferenc Erkel, Béla Bartók, and Zoltán Kodály.",
+    "inauguratedYear": 1910,
     "architect": "Géza Márkus & Frigyes Spiegel",
     "architecturalStyle": "Hungarian Secessionist / Art Nouveau with Gilded Horseshoe",
-    "capacity": "860 seats",
-    "historicSignificance": "Premier Hungarian-language state opera company in Transylvania; champion of Erkel, Bartók, and Kodály.",
+    "capacity": "862 seats",
+    "historicSignificance": "State-supported Hungarian-language opera house in Transylvania, specializing in works by Erkel, Bartók, and Kodály.",
     "historicPremieres": [
-            {
-                  "title": "Hunyadi László",
-                  "composer": "Ferenc Erkel",
-                  "premiereYear": 1948,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Inaugural performance celebrating the founding of the Hungarian State Opera in Cluj."
-            }
-      ]
+      {
+        "title": "Hunyadi László",
+        "composer": "Ferenc Erkel",
+        "premiereYear": 1948,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural performance marking the founding of the Hungarian State Opera in Cluj."
+      }
+    ]
   },
   {
     "id": "brasov-opera",
@@ -8496,12 +7919,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://www.opera-brasov.ro/",
-    "description": "The musical jewel of southern Transylvania, founded in 1953 in the picturesque medieval Saxon city of Brașov. Housed on Strada Bisericii Române, the opera company hosts the prestigious annual Brașov International Opera and Ballet Festival.",
-    "inauguratedYear": 1953,
-    "architect": "Transylvanian Civic Hall",
-    "architecturalStyle": "Transylvanian Neo-Classical Auditorium",
-    "capacity": "450 seats",
-    "historicSignificance": "Transylvanian cultural center; home of the Brașov International Opera, Operetta and Ballet Festival."
+    "description": "Founded in 1953 in the Transylvanian city of Brașov, Opera Brașov occupies a Neo-Romanian cultural hall built between 1936 and 1938 on Strada Bisericii Române. The company presents regular opera, operetta, and ballet seasons.",
+    "inauguratedYear": 1938,
+    "architecturalStyle": "Neo-Romanian Civic Cultural Hall",
+    "capacity": "358 seats",
+    "historicSignificance": "Regional opera house of southern Transylvania and host of the annual Brașov International Opera, Operetta and Ballet Festival."
   },
   {
     "id": "oleg-danovski-national-opera-constanta",
@@ -8514,12 +7936,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
     "websiteUrl": "https://tnobconstanta.ro/",
-    "description": "Romania's principal Black Sea lyrical theatre, founded in 1957 in the ancient port of Tomis (Constanța). Renamed in honour of visionary Romanian choreographer and director Oleg Danovski, the company hosts the prestigious annual Black Sea International Festival of Opera and Ballet.",
-    "inauguratedYear": 1957,
-    "architect": "Black Sea Municipal Theatre",
+    "description": "Housed in a 1920s auditorium originally built for the Mircea cel Bătrân National College and adapted for professional theatre in 1951–1952, the Musical Theatre in Constanța was founded in 1957. The institution was later named in honor of Romanian choreographer and director Oleg Danovski.",
+    "inauguratedYear": 1952,
     "architecturalStyle": "Mid-Century Seaside Modernist Theatre",
-    "capacity": "500 seats",
-    "historicSignificance": "Black Sea cultural hub; named for master choreographer Oleg Danovski; host of the Black Sea Opera Festival."
+    "capacity": "431 seats",
+    "historicSignificance": "Romania's principal Black Sea lyric theatre and host of the annual Black Sea International Festival of Opera and Ballet."
   },
   {
     "id": "batumi-state-musical-centre",
@@ -8532,12 +7953,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
     "websiteUrl": "https://gobatumi.com/public/en",
-    "description": "The premier operatic house of the Autonomous Republic of Adjara on Georgia's Black Sea coast. Reconstructed in 2011 with an imposing classical colonnade, Spanish crystal chandeliers, and an acoustically refined 1,100-seat auditorium that hosts grand Georgian operas and international summer festivals.",
-    "inauguratedYear": 1993,
+    "description": "Serving as the main opera venue of Adjara on Georgia's Black Sea coast, the Batumi State Musical Centre (established 2004) occupies a 1953 Soviet-era building reconstructed and reopened in 2011 by Vakhtang Khmaladze with a classical colonnade and a 1,100-seat auditorium. It stages Georgian national operas alongside international repertoire and summer festivals.",
+    "inauguratedYear": 2011,
     "architect": "Vakhtang Khmaladze",
     "architecturalStyle": "Black Sea Neo-Classical Colonnade with Contemporary Auditorium",
     "capacity": "1,100 seats",
-    "historicSignificance": "Premier lyrical theatre of Adjara and the Georgian Black Sea riviera; prominent venue for Paliashvili and Italian repertory."
+    "historicSignificance": "Principal opera theatre of Adjara on the Georgian Black Sea coast, staging works by Zakaria Paliashvili and Italian repertory."
   },
   {
     "id": "kutaisi-opera-ballet-theatre",
@@ -8549,12 +7970,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 42.7042,
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
-    "description": "Founded in 1969 in Georgia's historic western capital. Named in honor of composer Meliton Balanchivadze (the father of modern Georgian art song and pioneer of Georgian classical music, whose son was choreographer George Balanchine). Adorned with bronze sculptural reliefs of legendary Georgian theatrical figures.",
+    "description": "Opened on 27 December 1969 in Kutaisi in western Georgia, the opera and ballet theatre was named in 1990 after composer Meliton Balanchivadze, pioneer of Georgian classical art song and father of choreographer George Balanchine. Its roof features thirteen sculptures by local sculptor Giorgi Kikvidze.",
     "inauguratedYear": 1969,
-    "architect": "Georgian Civic Theatre",
-    "architecturalStyle": "Soviet Classical with Traditional Georgian Bas-Reliefs",
-    "capacity": "550 seats",
-    "historicSignificance": "Second opera theatre in Georgia; named for Meliton Balanchivadze, founder of Georgian classical romance."
+    "architecturalStyle": "Soviet Classical Theatre with Roof Sculptures",
+    "capacity": "453 seats",
+    "historicSignificance": "Georgia's second opera house, named for composer Meliton Balanchivadze."
   },
   {
     "id": "benedict-music-tent-aspen",
@@ -8568,21 +7988,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.aspenmusicfestival.com/",
-    "description": "Founded in 1949, one of the premier classical music festivals in the world, set dramatically in the Colorado Rockies. Main performances take place at the 2,050-seat Michael Klein Music Tent (inaugurated 2000, dedicated in 2024 to honor Michael Klein; featuring curved birch acoustic reflectors and open sides spilling onto mountain lawns) and the 500-seat Joan and Irving Harris Concert Hall. Summer home to the Aspen Festival Orchestra, major concert operas, and international symphonic summits.",
+    "description": "Founded in 1949 in the Colorado Rocky Mountains, the festival centres on the 2,050-seat Michael Klein Music Tent (inaugurated in 2000 and dedicated in 2024), a tensile fabric structure with curved birch acoustic reflectors and open sides onto mountain lawns, alongside the 500-seat Joan and Irving Harris Concert Hall.",
     "inauguratedYear": 2000,
-    "architect": "Harry Weese (1965) / Cottle Carr Yaw Architects (2000)",
+    "architect": "Herbert Bayer & Fritz Benedict (1965) / Harry Teague Architects (2000)",
     "architecturalStyle": "Open-Air Tensile Acoustic Fabric Tent (Michael Klein Music Tent)",
     "capacity": "2,050 Pavilion seats (plus lawn) / 500 (Harris Hall)",
-    "historicSignificance": "Summer home to the Aspen Festival Orchestra; venue for monumental concert operas, vocal masterworks, and international symphonic summits in the Colorado Rockies.",
-    "historicPremieres": [
-            {
-                  "title": "Aspen Festival Grand Opera Series",
-                  "composer": "Various",
-                  "premiereYear": 2000,
-                  "type": "HISTORIC_STAGING",
-                  "details": "Showcases monumental symphonic-operatic works, Mahler symphonies, and oratorios co-programmed with the Aspen Opera Theater."
-            }
-      ]
+    "historicSignificance": "Summer residence of the Aspen Festival Orchestra and the Aspen Opera Theater, presenting concert operas and symphonic repertory."
   },
   {
     "id": "ravinia-festival-pavilion",
@@ -8597,13 +8008,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.ravinia.org/",
     "summerOrchestralResidency": "Chicago Symphony Orchestra (Summer Home since 1936)",
-    "description": "North America's oldest outdoor music festival and the official summer home of the Chicago Symphony Orchestra since 1936, set within a 36-acre park in Highland Park, Illinois. Features the 3,350-seat Pavilion and the historic Martin Theatre, hosting grand concert operas, vocal recitals, and symphonic masterworks.",
+    "description": "North America's oldest outdoor music festival, inaugurated in 1904 on a 36-acre park in Highland Park, Illinois, and the summer home of the Chicago Symphony Orchestra since 1936. Performances take place in the open-sided Pavilion (built in 1950 and later renovated to 2,840 seats, with surrounding lawn seating) and the Prairie-style Martin Theatre (1904).",
     "inauguratedYear": 1904,
-    "architect": "Peter Wight / Holabird & Root",
+    "architect": "Peter Weber (1904 park) / Holabird & Root (1950 Pavilion)",
     "architecturalStyle": "Open-Sided Summer Pavilion & Prairie-Style Hall",
-    "capacity": "3,350 Pavilion (plus 15,000 Lawn)",
-    "historicSignificance": "Summer home of the Chicago Symphony Orchestra since 1936; legendary host of Mozart opera cycles conducted by James Levine and summer opera-in-concert productions.",
-    "historicPremieres": []
+    "capacity": "2,840 Pavilion (formerly 3,350; plus lawn)",
+    "historicSignificance": "Summer home of the Chicago Symphony Orchestra since 1936; hosted Mozart concert-opera cycles conducted by James Levine and regular summer opera-in-concert productions."
   },
   {
     "id": "caramoor-venetian-theater",
@@ -8617,13 +8027,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://caramoor.org/",
-    "description": "An enchanting Mediterranean-style estate in Westchester County featuring the tented 1,500-seat Venetian Theater, framed by authentic Renaissance Greek marble columns and sunken Sunken Gardens.",
+    "description": "Located on a Mediterranean-style estate in Westchester County, New York, the summer festival centres on the tented 1,500-seat Venetian Theater, framed by Renaissance marble columns and sunken gardens.",
     "inauguratedYear": 1958,
-    "architect": "Walter & Lucie Rosen Estate",
     "architecturalStyle": "Estate Pavilion with Renaissance Architectural Colonettes",
     "capacity": "1,500 seats",
-    "historicSignificance": "Renowned for its landmark Bel Canto at Caramoor opera series (founded by Will Crutchfield), which revived forgotten Rossini, Donizetti, and Bellini masterpieces.",
-    "historicPremieres": []
+    "historicSignificance": "Site of the Bel Canto at Caramoor opera series founded by Will Crutchfield, dedicated to reviving neglected works by Rossini, Donizetti, and Bellini."
   },
   {
     "id": "hollywood-bowl",
@@ -8638,13 +8046,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.hollywoodbowl.com/",
     "summerOrchestralResidency": "Los Angeles Philharmonic (Summer Home since 1922)",
-    "description": "The iconic natural amphitheater carved into the Hollywood Hills, crowned by its world-famous concentric arched acoustical shell. Summer home of the Los Angeles Philharmonic since 1922.",
+    "description": "Opened in 1922 in a natural amphitheatre in the Hollywood Hills, the venue is marked by its concentric arched acoustic shell. It has served as the summer home of the Los Angeles Philharmonic since its inauguration.",
     "inauguratedYear": 1922,
     "architect": "Lloyd Wright (1927) / Allied Works Architecture (2004 Shell)",
-    "architecturalStyle": "Monumental Natural Amphitheater with Modernist Acoustic Shell",
+    "architecturalStyle": "Natural Amphitheater with Modernist Acoustic Shell",
     "capacity": "17,500 seats",
-    "historicSignificance": "Site of legendary summer operatic events led by Gustavo Dudamel, including fully staged and semi-staged productions of Carmen, Otello, Tosca, and Turandot under the stars.",
-    "historicPremieres": []
+    "historicSignificance": "Major American open-air orchestral venue; hosted staged and semi-staged summer operas under Gustavo Dudamel, including Carmen, Otello, Tosca, and Turandot."
   },
   {
     "id": "saratoga-performing-arts-center-spac",
@@ -8659,13 +8066,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://spac.org/",
     "summerOrchestralResidency": "The Philadelphia Orchestra (Summer Residency since 1966) & New York City Ballet",
-    "description": "Nestled within Saratoga Spa State Park, SPAC serves as the prestigious summer residency of The Philadelphia Orchestra and the New York City Ballet, presenting grand orchestral concerts, opera galas, and world-class classical programming in a scenic amphitheater setting.",
+    "description": "Opened in 1966 within Saratoga Spa State Park in New York, the modernist open-air amphitheatre and sloping lawn serve as the summer residency of The Philadelphia Orchestra and the New York City Ballet, presenting orchestral concerts and opera galas.",
     "inauguratedYear": 1966,
     "architect": "Vollmer Associates",
     "architecturalStyle": "Modernist Open-Air Amphitheater with Sloping Lawn",
     "capacity": "5,200 Amphitheater (plus 20,000 Lawn)",
-    "historicSignificance": "Summer residency of the Philadelphia Orchestra; stages monumental symphonic-choral works, opera galas, and concert operas.",
-    "historicPremieres": []
+    "historicSignificance": "Summer residency of The Philadelphia Orchestra, staging large-scale symphonic-choral works, opera galas, and concert operas."
   },
   {
     "id": "blossom-music-center",
@@ -8680,13 +8086,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.clevelandorchestra.com/",
     "summerOrchestralResidency": "The Cleveland Orchestra (Summer Home since 1968)",
-    "description": "The lush summer home of The Cleveland Orchestra nestled in the Cuyahoga Valley National Park, featuring an open-air curved wood-and-steel pavilion seating 5,700 under the roof and over 13,000 on the rolling lawn, presenting annual symphonic summits and opera in concert.",
+    "description": "Opened in 1968 in the Cuyahoga Valley National Park, the summer home of The Cleveland Orchestra features a curved wood-and-steel pavilion seating 5,700 under cover and over 13,000 on the surrounding lawn.",
     "inauguratedYear": 1968,
     "architect": "Peter van Dijk",
     "architecturalStyle": "Curved Steel Truss Fan Pavilion with Earth-Berm Lawn",
     "capacity": "5,700 Pavilion (plus 13,500 Lawn)",
-    "historicSignificance": "Summer festival home of The Cleveland Orchestra; features annual semi-staged opera productions and concert masterworks under world-class guest conductors.",
-    "historicPremieres": []
+    "historicSignificance": "Summer festival venue of The Cleveland Orchestra, presenting symphonic seasons alongside occasional concert and vocal-orchestral programs."
   },
   {
     "id": "sun-valley-pavilion",
@@ -8700,13 +8105,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://svmusicfestival.org/",
-    "description": "An architectural jewel in the Idaho Rockies, crowned by an undulating copper-clad permanent canopy suspended by massive cables, hosting the Sun Valley Music Festival.",
+    "description": "Inaugurated in 2008 in the Idaho Rockies, the pavilion pairs a copper-clad stage roof with a tensioned fabric canopy over the seating area and serves as the home of the Sun Valley Music Festival.",
     "inauguratedYear": 2008,
     "architect": "Ruscitto/Latham/Blanton Architectura / FTL Design",
     "architecturalStyle": "Tensile Cable-Suspended Copper Acoustic Canopy",
-    "capacity": "1,500 Pavilion (plus 4,000 Lawn)",
-    "historicSignificance": "Home to the largest privately funded free-admission classical music festival in the United States; features regular vocal and operatic masterworks with Metropolitan Opera soloists.",
-    "historicPremieres": []
+    "capacity": "1,500 Pavilion (~3,500–4,000 total with lawn)",
+    "historicSignificance": "Largest privately funded free-admission classical music festival in the United States, regularly featuring Metropolitan Opera soloists in concert works."
   },
   {
     "id": "walk-festival-hall-grand-teton",
@@ -8720,13 +8124,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://gtmf.org/",
-    "description": "An intimate, warmly resonant all-wood acoustic auditorium at the base of Jackson Hole Mountain Resort, hosting the Grand Teton Music Festival under Sir Donald Runnicles.",
+    "description": "Opened in 1974 at the base of Jackson Hole Mountain Resort in Wyoming, this all-wood concert hall houses the Grand Teton Music Festival under music director Donald Runnicles.",
     "inauguratedYear": 1974,
-    "architect": "Vince Lee & Paul McCollum",
+    "architect": "Bob Corbett",
     "architecturalStyle": "Alpine Timber Craftsman Concert Hall",
     "capacity": "780 seats",
-    "historicSignificance": "Gathers musicians from top international orchestras for an intensive summer retreat; features annual semi-staged operas (including Die Walküre, Fidelio, and Don Giovanni).",
-    "historicPremieres": []
+    "historicSignificance": "Summer orchestral retreat gathering musicians from international orchestras, presenting symphonic concerts as well as occasional concert and semi-staged opera performances."
   },
   {
     "id": "brevard-music-center",
@@ -8740,13 +8143,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.brevardmusic.org/",
-    "description": "A rustic open-sided pavilion nestled in the Blue Ridge Mountains of western North Carolina, serving as the heartbeat of the Brevard Music Center and Janiec Opera Company.",
+    "description": "Opened in 1964 in the Blue Ridge Mountains of western North Carolina, the open-sided timber pavilion serves as the principal performance venue for the Brevard Music Center and the Janiec Opera Company.",
     "inauguratedYear": 1964,
-    "architect": "Brevard Music Foundation",
     "architecturalStyle": "Open-Sided Mountain Timber Pavilion",
     "capacity": "1,800 seats",
-    "historicSignificance": "Home to the Janiec Opera Company, which presents three fully staged operatic productions every summer with full orchestra.",
-    "historicPremieres": []
+    "historicSignificance": "Summer home of the Janiec Opera Company, which stages three full-orchestra operatic productions each season."
   },
   {
     "id": "music-academy-west-granada",
@@ -8760,13 +8161,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://musicacademy.org/",
-    "description": "A historic Spanish Colonial Revival palace in downtown Santa Barbara, serving as the mainstage opera production venue for the prestigious Music Academy of the West summer festival.",
+    "description": "Housed in a 1924 Spanish Colonial Revival and Moorish proscenium theatre in downtown Santa Barbara, California, the venue hosts mainstage opera productions for the Music Academy of the West summer festival.",
     "inauguratedYear": 1924,
     "architect": "A.B. Rosenthal (1924) / Historic Restoration (2008)",
-    "architecturalStyle": "Spanish Colonial Revival & Moorish Proscenium Palace",
+    "architecturalStyle": "Spanish Colonial Revival & Moorish Proscenium Theatre",
     "capacity": "1,550 seats",
-    "historicSignificance": "Founded in 1947 by Lotte Lehmann, Otto Klemperer, and Ernest Bloch; mounts an annual fully staged summer opera featuring the world's most promising young professional vocal fellows.",
-    "historicPremieres": []
+    "historicSignificance": "Founded in 1947 by Lotte Lehmann, Otto Klemperer, and Ernest Bloch; mounts an annual fully staged summer opera showcasing young professional vocal fellows."
   },
   {
     "id": "marlboro-music-festival",
@@ -8780,13 +8180,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.marlboromusic.org/",
-    "description": "The secluded spiritual cradle of American chamber music in the Green Mountains of Vermont, founded in 1951 by Adolf Busch, Rudolf Serkin, and Marcel Moyse.",
-    "inauguratedYear": 1951,
-    "architect": "Marlboro College Campus",
+    "description": "Founded in 1951 in Vermont's Green Mountains by Adolf Busch, Rudolf Serkin, and Marcel Moyse, the summer festival presents public concerts in Persons Auditorium (opened in 1962) on the Marlboro campus.",
+    "inauguratedYear": 1962,
     "architecturalStyle": "New England Wood-Framed Concert Hall",
-    "capacity": "650 seats",
-    "historicSignificance": "The preeminent international incubator for classical chamber collaboration; where legendary master artists and emerging talents explore vocal and chamber masterworks.",
-    "historicPremieres": []
+    "capacity": "550 seats (up to 600)",
+    "historicSignificance": "Influential international summer residency for chamber music, pairing senior artists and emerging musicians in vocal and instrumental repertory."
   },
   {
     "id": "round-top-festival-institute",
@@ -8800,13 +8198,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://festivalhill.org/",
-    "description": "A breathtaking handcrafted wooden Gothic-Victorian concert hall rising out of the rural Texas countryside, painstakingly built by master carpenters under pianist James Dick.",
-    "inauguratedYear": 1983,
-    "architect": "James Dick / Local Artisan Guilds",
+    "description": "Founded in 1971 by pianist James Dick in rural Texas, the institute performs in its Gothic-Revival timber Festival Concert Hall (begun in 1981 and completed with its permanent stage in 1993), built by master carpenter Larry Birkelbach and local artisans under Dick's direction.",
+    "inauguratedYear": 1993,
+    "architect": "James Dick & Larry Birkelbach",
     "architecturalStyle": "Hand-Carved Gothic-Revival Timber Acoustic Hall",
     "capacity": "1,000 seats",
-    "historicSignificance": "Renowned for its world-class natural acoustics and European-style summer orchestral institute; stages vocal, choral, and symphonic masterworks.",
-    "historicPremieres": []
+    "historicSignificance": "Summer orchestral and chamber institute noted for its natural timber acoustics and performances of vocal, choral, and symphonic repertory."
   },
   {
     "id": "cabrillo-festival-contemporary-music",
@@ -8820,13 +8217,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://cabrillomusic.org/",
-    "description": "Home to America's longest-running and most celebrated festival dedicated exclusively to contemporary orchestral music, conducted by Marin Alsop and Cristian Măcelaru.",
+    "description": "Founded in 1963 and housed in the 1940 Mission Art Deco civic auditorium in Santa Cruz, the festival is the longest-running American orchestral festival devoted exclusively to contemporary music, led by conductors including Marin Alsop and Cristian Măcelaru.",
     "inauguratedYear": 1940,
     "architect": "Mark Daniels",
     "architecturalStyle": "Mission Art Deco Civic Auditorium",
-    "capacity": "1,800 seats",
-    "historicSignificance": "Recipient of 32 consecutive ASCAP Awards for adventurous programming; commissioned and premiered dozens of contemporary vocal, operatic, and orchestral compositions.",
-    "historicPremieres": []
+    "capacity": "~2,000 seats",
+    "historicSignificance": "Recipient of 32 consecutive ASCAP Awards for contemporary programming; has commissioned and premiered numerous vocal, operatic, and orchestral works."
   },
   {
     "id": "amphitheatre-fernand-lindsay-lanaudiere",
@@ -8840,13 +8236,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://lanaudiere.org/en/",
-    "description": "Canada's largest classical music festival, set in the serene woodlands of Quebec northeast of Montreal. Features an impressive 2,000-seat covered open-air acoustic amphitheater and expansive lawn.",
+    "description": "Opened in 1989 in the woodlands of Joliette northeast of Montreal, Canada's largest classical music festival centres on a 2,000-seat covered open-air acoustic amphitheatre with an adjoining lawn.",
     "inauguratedYear": 1989,
-    "architect": "Père Fernand Lindsay",
+    "architect": "Michel Gallienne (BBGL)",
     "architecturalStyle": "Open-Air Forest Amphitheater & Acoustic Canopy",
     "capacity": "2,000 Pavilion (plus 5,000 Lawn)",
-    "historicSignificance": "Summer home to the Orchestre Symphonique de Montréal and Orchestre Métropolitain; stages monumental concert operas and vocal gala productions.",
-    "historicPremieres": []
+    "historicSignificance": "Summer residence of the Orchestre Symphonique de Montréal and the Orchestre Métropolitain, presenting concert operas and vocal galas."
   },
   {
     "id": "banff-centre-eric-harvie-theatre",
@@ -8860,13 +8255,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.banffcentre.ca/",
-    "description": "The flagship performance hall of Canada's renowned alpine arts incubator in Banff National Park, fully revitalized with state-of-the-art acoustic treatment in 2021.",
+    "description": "Inaugurated in 1967 as the Eric Harvie Theatre within Banff National Park in Alberta and acoustically renovated in 2020 (reopening as the Jenny Belzberg Theatre), this alpine timber proscenium theatre serves as the main performance hall of the Banff Centre for Arts and Creativity.",
     "inauguratedYear": 1967,
-    "architect": "KPMB Architects (2021 Revitalization)",
+    "architect": "John Newton Woodworth (1967) / KPMB Architects (2020 Revitalization)",
     "architecturalStyle": "Contemporary Alpine Timber Performing Arts Proscenium",
     "capacity": "638 seats",
-    "historicSignificance": "World-renowned training ground and festival venue for Chamber Music and the Banff Centre Opera program, commissioning pioneering new North American opera productions.",
-    "historicPremieres": []
+    "historicSignificance": "Canadian summer training centre and festival venue for chamber music and the Banff Centre Opera program, commissioning new North American operatic works."
   },
   {
     "id": "theatre-antique-orange",
@@ -8880,13 +8274,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.choregies.fr/?lang=en",
-    "description": "One of the best-preserved Roman theatres in the world (UNESCO World Heritage), retaining its colossal 100-foot-tall acoustic stone wall (scaenae frons). Home to France's oldest opera festival, founded in 1869.",
+    "description": "Constructed in the 1st century AD and inscribed as a UNESCO World Heritage site, this Roman open-air theatre retains its 100-foot-tall stone stage wall (scaenae frons). Since 1869 it has hosted the Chorégies d'Orange, France's oldest opera festival.",
     "inauguratedYear": 100,
     "architect": "Imperial Roman Engineers (Reopened 1869)",
     "architecturalStyle": "1st-Century Imperial Roman Open-Air Amphitheater",
     "capacity": "8,300 seats",
-    "historicSignificance": "Home to the Chorégies d'Orange; renowned worldwide for monumental open-air grand opera productions staged against the historic statue of Emperor Augustus.",
-    "historicPremieres": []
+    "historicSignificance": "One of the best-preserved Roman theatres, hosting open-air grand opera productions staged before the ancient stage wall and statue of Emperor Augustus."
   },
   {
     "id": "verbier-festival-salle-des-combins",
@@ -8900,13 +8293,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://verbierfestival.com/en/",
-    "description": "The alpine cathedral of classical music high in the Swiss Valais Alps. A vast temporary acoustic concert pavilion constructed every summer at 1,500 meters altitude.",
-    "inauguratedYear": 2011,
-    "architect": "Verbier Festival Technical Guild",
+    "description": "Founded in 1994 at 1,500 meters altitude in the Swiss Valais Alps, the festival centres on the Salle des Combins, a semi-permanent demountable acoustic pavilion inaugurated in its current form in 2010.",
+    "inauguratedYear": 2010,
     "architecturalStyle": "High-Alpine Demountable Acoustic Festival Pavilion",
     "capacity": "1,500 seats",
-    "historicSignificance": "Gathers the world's supreme virtuosos (Argerich, Kissin, Maisky) and conductors (Rattle, Mehta) for all-star festival productions and landmark concert operas.",
-    "historicPremieres": []
+    "historicSignificance": "High-alpine summer festival bringing together international soloists (including Martha Argerich, Evgeny Kissin, and Mischa Maisky) and conductors (Simon Rattle, Zubin Mehta) for orchestral concerts and cast concert operas."
   },
   {
     "id": "gstaad-festival-tent",
@@ -8920,13 +8311,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.menuhin.ch/en",
-    "description": "A magnificent festival concert tent erected in the Saanenland valley of the Bernese Oberland, founded in 1957 by legendary violinist Yehudi Menuhin.",
-    "inauguratedYear": 1957,
-    "architect": "Menuhin Festival Foundation",
+    "description": "Founded in 1957 by violinist Yehudi Menuhin in the Saanenland valley of the Bernese Oberland, the festival centres on a tensioned-membrane Festival Tent erected in Gstaad (first introduced in 1989 and replaced by the current structure in 2000).",
+    "inauguratedYear": 2000,
+    "architect": "HP Gasser AG (2000 Tent)",
     "architecturalStyle": "Alpine Tensioned Fabric Concert Tent",
     "capacity": "2,000 seats",
-    "historicSignificance": "Hosts the Gstaad Festival Orchestra, presenting international opera stars (Jonas Kaufmann, Sonya Yoncheva) in fully cast concert operas and orchestral masterworks.",
-    "historicPremieres": []
+    "historicSignificance": "Home to the Gstaad Festival Orchestra, presenting international vocal soloists (including Jonas Kaufmann and Sonya Yoncheva) in cast concert operas and orchestral repertory."
   },
   {
     "id": "oper-im-steinbruch-st-margarethen",
@@ -8940,13 +8330,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.operimsteinbruch.at/en",
-    "description": "One of Europe's most spectacular open-air theatrical arenas, carved directly into a 2,000-year-old Roman limestone quarry near Lake Neusiedl (UNESCO World Heritage).",
+    "description": "Established in 1996 near Lake Neusiedl within a 2,000-year-old Roman limestone quarry (a UNESCO World Heritage landscape), the open-air arena uses the excavated cliff face as a natural amphitheatre.",
     "inauguratedYear": 1996,
-    "architect": "Esterházy Foundation / AllesWirdGut",
-    "architecturalStyle": "Monumental Open-Air Limestone Quarry Arena",
+    "architect": "AllesWirdGut (2009 Quarry Redesign)",
+    "architecturalStyle": "Open-Air Limestone Quarry Arena",
     "capacity": "4,700 seats",
-    "historicSignificance": "Renowned for colossal grand opera stagings (Aida, Turandot, Nabucco, Carmen) utilizing massive 7,000-square-meter natural stone cliffs as live theatrical sets.",
-    "historicPremieres": []
+    "historicSignificance": "Open-air summer opera venue staging large-scale repertory such as Aida, Turandot, Nabucco, and Carmen against 7,000 square meters of exposed limestone cliffs."
   },
   {
     "id": "wolkenturm-grafenegg-festival",
@@ -8961,13 +8350,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.grafenegg.com/en",
     "summerOrchestralResidency": "Tonkünstler-Orchester Niederösterreich (Resident since 2007)",
-    "description": "A stunning 23-meter-high open-air acoustic sculpture of concrete, steel, and glass ('Cloud Tower') rising dramatically within the 32-hectare historic castle park of Grafenegg Castle.",
+    "description": "Opened in 2007 within the 32-hectare park of Grafenegg Castle in Lower Austria, the Wolkenturm ('Cloud Tower') is a 23-meter-high deconstructivist open-air acoustic stage of concrete, steel, and glass facing a natural grass amphitheatre.",
     "inauguratedYear": 2007,
     "architect": "the next ENTERprise Architects",
     "architecturalStyle": "Deconstructivist Open-Air Acoustic Sculpture & Natural Amphitheater",
     "capacity": "1,750 seats (plus 300 Lawn)",
-    "historicSignificance": "Home of the Grafenegg Festival under artistic director Rudolf Buchbinder; summer residence of the Tonkünstler Orchestra with international guest orchestras and vocal galas.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the Grafenegg Festival under artistic director Rudolf Buchbinder and summer residence of the Tonkünstler Orchestra, hosting international guest orchestras and vocal galas."
   },
   {
     "id": "kkl-luzern-festival",
@@ -8982,13 +8370,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.lucernefestival.ch/en/",
     "summerOrchestralResidency": "Lucerne Festival Orchestra (Resident since 2003, with Berlin & Vienna Phil guest residencies)",
-    "description": "Jean Nouvel's lakeside architectural masterpiece, jutting over Lake Lucerne with a monumental cantilevered roof and Russell Johnson's world-benchmark acoustic concert hall.",
+    "description": "Inaugurated in 1998 on the shore of Lake Lucerne, the concert complex was designed by architect Jean Nouvel with a cantilevered roof and an acoustic concert hall engineered by Russell Johnson.",
     "inauguratedYear": 1998,
     "architect": "Jean Nouvel / Russell Johnson (Artec)",
-    "architecturalStyle": "High-Tech Lakeside Cantilevered Monumental Complex",
+    "architecturalStyle": "High-Tech Lakeside Cantilevered Concert Complex",
     "capacity": "1,898 seats",
-    "historicSignificance": "Founded in 1938 by Arturo Toscanini; permanent home of the Lucerne Festival Orchestra (famed for Claudio Abbado's legendary Mahler cycles and concert operas).",
-    "historicPremieres": []
+    "historicSignificance": "Founded in 1938 by Arturo Toscanini; serves as the home of the Lucerne Festival Orchestra, notably associated with Claudio Abbado's Mahler cycles and concert operas."
   },
   {
     "id": "royal-albert-hall-bbc-proms",
@@ -9002,13 +8389,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.bbc.co.uk/proms",
-    "description": "London's world-famous Italianate rotunda, opened by Queen Victoria in 1871 in memory of Prince Albert. Topped by a colossal wrought-iron and glazed dome and iconic fiberglass acoustic 'mushrooms'.",
+    "description": "Opened by Queen Victoria in 1871 in memory of Prince Albert, the Victorian Italianate rotunda in South Kensington is topped by a wrought-iron and glass dome fitted with suspended fiberglass acoustic diffusers.",
     "inauguratedYear": 1871,
     "architect": "Francis Fowke & Henry Young Darracott Scott",
     "architecturalStyle": "Victorian Renaissance Amphitheater & Iron-Glass Dome",
     "capacity": "5,272 seats",
-    "historicSignificance": "Home to the BBC Proms (the world's largest classical music festival); stages annual Glyndebourne opera transfers and international semi-staged operatic productions.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the BBC Proms summer classical music festival, presenting annual semi-staged operas alongside Glyndebourne Festival transfers."
   },
   {
     "id": "snape-maltings-aldeburgh-festival",
@@ -9022,21 +8408,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://brittenpearsarts.org/",
-    "description": "A celebrated 19th-century Victorian barley malting complex converted into a world-class concert hall on the marshes of the River Alde, founded by Benjamin Britten and Peter Pears.",
+    "description": "Converted from a 19th-century Victorian barley malting complex on the marshes of the River Alde in Suffolk and opened in 1967, the concert hall serves as the principal venue of the Aldeburgh Festival, founded by Benjamin Britten and Peter Pears.",
     "inauguratedYear": 1967,
     "architect": "Arup Associates",
     "architecturalStyle": "Industrial Brick Heritage Conversion with Exposed Timber Roof",
     "capacity": "810 seats",
-    "historicSignificance": "The creative epicenter of Benjamin Britten; site of major 20th-century opera premieres including Britten's A Midsummer Night's Dream and Death in Venice.",
+    "historicSignificance": "Central venue of the Aldeburgh Festival from 1967 and site of the 1973 world premiere of Britten's Death in Venice.",
     "historicPremieres": [
-            {
-                  "title": "Death in Venice",
-                  "composer": "Benjamin Britten",
-                  "premiereYear": 1973,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Britten's final opera, premiered at Snape Maltings on 16 June 1973 conducted by Steuart Bedford."
-            }
-      ]
+      {
+        "title": "Death in Venice",
+        "composer": "Benjamin Britten",
+        "premiereYear": 1973,
+        "type": "WORLD_PREMIERE",
+        "details": "Britten's final opera, premiered at Snape Maltings on 16 June 1973 under conductor Steuart Bedford."
+      }
+    ]
   },
   {
     "id": "edinburgh-festival-theatre",
@@ -9050,13 +8436,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.eif.co.uk/",
-    "description": "Scotland's largest theatrical proscenium stage, built on the historic 1892 Empire Theatre site with a striking 1994 glass curtain wall facade on Nicolson Street.",
+    "description": "Inaugurated in 1994 on the site of the 1892 Empire Theatre on Nicolson Street, the venue combines a postmodern glass-curtain atrium with a restored historic proscenium auditorium holding Scotland's largest stage.",
     "inauguratedYear": 1994,
     "architect": "Law & Dunbar-Nasmith",
     "architecturalStyle": "Postmodern Glass Atrium with Historic Horseshoe Proscenium",
     "capacity": "1,915 seats",
-    "historicSignificance": "Flagship opera and dance stage of the Edinburgh International Festival; hosts visiting international companies from La Scala, Mariinsky, and Opéra de Paris.",
-    "historicPremieres": []
+    "historicSignificance": "Principal opera and dance venue of the Edinburgh International Festival, hosting visiting productions by companies including the Mariinsky Theatre alongside Scottish Opera and Scottish Ballet."
   },
   {
     "id": "longborough-festival-opera",
@@ -9070,13 +8455,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://lfo.org.uk/",
-    "description": "The 'English Country House Bayreuth' nestled in the rolling Cotswolds hills. Features an opera house with seats salvaged from London's Royal Opera House Covent Garden.",
-    "inauguratedYear": 1991,
+    "description": "With festival origins dating to 1991 in the Cotswolds, the converted barn opera house opened in 1998 and incorporates seating salvaged from London's Royal Opera House, Covent Garden, alongside a deep recessed orchestra pit modeled on Bayreuth.",
+    "inauguratedYear": 1998,
     "architect": "Martin & Lizzie Graham",
     "architecturalStyle": "Converted Barn Opera House with Deep Bayreuth-Style Orchestral Pit",
     "capacity": "500 seats",
-    "historicSignificance": "The only privately owned opera house in the UK to produce a complete Wagner Ring Cycle; renowned for intimate high-voltage stagings with 70-piece orchestras.",
-    "historicPremieres": []
+    "historicSignificance": "The first privately owned British opera house to stage a complete Wagner Ring Cycle (2013), accommodating a 70-piece orchestra in an intimate auditorium."
   },
   {
     "id": "teatro-antico-taormina",
@@ -9090,13 +8474,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://parconaxostaormina.com/",
-    "description": "One of the most breathtaking theatrical vistas on earth: an ancient 3rd-century BC Greco-Roman amphitheater carved into cliffs with a natural backdrop framed by Mount Etna and the Ionian Sea.",
-    "inauguratedYear": 250,
+    "description": "Dating to the 3rd century BC and later rebuilt in the Roman period, this cliffside open-air amphitheatre in Sicily faces Mount Etna and the Ionian Sea.",
+    "inauguratedYear": -250,
     "architect": "Hellenistic Greek & Imperial Roman Builders",
     "architecturalStyle": "3rd-Century BC Greco-Roman Cliffside Open-Air Amphitheater",
     "capacity": "4,500 seats",
-    "historicSignificance": "Hosts the Taormina Arte Festival; stages international summer opera productions (including Norma, Cavalleria rusticana, and Madama Butterfly) against the steaming crater of Etna.",
-    "historicPremieres": []
+    "historicSignificance": "Principal venue of the Taormina Arte Festival, hosting summer open-air productions of operas including Norma, Cavalleria rusticana, and Madama Butterfly."
   },
   {
     "id": "sferisterio-di-macerata",
@@ -9110,13 +8493,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.sferisterio.it/en",
-    "description": "A unique neoclassical open-air stadium designed in 1829 for the historic ball game 'pallone col bracciale', framed by a 100-meter straight brick wall and 56 arcaded stone boxes.",
+    "description": "Designed in 1829 for the traditional ball game 'pallone col bracciale', this neoclassical open-air arena features a nearly 90-meter straight brick wall opposite an elliptical colonnade of 56 Doric columns supporting two tiers of boxes (104 boxes in total).",
     "inauguratedYear": 1829,
     "architect": "Ireneo Aleandri",
     "architecturalStyle": "Neoclassical Open-Air Elliptical Colonnade Arena",
     "capacity": "2,500 seats",
-    "historicSignificance": "Home to the Macerata Opera Festival since 1921 (when Aida was first mounted); renowned across Europe for superb natural acoustics and monumental visual productions.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the Macerata Opera Festival since a 1921 staging of Aida, noted for the natural acoustics of its curved colonnade and straight back wall."
   },
   {
     "id": "festival-dei-due-mondi-spoleto",
@@ -9130,13 +8512,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.festivaldispoleto.com/en",
-    "description": "The historic 1864 Italian horseshoe theatre serving as the primary opera stage for the world-renowned Festival dei Due Mondi (Festival of Two Worlds), founded in 1958 by composer Gian Carlo Menotti.",
+    "description": "An 1864 Italian horseshoe-plan theatre (Teatro Nuovo Gian Carlo Menotti) in Spoleto that serves as the principal indoor opera venue for the Festival dei Due Mondi (Festival of Two Worlds), founded in 1958 by composer Gian Carlo Menotti.",
     "inauguratedYear": 1864,
     "architect": "Ireneo Aleandri",
     "architecturalStyle": "Italian Neoclassical Gilt Horseshoe Opera House",
     "capacity": "800 seats",
-    "historicSignificance": "Founded to unite American and European arts cultures; premiere festival for historic opera revivals, chamber operas, and outdoor galas in the Piazza del Duomo.",
-    "historicPremieres": []
+    "historicSignificance": "Established to foster artistic exchange between Europe and the United States, presenting opera revivals, chamber operas, and outdoor concerts in the Piazza del Duomo."
   },
   {
     "id": "ravello-festival-villa-rufolo",
@@ -9150,13 +8531,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.fondazioneravello.com/",
-    "description": "A breathtaking cantilevered stage suspended 350 meters above the azure waters of the Amalfi Coast in the cliffside gardens of Villa Rufolo, where Richard Wagner envisioned the enchanted garden of Klingsor.",
+    "description": "A cantilevered open-air stage mounted 350 meters above the Amalfi Coast in the terraced 13th-century gardens of Villa Rufolo (inaugurated as a festival stage in 1953), a setting that inspired Richard Wagner's conception of Klingsor's garden for Parsifal.",
     "inauguratedYear": 1953,
     "architect": "Villa Rufolo Historic Enclave",
     "architecturalStyle": "Cliffside Open-Air Stage Suspended Over the Tyrrhenian Sea",
     "capacity": "800 seats",
-    "historicSignificance": "The 'City of Music'; stages the historic Dawn Concert (Concerto all'Alba) and Wagnerian orchestral and vocal festival programs.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the Ravello Festival since 1953, featuring annual Wagnerian orchestral and vocal programmes alongside the Concerto all'Alba (Dawn Concert)."
   },
   {
     "id": "festspielhaus-baden-baden",
@@ -9171,13 +8551,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.festspielhaus.de/en",
     "summerOrchestralResidency": "Berlin Philharmonic (Osterfestspiele 2013–2025) & SWR Symphony Orchestra",
-    "description": "Germany's largest opera and concert house (2,500 seats), seamlessly incorporating the historic 1904 neo-Baroque central railway station into a massive modern acoustic auditorium.",
+    "description": "Germany's largest opera and concert hall by seating capacity (2,500 seats), opened in 1998 by incorporating Baden-Baden's 1904 neo-Baroque former central railway station as its foyer alongside a new auditorium.",
     "inauguratedYear": 1998,
     "architect": "Wilhelm Holzbauer",
-    "architecturalStyle": "Neo-Baroque Railway Hall & Modernist High-Acoustic Auditorium",
+    "architecturalStyle": "Neo-Baroque Railway Hall & Modernist Acoustic Auditorium",
     "capacity": "2,500 seats",
-    "historicSignificance": "Host of world-renowned seasonal opera festivals; longtime summer residency for the Berlin Philharmonic and Valery Gergiev's Mariinsky opera company.",
-    "historicPremieres": []
+    "historicSignificance": "Presents seasonal opera and concert festivals and has served as a regular residency venue for the Berlin Philharmonic and visiting opera companies including the Mariinsky Theatre."
   },
   {
     "id": "dalhalla-amphitheater",
@@ -9191,13 +8570,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.dalhalla.se/en/",
-    "description": "One of the most extraordinary acoustical marvels in Scandinavia: an amphitheater built inside a disused limestone quarry 60 meters deep, surrounded by sheer rock walls and emerald-green water.",
+    "description": "An open-air amphitheater constructed inside a disused limestone quarry 60 meters deep near Rättvik, surrounded by steep rock walls and flooded quarry water.",
     "inauguratedYear": 1995,
-    "architect": "Margreta Dellefors / Dalhalla Guild",
-    "architecturalStyle": "Open-Air Limestone Quarry Chasm Amphitheater",
-    "capacity": "6,000 seats",
-    "historicSignificance": "Discovered by former opera singer Margreta Dellefors for its echo-free acoustic perfection rivaling ancient Greek theatres; stages grand opera (Wagner, Verdi) and symphonic masterworks.",
-    "historicPremieres": []
+    "architect": "Margareta Dellefors / Dalhalla Guild",
+    "architecturalStyle": "Open-Air Limestone Quarry Amphitheater",
+    "capacity": "5,400 seats (up to 6,000 with standing)",
+    "historicSignificance": "Developed for performance in the 1990s on the initiative of former opera singer Margareta Dellefors on account of its low-echo natural acoustics; stages operas by Wagner and Verdi alongside symphonic repertoire."
   },
   {
     "id": "grieghallen-bergen-festival",
@@ -9211,13 +8589,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.fib.no/en/",
-    "description": "A monumental wedge-shaped acoustic hall named in honor of composer Edvard Grieg. Home of the Bergen Philharmonic Orchestra and flagship venue of the Bergen International Festival.",
+    "description": "A wedge-shaped acoustic hall opened in 1978 and named after composer Edvard Grieg, serving as the home of the Bergen Philharmonic Orchestra and the main indoor venue of the Bergen International Festival.",
     "inauguratedYear": 1978,
     "architect": "Knud Munk",
     "architecturalStyle": "Nordic Structuralist Concert & Opera Hall",
-    "capacity": "1,610 seats (Griegsalen)",
-    "historicSignificance": "Heart of the Nordic region's largest performing arts festival (founded 1953); stages international opera productions and Norwegian premieres.",
-    "historicPremieres": []
+    "capacity": "1,638 seats (Griegsalen)",
+    "historicSignificance": "Central performance space of the Bergen International Festival (founded 1953), presenting international opera productions and premieres by Norwegian composers."
   },
   {
     "id": "krizanke-outdoor-theatre-ljubljana",
@@ -9231,13 +8608,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://ljubljanafestival.si/en/",
-    "description": "A former 13th-century monastery of the Teutonic Knights ingeniously transformed by legendary Slovenian architect Jože Plečnik into an acoustic open-air festival theatre.",
+    "description": "A former 13th-century monastery of the Teutonic Knights redesigned in the 1950s by Slovenian architect Jože Plečnik as an open-air festival theatre.",
     "inauguratedYear": 1956,
     "architect": "Jože Plečnik",
     "architecturalStyle": "Renaissance Monastery Courtyard with Sgraffito Motifs & Tensile Canopy",
     "capacity": "1,400 seats",
-    "historicSignificance": "Primary open-air stage of the international Ljubljana Festival; regularly presents international opera companies (Mariinsky, La Scala, Vienna) and symphonic galas.",
-    "historicPremieres": []
+    "historicSignificance": "Principal open-air venue of the Ljubljana Festival, hosting visiting opera companies (including productions from Milan, Vienna, and St. Petersburg) alongside orchestral concerts."
   },
   {
     "id": "palacio-carlos-v-alhambra-granada",
@@ -9251,13 +8627,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://granadafestival.org/en/",
-    "description": "The monumental 16th-century Renaissance palace built by Holy Roman Emperor Charles V directly inside the Moorish Alhambra fortress, featuring an open-air circular two-tiered colonnade courtyard.",
+    "description": "A Renaissance palace whose construction began in 1527 under Holy Roman Emperor Charles V within the Alhambra complex (roof completed in 1967), centered on an open-air circular courtyard with two tiers of colonnades.",
     "inauguratedYear": 1527,
     "architect": "Pedro Machuca",
     "architecturalStyle": "16th-Century High Renaissance Circular Colonnade Courtyard",
-    "capacity": "1,500 seats",
-    "historicSignificance": "Epicenter of the Festival Internacional de Música y Danza de Granada (dating to 1883); renowned for its open-air opera, flamenco, and symphonic concerts beneath the Andalusian sky.",
-    "historicPremieres": []
+    "capacity": "1,124 seats",
+    "historicSignificance": "Main venue of the Festival Internacional de Música y Danza de Granada (whose origins date to 1883), presenting open-air opera, orchestral concerts, and flamenco performances."
   },
   {
     "id": "castell-peralada-festival",
@@ -9271,13 +8646,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.festivalperalada.com/en/",
-    "description": "An open-air festival auditorium set within the park and medieval ramparts of the 14th-century Peralada Castle in Catalonia.",
+    "description": "An open-air summer auditorium situated within the grounds and medieval ramparts of the 14th-century Peralada Castle in Catalonia.",
     "inauguratedYear": 1987,
     "architect": "Mateu Family Estate",
     "architecturalStyle": "Castle Garden Open-Air Auditorium",
     "capacity": "1,700 seats",
-    "historicSignificance": "Catalonia's foremost summer opera festival, producing fully staged in-house opera productions with international stars (Domingo, Kaufmann, Netrebko).",
-    "historicPremieres": []
+    "historicSignificance": "Regional summer opera festival founded in 1987 that mounts fully staged in-house opera productions and vocal recitals with international soloists such as Plácido Domingo, Montserrat Caballé, and Jonas Kaufmann."
   },
   {
     "id": "teatro-del-lago-frutillar",
@@ -9291,13 +8665,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "REGIONAL_HOUSE",
     "seasonalOnly": false,
     "websiteUrl": "https://www.teatrodellago.cl/",
-    "description": "The southernmost international performing arts center on earth, built on pylons over the glacial waters of Lake Llanquihue with panoramic views of the snow-capped Osorno Volcano.",
+    "description": "Opened in 2010 in Frutillar in southern Chile, Teatro del Lago is constructed on pylons over Lake Llanquihue using native lenga and alerce timber. It serves as the permanent home of the Semanas Musicales de Frutillar, founded in 1968, and presents opera, ballet, and orchestral performances.",
     "inauguratedYear": 2010,
-    "architect": "Amerigo Burchi & Gerardo Köster",
-    "architecturalStyle": "Lakeside Native Timber (Lenga, Alerce) Acoustic Palace",
+    "architect": "Gerardo Köster & Gustavo Greene (completed by Amercanda / Bernd Haller)",
+    "architecturalStyle": "Lakeside Native Timber (Lenga, Alerce) Acoustic Hall",
     "capacity": "1,178 seats (Espacio Tronador)",
-    "historicSignificance": "Home to the historic Semanas Musicales de Frutillar (founded 1968); stages fully produced operas, ballet, and orchestral summits in Chilean Patagonia.",
-    "historicPremieres": []
+    "historicSignificance": "Southern Chilean performing arts venue housing the Semanas Musicales de Frutillar and Patagonian lyric productions."
   },
   {
     "id": "auditorio-claudio-santoro-campos-jordao",
@@ -9310,13 +8683,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "description": "An amphitheater nestled in the pine-covered Mantiqueira Mountains of São Paulo state, hosting Latin America's largest and most prestigious winter classical music festival.",
+    "description": "A concrete auditorium and amphitheater in the Mantiqueira Mountains of São Paulo state, opened in 1979 as the main venue for the Campos do Jordão Winter Music Festival.",
     "inauguratedYear": 1979,
     "architect": "Aflalo & Gasperini Arquitetos",
     "architecturalStyle": "Brutalist Concrete Mountain Amphitheater & Sculpture Park",
     "capacity": "814 seats",
-    "historicSignificance": "Founded in 1970; gathers Latin America's foremost orchestral fellows and guest conductors for intensive winter vocal, choral, and symphonic masterclasses and public concerts.",
-    "historicPremieres": []
+    "historicSignificance": "Centerpiece of the winter festival founded in 1970, bringing together student orchestral fellows and guest conductors for vocal, choral, and symphonic instruction and public concerts."
   },
   {
     "id": "teatro-juarez-guanajuato",
@@ -9330,13 +8702,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://festivalcervantino.gob.mx/?lan=en",
-    "description": "One of the most sumptuous opera houses in the Americas, built by Porfirio Díaz during Guanajuato's silver boom. Crowned by twelve bronze statues of the Muses and an opulent Orientalist auditorium.",
+    "description": "A theatre completed in 1903 under the administration of Porfirio Díaz during Guanajuato's silver-mining boom, featuring a Doric portico surmounted by bronze statues of the Muses and a Moorish Revival auditorium.",
     "inauguratedYear": 1903,
     "architect": "José Noriega & Antonio Rivas Mercado",
     "architecturalStyle": "Neoclassical Doric Portico with Moorish Revival Horseshoe Interior",
     "capacity": "902 seats",
-    "historicSignificance": "Inaugurated with Verdi's Aida in 1903; mainstage opera and classical anchor of the Festival Internacional Cervantino (Latin America's premier cultural festival).",
-    "historicPremieres": []
+    "historicSignificance": "Inaugurated in 1903 with Verdi's Aida; serves as the principal opera and concert venue for the annual Festival Internacional Cervantino."
   },
   {
     "id": "teatro-adolfo-mejia-cartagena",
@@ -9350,13 +8721,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://cartagenamusicfestival.com/?lang=en",
-    "description": "An Italianate opera jewel box constructed inside the ruins of the 1625 Church of La Merced within Cartagena's walled colonial city, featuring ceiling frescoes by Enrique Grau.",
+    "description": "An Italianate horseshoe-plan theatre built in 1911 within the structure of the 1625 Church of La Merced in Cartagena's walled historic center, featuring ceiling paintings by Enrique Grau.",
     "inauguratedYear": 1911,
     "architect": "Luis Felipe Jaspe",
     "architecturalStyle": "Caribbean Neoclassical Horseshoe Opera House",
     "capacity": "650 seats",
-    "historicSignificance": "Mainstage of the Cartagena International Music Festival; presents vocal masterworks, chamber operas, and classical dialogues between Europe and the New World.",
-    "historicPremieres": []
+    "historicSignificance": "Primary venue of the Cartagena International Music Festival, presenting vocal recitals, chamber operas, and repertoire linking European and Latin American traditions."
   },
   {
     "id": "kissei-bunka-hall-seiji-ozawa-matsumoto",
@@ -9371,13 +8741,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.ozawa-festival.com/en/",
     "summerOrchestralResidency": "Saito Kinen Orchestra (Resident Orchestra since 1992)",
-    "description": "The cultural epicenter of the Japanese Alps, home of the Seiji Ozawa Matsumoto Festival (formerly Saito Kinen Festival), founded by maestro Seiji Ozawa in 1992.",
+    "description": "A proscenium concert and opera hall in Matsumoto, Nagano Prefecture, opened in 1992 as the main venue of the Seiji Ozawa Matsumoto Festival (originally the Saito Kinen Festival), founded by conductor Seiji Ozawa.",
     "inauguratedYear": 1992,
-    "architect": "Matsumoto Municipal Prefecture",
     "architecturalStyle": "Contemporary Japanese Acoustic Proscenium Hall",
     "capacity": "2,000 seats",
-    "historicSignificance": "International destination for fully staged, multi-million-dollar opera productions (including Saito Kinen's legendary Oedipus Rex and Peter Grimes) with the Saito Kinen Orchestra.",
-    "historicPremieres": []
+    "historicSignificance": "Stages annual orchestral concerts and fully staged opera productions with the Saito Kinen Orchestra, notably including Stravinsky's Oedipus Rex and Britten's Peter Grimes."
   },
   {
     "id": "sapporo-concert-hall-kitara-pmf",
@@ -9391,13 +8759,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.pmf.or.jp/en/",
-    "description": "An acoustical vineyard-style masterpiece set within Nakajima Park in Hokkaido, hosting the Pacific Music Festival (PMF) founded in 1990 by Leonard Bernstein.",
+    "description": "A vineyard-plan concert hall finished in Hokkaido needle fir within Nakajima Park in Sapporo, opened in 1997 and serving as the main indoor venue for the Pacific Music Festival founded by Leonard Bernstein in 1990.",
     "inauguratedYear": 1997,
     "architect": "Hokkaido Engineering Consultants",
     "architecturalStyle": "Vineyard-Style Concert Hall Finished in Hokkaido Needle Fir",
     "capacity": "2,008 seats",
-    "historicSignificance": "Asia's premier international academy and festival for young classical artists; stages major symphonic-vocal concerts, Mahler symphonies, and open-air lawn galas.",
-    "historicPremieres": []
+    "historicSignificance": "Central stage for the Pacific Music Festival's educational academy and orchestral concerts, presenting symphonic-vocal repertoire, Mahler symphonies, and outdoor concerts."
   },
   {
     "id": "tongyeong-international-music-hall",
@@ -9411,13 +8778,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.timf.org/en/",
-    "description": "A magnificent maritime music hall perched on a cliff overlooking the Hallyeohaesang National Park, honoring avant-garde Korean-German composer Isang Yun.",
+    "description": "A coastal concert hall opened in 2013 on a cliff overlooking Hallyeohaesang National Park, established to commemorate the Korean-German composer Isang Yun.",
     "inauguratedYear": 2013,
     "architect": "Gansam Architects",
     "architecturalStyle": "Maritime Glass-and-Stone Curvilinear Concert Complex",
     "capacity": "1,300 seats",
-    "historicSignificance": "Host of the Tongyeong International Music Festival (directed by Unsuk Chin); a bridge between Asian contemporary opera, European modernism, and classical chamber masterworks.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the Tongyeong International Music Festival, which under artistic directors such as Unsuk Chin has programmed contemporary opera, European modernist repertoire, and chamber music."
   },
   {
     "id": "sidney-myer-music-bowl",
@@ -9431,13 +8797,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.artscentremelbourne.com.au/",
-    "description": "An iconic tensile acoustic canopy in the King's Domain parklands of Melbourne, heritage-listed as one of the world's pioneering cable-supported tensile structures.",
+    "description": "An open-air cable-supported tensile acoustic shell in the King's Domain parklands of Melbourne, opened in 1959 and heritage-listed as an early large-scale tensile roof structure.",
     "inauguratedYear": 1959,
     "architect": "Yuncken Freeman Griffiths & Simpson",
-    "architecturalStyle": "Pioneering Tensile Cable-Supported Aerodynamic Shell",
-    "capacity": "2,060 Pavilion (plus 10,000 Lawn)",
-    "historicSignificance": "Home to the Melbourne Symphony Orchestra's free summer festival series; stages monumental open-air opera galas, Carmina Burana, and Tchaikovsky spectacles under the southern sky.",
-    "historicPremieres": []
+    "architecturalStyle": "Tensile Cable-Supported Aerodynamic Shell",
+    "capacity": "2,030 Pavilion (plus 10,000 Lawn)",
+    "historicSignificance": "Summer outdoor venue for the Melbourne Symphony Orchestra, presenting free orchestral concerts, choral works such as Orff's Carmina Burana, and open-air opera programmes."
   },
   {
     "id": "bacchus-temple-baalbek-festival",
@@ -9451,13 +8816,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://baalbeck.org.lb/",
-    "description": "One of the grandest and best-preserved Roman temple sanctuaries in the world (UNESCO World Heritage), rising in the Beqaa Valley with 20-meter Corinthian columns.",
+    "description": "A 2nd-century AD Roman temple in the Beqaa Valley, part of the UNESCO World Heritage site of Baalbek and preserved with 20-meter Corinthian columns.",
     "inauguratedYear": 150,
     "architect": "Imperial Roman Architects (Antonine Dynasty)",
-    "architecturalStyle": "2nd-Century Imperial Roman Peripteral Temple Sanctuary",
+    "architecturalStyle": "2nd-Century Imperial Roman Peripteral Temple",
     "capacity": "3,000 seats",
-    "historicSignificance": "Host of the historic Baalbek Festival (founded 1955); stage for legendary operatic and vocal performances by Maria Callas, Fairuz, and the Paris Opera Ballet among Roman ruins.",
-    "historicPremieres": []
+    "historicSignificance": "Principal site of the Baalbek International Festival (founded 1955), which has hosted orchestral, vocal, and theatrical performances among the Roman ruins by artists including Elisabeth Schwarzkopf, Fairuz, and the Berlin Philharmonic."
   },
   {
     "id": "beiteddine-palace-festival",
@@ -9471,13 +8835,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.beiteddine.org",
-    "description": "The exquisite 19th-century palace of Emir Bashir Shihab II in the Chouf Mountains, featuring a monumental open-air courtyard framed by traditional Lebanese-Ottoman arcades.",
+    "description": "The early 19th-century palace of Emir Bashir Shihab II in the Chouf Mountains, centered on an open-air courtyard framed by Lebanese-Ottoman arcades.",
     "inauguratedYear": 1818,
     "architect": "Italian & Damascene Master Architects",
     "architecturalStyle": "19th-Century Lebanese-Ottoman Palace Courtyard",
     "capacity": "5,000 seats",
-    "historicSignificance": "Home to the Beiteddine Art Festival (founded 1985); stages international opera productions (Plácido Domingo, Roberto Alagna), symphonic concerts, and Arabic lyric theatre.",
-    "historicPremieres": []
+    "historicSignificance": "Venue of the Beiteddine Art Festival (founded 1985), presenting visiting opera productions (featuring soloists such as Plácido Domingo and Roberto Alagna), orchestral concerts, and Arabic lyric theatre."
   },
   {
     "id": "sultans-pool-jerusalem",
@@ -9490,13 +8853,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "description": "An ancient water basin dating to the Second Temple period and restored by Suleiman the Magnificent, converted into a dramatic open-air amphitheater at the foot of Mount Zion.",
+    "description": "An ancient water reservoir with origins in the Second Temple period, restored in 1536 under Ottoman Sultan Suleiman I and adapted as an open-air amphitheater at the foot of Mount Zion.",
     "inauguratedYear": 1536,
     "architect": "Ottoman Imperial Engineers (Suleiman the Magnificent)",
     "architecturalStyle": "Historic Open-Air Valley Amphitheater at the Foot of Mount Zion",
     "capacity": "6,000 seats",
-    "historicSignificance": "Mainstage for the Israeli Opera's summer open-air festival productions (Nabucco, Carmen, Tosca) staged with the illuminated Old City walls as backdrop.",
-    "historicPremieres": []
+    "historicSignificance": "Outdoor summer stage used by the Israeli Opera for open-air opera galas and concert programmes beside the Old City walls."
   },
   {
     "id": "mann-center-philadelphia",
@@ -9511,13 +8873,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://highmarkmann.org/",
     "summerOrchestralResidency": "The Philadelphia Orchestra (Summer Home since 1930s / Fairmount Park)",
-    "description": "Situated in Fairmount Park, The Mann Center serves as the premier summer home of The Philadelphia Orchestra, featuring the TD Pavilion and open-air lawn overlooking the Philadelphia skyline, hosting full-scale concert opera and orchestral galas.",
+    "description": "An open-air pavilion and lawn amphitheater in Fairmount Park, opened in 1976 as the summer home of The Philadelphia Orchestra and a venue for orchestral concerts and concert performances of opera.",
     "inauguratedYear": 1976,
-    "architect": "Skidmore, Owings & Merrill (SOM)",
-    "architecturalStyle": "Soaring Cedar & Steel Open-Air Acoustic Pavilion",
+    "architect": "John H. MacFadyen & Alfredo DeVido",
+    "architecturalStyle": "Cedar & Steel Open-Air Acoustic Pavilion",
     "capacity": "4,500 Pavilion (plus 8,500 Lawn)",
-    "historicSignificance": "Summer residency of The Philadelphia Orchestra; presents annual symphonic masterworks, choral epics, and outdoor concert operas.",
-    "historicPremieres": []
+    "historicSignificance": "Annual summer residency venue for The Philadelphia Orchestra, hosting symphonic, choral, and concert-opera programmes."
   },
   {
     "id": "colorado-music-festival-chautauqua",
@@ -9532,13 +8893,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://coloradomusicfestival.org/",
     "summerOrchestralResidency": "Colorado Music Festival Orchestra (Resident Festival Orchestra under Peter Oundjian)",
-    "description": "A magnificent 1898 historic wooden barn-auditorium situated at the foot of Boulder's iconic Flatirons, renowned across the American West for its sublime natural string acoustics.",
+    "description": "An 1898 timber-frame auditorium at the base of the Flatirons in Boulder, designated a National Historic Landmark and noted for its natural acoustics for string and chamber ensembles.",
     "inauguratedYear": 1898,
-    "architect": "Franklin Hinman",
+    "architect": "F.E. Kidder & E.R. Rice",
     "architecturalStyle": "National Historic Landmark Rustic Timber Skeleton Barn",
-    "capacity": "1,200 seats",
-    "historicSignificance": "Home to the Colorado Music Festival under Peter Oundjian; stages summer orchestral masterworks, vocal residencies, and world premieres in the Rockies.",
-    "historicPremieres": []
+    "capacity": "1,313 seats",
+    "historicSignificance": "Summer home of the Colorado Music Festival, presenting orchestral repertoire, vocal residencies, and commissioned premieres."
   },
   {
     "id": "britt-pavilion-jacksonville",
@@ -9552,13 +8912,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://britt.org/",
-    "description": "An open-air hillside amphitheater set amongst majestic ponderosa pines on the historic estate of 1850s gold-rush pioneer photographer Peter Britt in southern Oregon.",
-    "inauguratedYear": 1963,
-    "architect": "Britt Festival Society",
+    "description": "An open-air hillside amphitheater built among ponderosa pines on the former estate of 1850s photographer Peter Britt in southern Oregon; the festival was founded here in 1963 on a temporary stage before the permanent pavilion opened in 1978.",
+    "inauguratedYear": 1978,
+    "architect": "Gary Afseth",
     "architecturalStyle": "Natural Mountain Hillside Amphitheater & Timber Stage",
     "capacity": "2,200 seats",
-    "historicSignificance": "The Pacific Northwest's premier outdoor classical festival; home to the Britt Festival Orchestra under Teddy Abrams, commissioning groundbreaking symphonic-vocal works.",
-    "historicPremieres": []
+    "historicSignificance": "Long-running outdoor summer music festival in southern Oregon and home to the Britt Festival Orchestra, which performs orchestral concerts and commissions new symphonic and vocal works."
   },
   {
     "id": "green-music-center-weill-hall",
@@ -9572,13 +8931,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://gmc.sonoma.edu/",
-    "description": "A state-of-the-art vineyard concert hall in Sonoma Wine Country, engineered after Vienna's Musikverein, with rear walls that glide open completely to an expansive terraced lawn.",
+    "description": "A concert hall in Rohnert Park, California, opened in 2012, modeled acoustically on the shoebox proportions of Vienna's Musikverein and fitted with a retractable rear wall opening onto a terraced outdoor lawn.",
     "inauguratedYear": 2012,
     "architect": "William Rawn Associates / Lawrence Kirkegaard Acoustics",
     "architecturalStyle": "Vineyard European Shoebox Hall with Retractable Lawn Wall",
     "capacity": "1,400 Hall (plus 3,000 Lawn)",
-    "historicSignificance": "Summer retreat for premier international touring orchestras and vocal recitals, serving as summer home for the Santa Rosa Symphony in Northern California wine country.",
-    "historicPremieres": []
+    "historicSignificance": "Serves as a summer venue for touring orchestras and vocal recitals and as a summer residency site for the Santa Rosa Symphony."
   },
   {
     "id": "oregon-bach-festival",
@@ -9592,21 +8950,21 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://bachfest.uoregon.edu/",
-    "description": "The flagship performance hall of the Hult Center for the Performing Arts, home to America's most celebrated festival dedicated to J.S. Bach, founded by Helmuth Rilling and Royce Saltzman.",
+    "description": "The main performance hall of the Hult Center for the Performing Arts in Eugene, opened in 1982 and serving as the principal venue for the Oregon Bach Festival, founded by Helmuth Rilling and Royce Saltzman.",
     "inauguratedYear": 1982,
     "architect": "Hardy Holzman Pfeiffer Associates",
     "architecturalStyle": "Pacific Northwest Asymmetrical Acoustic Auditorium with Basketweave Ceiling",
     "capacity": "2,448 seats",
-    "historicSignificance": "Winner of a Grammy Award for Penderecki's Credo; premier American destination for monumental choral-vocal masterworks (Bach Passions, B Minor Mass, Handel oratorios).",
+    "historicSignificance": "Known for large-scale choral-orchestral performances—including Bach's Passions and Mass in B minor and Handel's oratorios—as well as its Grammy-winning recording of Krzysztof Penderecki's Credo.",
     "historicPremieres": [
-            {
-                  "title": "Credo",
-                  "composer": "Krzysztof Penderecki",
-                  "premiereYear": 1998,
-                  "type": "WORLD_PREMIERE",
-                  "details": "Commissioned by the Oregon Bach Festival; premiered on 11 July 1998 conducted by Helmuth Rilling."
-            }
-      ]
+      {
+        "title": "Credo",
+        "composer": "Krzysztof Penderecki",
+        "premiereYear": 1998,
+        "type": "WORLD_PREMIERE",
+        "details": "Jointly commissioned by the Oregon Bach Festival and the Internationale Bachakademie Stuttgart; premiered on 11 July 1998 conducted by Helmuth Rilling."
+      }
+    ]
   },
   {
     "id": "interlochen-kresge-auditorium",
@@ -9620,13 +8978,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.interlochen.org/",
-    "description": "An open-air pavilion on the serene shores of Green Lake in northern Michigan, serving as the cultural heart of America's foremost summer youth arts training institution.",
+    "description": "A covered open-air timber pavilion on the shore of Green Lake in northern Michigan, opened in 1948 as the principal concert venue of the Interlochen Center for the Arts.",
     "inauguratedYear": 1948,
-    "architect": "Interlochen Academy Architects",
     "architecturalStyle": "Lakeside Open-Air Timber Truss Pavilion",
     "capacity": "3,929 seats",
-    "historicSignificance": "Historic summer stage where generations of American orchestral players and opera singers launched their careers under conductors such as Howard Hanson and Van Cliburn.",
-    "historicPremieres": []
+    "historicSignificance": "Summer training and performance venue where generations of American orchestral musicians and singers have performed alongside musicians such as Howard Hanson and Van Cliburn."
   },
   {
     "id": "bethel-woods-center-arts",
@@ -9641,13 +8997,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "seasonalOnly": true,
     "websiteUrl": "https://www.bethelwoodscenter.org/",
     "summerOrchestralResidency": "New York Philharmonic (Summer Residency Partner)",
-    "description": "A magnificent open-air wooden pavilion set on the historic 800-acre site of the 1969 Woodstock Festival in the Catskill Mountains, hosting the New York Philharmonic's summer residency.",
+    "description": "An open-air timber-and-steel pavilion opened in 2006 on the site of the 1969 Woodstock Festival in New York's Catskill Mountains, hosting summer orchestral residencies including appearances by the New York Philharmonic.",
     "inauguratedYear": 2006,
     "architect": "Westlake Reed Leskosky",
     "architecturalStyle": "Craftsman Timber Curved Pavilion & Rolling Meadow",
     "capacity": "4,700 Pavilion (plus 10,000 Lawn)",
-    "historicSignificance": "Summer home to New York Philharmonic residency concerts, operatic galas, and classical vocal festivals in the upstate New York countryside.",
-    "historicPremieres": []
+    "historicSignificance": "Presents summer residency concerts by visiting orchestras, opera programmes, and vocal recitals in upstate New York."
   },
   {
     "id": "schleswig-holstein-musik-festival",
@@ -9661,13 +9016,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.shmf.de/en/",
-    "description": "Founded in 1986 by Leonard Bernstein, Justus Frantz, and Helmut Schmidt. Transforms historic northern German barns, manor estates, and shipyards into acoustic concert stages.",
+    "description": "A regional summer festival founded in 1986 by Justus Frantz, Helmut Schmidt, and Leonard Bernstein, staging concerts across historic barns, manor estates, churches, and industrial spaces in northern Germany.",
     "inauguratedYear": 1986,
     "architect": "Historic Manor Estates & Rustic Equestrian Halls",
     "architecturalStyle": "Historic Northern German Brick Barns & Country Estates",
     "capacity": "3,500 seats",
-    "historicSignificance": "One of the world's largest classical music festivals; home to the international SHMF Festival Orchestra, presenting major vocal, choral, and symphonic retrospectives.",
-    "historicPremieres": []
+    "historicSignificance": "One of Germany's largest annual classical music festivals and home to the international SHMF Festival Orchestra, presenting vocal, choral, and symphonic programmes."
   },
   {
     "id": "rheingau-musik-festival-kloster-eberbach",
@@ -9681,13 +9035,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.rheingau-musik-festival.de/",
-    "description": "A 12th-century Romanesque and Gothic Cistercian monastery set amongst the vineyards of the Rhine Valley (filming location for The Name of the Rose). Centerpiece of the Rheingau Festival.",
+    "description": "A 12th-century Romanesque and Gothic Cistercian abbey in the Rhine Valley vineyards near Eltville, serving as the central historic venue of the Rheingau Musik Festival.",
     "inauguratedYear": 1136,
     "architect": "Medieval Cistercian Monks (St. Bernard of Clairvaux)",
     "architecturalStyle": "12th-Century Romanesque Basilica & Gothic Lay Dormitory",
     "capacity": "1,400 seats (Basilika)",
-    "historicSignificance": "Famous for celestial natural stone acoustics; hosts the Rheingau Festival's opening concert, sacred choral masterpieces, and international vocal recitals.",
-    "historicPremieres": []
+    "historicSignificance": "Noted for the reverberant stone acoustics of its basilica and lay dormitory; hosts the Rheingau Musik Festival's opening concert alongside choral repertoire and vocal recitals."
   },
   {
     "id": "schloss-neuschwanstein-saengersaal",
@@ -9701,13 +9054,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": true,
     "websiteUrl": "https://www.neuschwanstein.de/englisch/tourist/index.htm",
-    "description": "The fabled Minstrels' Hall (Sängersaal) on the 4th floor of King Ludwig II's fairytale palace, modeled directly after the Wartburg from Wagner's Tannhäuser with wall frescoes depicting the Parzival legend.",
+    "description": "The Singers' Hall (Sängersaal) on the fourth floor of King Ludwig II's Neuschwanstein Castle, modeled on the Wartburg hall featured in Richard Wagner's Tannhäuser. Its walls are decorated with frescoes depicting scenes from the Arthurian epic Parzival.",
     "inauguratedYear": 1884,
     "architect": "Eduard Riedel & Christian Jank",
     "architecturalStyle": "High Romantic Neo-Romanesque Gilded Palace Hall",
     "capacity": "400 seats",
-    "historicSignificance": "Commissioned by King Ludwig II of Bavaria as a personal royal court sanctuary and monument to Richard Wagner; today hosts the exclusive Neuschwanstein Castle Concerts with chamber music and Wagnerian vocal recitals.",
-    "historicPremieres": []
+    "historicSignificance": "Architectural tribute to Richard Wagner's operas commissioned by King Ludwig II of Bavaria; since the late 20th century it has hosted seasonal chamber and vocal recitals."
   },
   {
     "id": "opernfestspiele-heidenheim",
@@ -9721,13 +9073,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.opernfestspiele.de/",
-    "description": "The open-air Knights' Hall inside the romantic medieval ruins of Hellenstein Castle, overlooking the Brenz River, hosting the Opernfestspiele Heidenheim under Marcus Bosch.",
+    "description": "An open-air performance space within the medieval Knights' Hall (Rittersaal) ruins of Hellenstein Castle overlooking the Brenz River, inaugurated as a festival stage in 1964 as home to the Opernfestspiele Heidenheim.",
     "inauguratedYear": 1964,
     "architect": "Medieval Staufer Castle Fortress",
     "architecturalStyle": "Open-Air Medieval Castle Ruins Courtyard",
     "capacity": "950 seats",
-    "historicSignificance": "Acclaimed European opera festival specializing in complete cycles of early Verdi operas and rarely staged bel canto gems, performed with the Stuttgart Philharmonic.",
-    "historicPremieres": []
+    "historicSignificance": "Annual summer opera festival specializing in early Verdi operas and rarely performed bel canto repertoire, presented in collaboration with the Stuttgart Philharmonic."
   },
   {
     "id": "festival-saint-denis-basilique",
@@ -9741,13 +9092,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://festival-saint-denis.com/fr/",
-    "description": "The royal necropolis of the Kings of France and the cradle of Gothic architecture (founded 1144 by Abbot Suger), hosting one of Europe's premier sacred and vocal music festivals.",
+    "description": "The burial church of the French monarchs and a foundational monument of early Gothic architecture (choir consecrated under Abbot Suger in 1144), serving as the principal venue of the Festival de Saint-Denis (founded 1969).",
     "inauguratedYear": 1144,
     "architect": "Abbot Suger & Master of Saint-Denis",
-    "architecturalStyle": "Early Gothic Cathedra & Pointed Arch Vaults",
+    "architecturalStyle": "Early Gothic Basilica & Pointed Arch Vaults",
     "capacity": "1,800 seats",
-    "historicSignificance": "Stages monumental oratorios, Requiems (Berlioz, Verdi, Mozart), and sacred operas conducted by international maestros with the Orchestre National de France.",
-    "historicPremieres": []
+    "historicSignificance": "Presents large-scale oratorios, liturgical settings such as the Requiems of Mozart, Berlioz, and Verdi, and concert performances of opera with ensembles including the Orchestre National de France."
   },
   {
     "id": "parc-chateau-florans-roque-antheron",
@@ -9761,13 +9111,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.festival-piano.com/",
-    "description": "The world capital of piano and keyboard mastery, featuring a custom acoustical shell erected beneath a canopy of 300-year-old plane trees in the park of Château de Florans in Provence.",
+    "description": "An open-air concert venue featuring a purpose-built acoustic shell beneath old plane trees in the grounds of the Château de Florans in Provence, established in 1981.",
     "inauguratedYear": 1981,
     "architect": "Paul Onoratini Estate",
     "architecturalStyle": "Open-Air Acoustic Shell Shaded by Historic Plane Trees",
     "capacity": "2,000 seats",
-    "historicSignificance": "International summit for keyboard and vocal recitalists, acclaimed for unique open-air acoustic clarity surrounded by cicadas and Provençal nature.",
-    "historicPremieres": []
+    "historicSignificance": "Major international summer festival for solo keyboard, chamber, and vocal recitals, noted for the acoustic clarity of its open-air parkland shell."
   },
   {
     "id": "festival-berlioz-la-cote-saint-andre",
@@ -9781,13 +9130,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.festivalberlioz.com/",
-    "description": "An open-air festival auditorium constructed inside the courtyard of the medieval castle overlooking the hometown where visionary French composer Hector Berlioz was born in 1803.",
-    "inauguratedYear": 1979,
-    "architect": "Medieval Savoyard Castle Fortress",
+    "description": "The 13th-century Château Louis XI (built c. 1260 for Philip I of Savoy) overlooking La Côte-Saint-André, the town where French composer Hector Berlioz was born in 1803; its courtyard houses a covered summer auditorium for the Festival Berlioz (founded in Lyon in 1979 and permanently relocated here in 1994).",
+    "inauguratedYear": 1260,
+    "architect": "Jacques de Saint-Georges",
     "architecturalStyle": "Medieval Castle Courtyard with Temporary Acoustic Shell",
     "capacity": "1,450 seats",
-    "historicSignificance": "The world's foremost festival dedicated to the symphonic and operatic works of Hector Berlioz (Les Troyens, Benvenuto Cellini, La Damnation de Faust).",
-    "historicPremieres": []
+    "historicSignificance": "An annual festival founded in 1979 and dedicated primarily to the symphonic, dramatic, and operatic works of Hector Berlioz, including Les Troyens, Benvenuto Cellini, and La Damnation de Faust."
   },
   {
     "id": "abbaye-saint-michel-cuxa-pablo-casals",
@@ -9801,13 +9149,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.festivalpablocasals.fr/",
-    "description": "A magnificent 10th-century Romanesque Benedictine abbey at the foot of Mount Canigou in the French Pyrenees, where legendary cellist Pablo Casals broke his self-imposed silence in 1950.",
+    "description": "A Benedictine abbey consecrated in 974 at the foot of Mount Canigou in the French Pyrenees, serving since the 1950s as a principal venue of the Pablo Casals Festival (founded in nearby Prades in 1950 when Casals resumed public performance after self-imposed exile).",
     "inauguratedYear": 974,
-    "architect": "Abbot Oliba & Benedictine Monks",
+    "architect": "Abbot Garí (974) / Abbot Oliba (11th c.)",
     "architecturalStyle": "Pre-Romanesque & Mozarabic Horseshoe Stone Basilica",
-    "capacity": "800 seats",
-    "historicSignificance": "Founded in 1950 by Pablo Casals to celebrate the bicentenary of J.S. Bach; one of the spiritual cradles of international chamber and vocal collaboration.",
-    "historicPremieres": []
+    "capacity": "600 seats",
+    "historicSignificance": "Venue of the Prades Festival founded by Pablo Casals in 1950 for the bicentenary of J.S. Bach's death, establishing an enduring annual gathering for chamber and vocal music."
   },
   {
     "id": "smetana-litomysl-castle",
@@ -9820,13 +9167,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "description": "The magnificent Renaissance arcade courtyard of Litomyšl Castle (UNESCO World Heritage), covered by a temporary acoustic roof. The castle brewery across the courtyard was the birthplace of Bedřich Smetana.",
+    "description": "The 16th-century Renaissance arcaded courtyard of Litomyšl Castle (a UNESCO World Heritage site), fitted seasonally with a retractable roof; the adjacent castle brewery was the birthplace of composer Bedřich Smetana.",
     "inauguratedYear": 1568,
     "architect": "Giovanni Battista Aostalli",
     "architecturalStyle": "High Renaissance Arcaded Courtyard with Sgraffito Envelopes",
     "capacity": "1,200 seats",
-    "historicSignificance": "The second-oldest music festival in the Czech Republic (founded 1949); Czech flagship for fully staged national operas (The Bartered Bride, Libuše, Rusalka).",
-    "historicPremieres": []
+    "historicSignificance": "Founded in 1949 as the second-oldest music festival in the Czech Republic, focusing on staged productions of Czech national operas including Smetana's The Bartered Bride and Libuše and Dvořák's Rusalka."
   },
   {
     "id": "rudolfinum-dvorak-hall-prague",
@@ -9840,13 +9186,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.dvorakovapraha.cz/en/",
-    "description": "Prague's supreme neo-Renaissance palace of music on the banks of the Vltava River, inaugurated in 1884 and home of the Czech Philharmonic. Antonín Dvořák conducted the orchestra's very first concert here in 1896.",
-    "inauguratedYear": 1884,
+    "description": "A neo-Renaissance concert building on the Vltava River in Prague, completed in 1884 and officially opened in February 1885, serving as home to the Czech Philharmonic, whose inaugural concert was conducted here by Antonín Dvořák in 1896.",
+    "inauguratedYear": 1885,
     "architect": "Josef Zítek & Josef Schulz",
-    "architecturalStyle": "Neo-Renaissance Gilt Acoustic Concert Palace",
+    "architecturalStyle": "Neo-Renaissance Gilt Acoustic Concert Hall",
     "capacity": "1,148 seats",
-    "historicSignificance": "Mainstage of the Dvořák Prague International Music Festival; presents international orchestras, vocal masterworks, and Dvořák's opera in concert.",
-    "historicPremieres": []
+    "historicSignificance": "Principal venue of the Dvořák Prague International Music Festival, presenting visiting orchestras, vocal repertoire, and concert performances of Dvořák's operas."
   },
   {
     "id": "mupa-budapest-bela-bartok-hall",
@@ -9860,13 +9205,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://mupa.hu/en",
-    "description": "A 21st-century acoustic marvel on the Danube River with computer-controlled variable acoustic chambers engineered by Russell Johnson, hosting the annual Budapest Wagner Days and Bartók Spring.",
+    "description": "A concert hall on the Danube River in Budapest, opened in 2005 with adjustable variable-acoustic chambers designed by acoustician Russell Johnson, hosting the annual Budapest Wagner Days and Bartók Spring.",
     "inauguratedYear": 2005,
     "architect": "Zoboki, Demeter & Partners / Russell Johnson",
-    "architecturalStyle": "Modernist Variable-Acoustic Concert Palace",
+    "architecturalStyle": "Modernist Variable-Acoustic Concert Hall",
     "capacity": "1,699 seats",
-    "historicSignificance": "Host of the Budapest Wagner Days led by Ádám Fischer; produces internationally renowned semi-staged Wagner Ring Cycles with supreme acoustical clarity.",
-    "historicPremieres": []
+    "historicSignificance": "Venue for the annual Budapest Wagner Days under conductor Ádám Fischer, notably presenting semi-staged cycles of Wagner's Der Ring des Nibelungen."
   },
   {
     "id": "warsaw-philharmonic-chopin-festival",
@@ -9880,13 +9224,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://festiwal.nifc.pl/en",
-    "description": "The historic national concert hall of Poland, home to the National Philharmonic Orchestra and the international 'Chopin and His Europe' festival organized by the Fryderyk Chopin Institute.",
+    "description": "The main concert hall of the Warsaw National Philharmonic (originally opened in 1901 and rebuilt after World War II), serving as a principal venue for the 'Chopin and His Europe' festival organized by the Fryderyk Chopin Institute.",
     "inauguratedYear": 1901,
-    "architect": "Władysław Marconi (1901) / Eugeniusz Szparkowski (1955)",
+    "architect": "Karol Kozłowski (1901) / Eugeniusz Szparkowski (1955)",
     "architecturalStyle": "Post-War Neoclassical Reconstructed Concert Hall",
     "capacity": "1,072 seats",
-    "historicSignificance": "Epicenter of the Chopin Festival, which presents forgotten 19th-century Polish operas, Bellini and Rossini bel canto titles on period instruments, and world-class piano concertos.",
-    "historicPremieres": []
+    "historicSignificance": "Hosts festival programmes pairing 19th-century Polish operas and bel canto works by Bellini and Rossini on period instruments with orchestral and concerto repertoire."
   },
   {
     "id": "sala-palatului-george-enescu-festival",
@@ -9900,13 +9243,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.festivalenescu.ro",
-    "description": "The grand 4,000-seat modernist convention and concert hall in central Bucharest, serving as the monumental mainstage for the biennial George Enescu Festival (one of Europe's largest classical summits).",
+    "description": "A 4,000-seat modernist auditorium in central Bucharest opened in 1960, serving as the largest concert venue of the biennial George Enescu Festival.",
     "inauguratedYear": 1960,
     "architect": "Horia Maicu & Tiberiu Ricci",
-    "architecturalStyle": "Mid-Century Modernist Monumental Amphitheater",
+    "architecturalStyle": "Mid-Century Modernist Concert Amphitheater",
     "capacity": "4,060 seats",
-    "historicSignificance": "Welcomes the world's greatest orchestras (Berlin Phil, Royal Concertgebouw, London Symphony) for marathon seasons featuring fully cast concert operas and 20th-century masterpieces.",
-    "historicPremieres": []
+    "historicSignificance": "Presents international visiting orchestras (including the Berlin Philharmonic, Royal Concertgebouw Orchestra, and London Symphony Orchestra) in festival seasons featuring concert performances of operas and 20th-century orchestral and vocal repertoire."
   },
   {
     "id": "dubrovnik-summer-festival-lovrijenac",
@@ -9920,13 +9262,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.dubrovnik-festival.hr/en/",
-    "description": "The breathtaking 11th-century cliffside fortress ('Gibraltar of Dubrovnik') perched 37 meters above the Adriatic, together with the Gothic-Renaissance atrium of the Rector's Palace.",
+    "description": "An open-air performance complex comprising Fort Lovrijenac, a cliffside fortress rising 37 meters above the Adriatic, and the Gothic-Renaissance atrium of the Rector's Palace in Dubrovnik.",
     "inauguratedYear": 1301,
     "architect": "Medieval Republic of Ragusa Engineers",
     "architecturalStyle": "Cliffside Medieval Fortress & Gothic-Renaissance Stone Atrium",
     "capacity": "600 seats",
-    "historicSignificance": "The Dubrovnik Summer Festival (founded 1950) turns the entire UNESCO-listed Old Town into an open-air theatrical stage for Shakespeare, Baroque chamber opera, and symphonic serenades.",
-    "historicPremieres": []
+    "historicSignificance": "Principal venues of the Dubrovnik Summer Festival (founded 1950), staging Baroque chamber operas, orchestral concerts, and spoken drama across the historic town."
   },
   {
     "id": "palacio-festivales-santander",
@@ -9940,13 +9281,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://festivalsantander.com/",
-    "description": "Francisco Javier Sáenz de Oiza's monumental maritime theater overlooking the Bay of Santander, home to the historic Festival Internacional de Santander (founded 1952).",
+    "description": "A postmodern theatre designed by Francisco Javier Sáenz de Oiza overlooking the Bay of Santander, opened in 1991 as the permanent home of the Festival Internacional de Santander (founded 1952).",
     "inauguratedYear": 1991,
     "architect": "Francisco Javier Sáenz de Oiza",
-    "architecturalStyle": "Postmodern Maritime Colonnade Proscenium Palace",
+    "architecturalStyle": "Postmodern Maritime Colonnade Proscenium Theatre",
     "capacity": "1,670 seats (Sala Argenta)",
-    "historicSignificance": "Northern Spain's premier summer classical festival, presenting grand opera productions, visiting international orchestras, and vocal recitals.",
-    "historicPremieres": []
+    "historicSignificance": "Principal venue of the summer festival in Cantabria, presenting staged opera productions, visiting orchestras, and vocal recitals."
   },
   {
     "id": "palacio-nacional-sintra-festival",
@@ -9959,13 +9299,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "description": "The historic medieval and Manueline royal palace in the misty mountains of Sintra, famous for its iconic twin conical chimneys and Manueline tilework, hosting Portugal's oldest music festival.",
+    "description": "A medieval and Manueline royal residence in Sintra, characterized by its twin conical kitchen chimneys and glazed tilework, serving as a historic setting for the Sintra Festival.",
     "inauguratedYear": 1415,
     "architect": "Portuguese Royal Master Masons",
     "architecturalStyle": "Gothic, Manueline, and Moorish Royal Palace Hall",
-    "capacity": "500 seats (Sala dos Cisnes)",
-    "historicSignificance": "Founded in 1957; stages romantic piano recitals, chamber operas, and vocal serenades across Sintra's UNESCO Romantic palaces and Quinta da Regaleira gardens.",
-    "historicPremieres": []
+    "capacity": "160 seats (Sala dos Cisnes)",
+    "historicSignificance": "Venue of Portugal's oldest summer music festival (founded 1957), presenting chamber operas, piano recitals, and vocal programmes across Sintra's historic palaces and estates."
   },
   {
     "id": "harpa-reykjavik-arts-festival",
@@ -9979,13 +9318,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.harpa.is/en/",
-    "description": "Iceland's crystalline cultural icon on the Reykjavik waterfront, enveloped by Olafur Eliasson's geometric glass facade inspired by basalt crystals, housing the fiery-red Eldborg concert hall.",
+    "description": "A waterfront concert and conference hall in Reykjavik opened in 2011, enclosed in a geometric glass facade designed by Olafur Eliasson and housing the main Eldborg concert auditorium.",
     "inauguratedYear": 2011,
     "architect": "Henning Larsen Architects & Olafur Eliasson / Artec",
-    "architecturalStyle": "Prismatic Basalt-Inspired Geometric Glass Palace",
+    "architecturalStyle": "Basalt-Inspired Geometric Glass Concert Hall",
     "capacity": "1,800 seats (Eldborg)",
-    "historicSignificance": "Home of the Iceland Symphony Orchestra and Icelandic Opera; mainstage of the biennial Reykjavik Arts Festival featuring contemporary opera and vocal premieres.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the Iceland Symphony Orchestra and Icelandic Opera; main venue of the biennial Reykjavik Arts Festival, featuring contemporary opera and vocal premieres."
   },
   {
     "id": "tivoli-concert-hall-copenhagen",
@@ -9999,13 +9337,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.tivoli.dk/en/",
-    "description": "The mid-century acoustic concert hall situated inside the historic 1843 Tivoli Gardens amusement park in central Copenhagen, featuring an aquarium foyer and garden-view acoustic hall.",
+    "description": "A 1956 modernist concert hall situated inside the 1843 Tivoli Gardens in central Copenhagen, incorporating an aquarium foyer and windows overlooking the park.",
     "inauguratedYear": 1956,
     "architect": "Frits Schlegel & Hans Hansen",
     "architecturalStyle": "Danish Modernist Glass-Fronted Park Concert Hall",
     "capacity": "1,692 seats",
-    "historicSignificance": "Home of the Tivoli Copenhagen Phil; hosts the Tivoli Summer Classical festival featuring world-famous opera stars and international symphony orchestras.",
-    "historicPremieres": []
+    "historicSignificance": "Home of the Tivoli Copenhagen Phil and main venue of the Tivoli Summer Classical Festival, presenting visiting symphony orchestras and international opera soloists."
   },
   {
     "id": "kuhmo-arts-centre-chamber-music",
@@ -10019,13 +9356,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://kuhmofestival.fi/en/",
-    "description": "An all-wood pine acoustic auditorium (Lentua Hall) in the boreal forests of eastern Finland near the Russian border, hosting one of the world's most prestigious summer chamber music festivals.",
+    "description": "A timber-lined acoustic auditorium (Lentua Hall) in eastern Finland, opened in 1993 as the principal indoor venue for the Kuhmo Chamber Music Festival.",
     "inauguratedYear": 1993,
     "architect": "Matti Heikkinen & Markku Komonen",
     "architecturalStyle": "Nordic Timber Minimalist Acoustic Hall",
     "capacity": "668 seats (Lentua Hall)",
-    "historicSignificance": "Founded in 1970 by cellist Seppo Kimanen; transforms a remote wilderness town into a fortnight-long non-stop festival of over 70 concerts with international master artists.",
-    "historicPremieres": []
+    "historicSignificance": "Centerpiece of the summer festival founded in 1970 by cellist Seppo Kimanen, presenting more than 70 chamber and vocal concerts each July."
   },
   {
     "id": "alpensia-concert-hall-pyeongchang",
@@ -10039,13 +9375,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://mpyc.kr/en/",
-    "description": "An alpine wooden concert hall set in the Taebaek Mountains of South Korea, built for the 2018 Winter Olympics and home to the prestigious PyeongChang Music Festival (Music in PyeongChang).",
+    "description": "A timber-interior concert hall opened in 2010 in the Taebaek Mountains of South Korea, serving as the principal venue for the Music in PyeongChang summer festival.",
     "inauguratedYear": 2010,
-    "architect": "Alpensia Resort Architecture",
+    "architect": "Samoo Architects & Planners",
     "architecturalStyle": "Alpine Sloped-Roof Acoustic Timber Auditorium",
     "capacity": "600 seats",
-    "historicSignificance": "South Korea's premier summer classical retreat (formerly directed by Myung-Wha Chung and Kyung-Wha Sun, currently by cellist Sung-Won Yang); features vocal and chamber masterworks.",
-    "historicPremieres": []
+    "historicSignificance": "Summer classical music festival directed successively by musicians including Myung-Wha Chung, Kyung-Wha Chung, and cellist Sung-Won Yang, presenting chamber, orchestral, and vocal repertoire."
   },
   {
     "id": "poly-theatre-beijing-music-festival",
@@ -10059,13 +9394,11 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.bmf.org.cn/en/",
-    "description": "The flagship performance theatre of the Beijing International Music Festival (BMF), founded in 1998 by conductor Long Yu as China's premier non-governmental international music festival.",
+    "description": "A proscenium theatre in Beijing originally opened in 1991 and reopened in October 2000 following major renovation, serving as the primary opera venue for the Beijing Music Festival (founded in 1998 by conductor Long Yu).",
     "inauguratedYear": 2000,
-    "architect": "British & Chinese Architectural Consortium",
     "architecturalStyle": "Contemporary Chinese Proscenium Opera & Concert Hall",
     "capacity": "1,428 seats",
-    "historicSignificance": "Pioneered the Chinese premieres of monumental Western operas, including China's first complete Wagner Ring Cycle and Berg's Lulu, alongside new Chinese opera commissions.",
-    "historicPremieres": []
+    "historicSignificance": "Site of the Chinese premieres of major 19th- and 20th-century European operas—including China's first complete cycle of Wagner's Der Ring des Nibelungen and Berg's Lulu—alongside newly commissioned Chinese operas."
   },
   {
     "id": "hong-kong-cultural-centre-concert-hall",
@@ -10079,13 +9412,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.hk.artsfestival.org/en/",
-    "description": "An iconic harborfront complex on Victoria Harbour, featuring an oval, 2,019-seat acoustic concert hall finished in high-grade oak, home to the annual Hong Kong Arts Festival (founded 1973).",
+    "description": "A modernist harbourfront performing arts complex on Victoria Harbour opened in 1989, housing a 2,019-seat oak-lined oval concert hall and serving as a main venue for the annual Hong Kong Arts Festival (founded 1973).",
     "inauguratedYear": 1989,
     "architect": "Architectural Services Department of Hong Kong",
-    "architecturalStyle": "Modernist Windowless Curvilinear Tile Fortress on Victoria Harbour",
+    "architecturalStyle": "Modernist Windowless Curvilinear Tile Complex on Victoria Harbour",
     "capacity": "2,019 seats (Concert Hall) / 1,734 (Grand Theatre)",
-    "historicSignificance": "Asia's premier international multi-arts festival; regularly commissions new Chinese-language chamber operas and hosts full touring seasons by European opera giants (Bavarian State Opera, Royal Opera).",
-    "historicPremieres": []
+    "historicSignificance": "Principal venue of the Hong Kong Arts Festival, which commissions new Chinese-language chamber operas and hosts touring productions by international ensembles including the Bavarian State Opera."
   },
   {
     "id": "adelaide-festival-theatre",
@@ -10099,13 +9431,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://www.adelaidefestival.com.au/",
-    "description": "The lyric flagship of the Adelaide Festival Centre on the banks of the River Torrens, opened in 1973 as the very first capital-city arts centre built in Australia.",
+    "description": "The principal lyric theatre of the Adelaide Festival Centre on the River Torrens, opened in 1973 as Australia's first multi-venue capital-city arts complex and main stage for the Adelaide Festival (founded 1960).",
     "inauguratedYear": 1973,
     "architect": "Hassell Architects",
     "architecturalStyle": "Brutalist Octagonal Acoustic Lyric Theatre",
-    "capacity": "1,981 seats",
-    "historicSignificance": "Home to the world-renowned Adelaide Festival; famed for producing monumental, exclusive Australian opera events (Glyndebourne's Saul, Brett Dean's Hamlet, The Golden Cockerel).",
-    "historicPremieres": []
+    "capacity": "2,000 seats",
+    "historicSignificance": "Main opera stage of the Adelaide Festival, presenting Australian premieres and festival productions such as Glyndebourne's staging of Handel's Saul, Brett Dean's Hamlet, and Rimsky-Korsakov's The Golden Cockerel."
   },
   {
     "id": "south-roman-theatre-jerash-festival",
@@ -10119,13 +9450,12 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
     "websiteUrl": "https://jerashfestival.jo",
-    "description": "A magnificent 1st-century AD Roman theatre in the ancient Decapolis city of Gerasa, featuring 32 steep tiers of limestone seating and an intact two-story scaenae frons with Corinthian columns.",
+    "description": "A 1st-century AD Roman theatre in the ancient city of Gerasa (modern Jerash), featuring 32 tiers of limestone seating and a two-storey scaenae frons articulated with Corinthian columns.",
     "inauguratedYear": 90,
     "architect": "Roman Imperial Engineers (Flavian Dynasty)",
     "architecturalStyle": "1st-Century Roman Limestone Amphitheater",
     "capacity": "3,000 seats",
-    "historicSignificance": "Heart of the annual Jerash Festival (founded 1981 by Queen Noor); celebrated for natural acoustic projection, hosting international tenors (Luciano Pavarotti, Andrea Bocelli) and Arab lyric spectacles.",
-    "historicPremieres": []
+    "historicSignificance": "Principal historic venue of the annual Jerash Festival (founded in 1981 under Queen Noor), noted for its natural acoustic projection and hosting international vocal recitals, orchestral concerts, and Arab musical theatre."
   },
   {
     "id": "altes-burgtheater-vienna",
@@ -10140,55 +9470,55 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "buildingStatus": "DEMOLISHED_LOST_SITE",
     "demolishedYear": 1888,
     "successorVenue": "Burgtheater on the Ringstraße (opened 1888)",
-    "description": "The legendary Imperial Court Theatre (K.K. Theater nächst der Burg) on Michaelerplatz, founded in 1741 by Empress Maria Theresa. It was the imperial stage of Vienna where Emperor Joseph II championed German Singspiel and Italian opera buffa, creating the crucible for Mozart and Gluck's historic operatic revolutions.",
+    "description": "Habsburg Imperial Court Theatre (K.K. Theater nächst der Burg) on Michaelerplatz, established in 1741 under Empress Maria Theresa. Under Emperor Joseph II it served as Vienna's primary court stage for both German Singspiel and Italian opera buffa.",
     "inauguratedYear": 1741,
-    "architect": "Peter Mollner & Nikolaus Pacassi",
+    "architect": "Jean Nicolas Jadot & Nikolaus Pacassi",
     "architecturalStyle": "Habsburg Imperial Court Box Theatre",
     "capacity": "Approx. 1,300 standing & seated",
-    "historicSignificance": "The historic cradle of Viennese Classical opera. Demolished in 1888 when the new Burgtheater opened on the Ringstraße. The historic footprint is today the Michaelerplatz rotunda of the Hofburg Palace.",
-    "historicalLineage": "Founded inside a former royal tennis court (Ballhaus) adjoining the Hofburg palace. Demolished in October 1888 after its farewell performance. Its artistic company transitioned directly into the monumental Gottfried Semper-designed Burgtheater on Vienna's Ringstraße.",
+    "historicSignificance": "Principal premiere venue for Viennese Classical opera by Gluck and Mozart; demolished in 1888 when the company moved to the new Burgtheater on the Ringstraße.",
+    "historicalLineage": "Adapted from a former royal tennis court (Ballhaus) adjoining the Hofburg palace. Following its final performance in October 1888, the building was demolished to complete the Michaelerplatz wing of the Hofburg, and its ensemble transferred to Gottfried Semper's new Burgtheater on the Ringstraße.",
     "historicPremieres": [
-            {
-                  "title": "Orfeo ed Euridice",
-                  "composer": "Christoph Willibald Gluck",
-                  "premiereYear": 1762,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Christoph Willibald Gluck",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Historic premiere of Gluck's 'reform opera', stripping away excessive vocal ornamentation in favor of dramatic truth.",
-                  "commissionContext": "Commissioned by imperial theatre intendant Count Giacomo Durazzo to celebrate Emperor Francis I's name day at the court."
-            },
-            {
-                  "title": "Die Entführung aus dem Serail",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1782,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Mozart's breakthrough German Singspiel triumph in Vienna, premiered 16 July 1782.",
-                  "commissionContext": "Commissioned by Emperor Joseph II to inaugurate his 'Nationalsingspiel' project, demonstrating that the German language was fully worthy of high operatic art alongside Italian."
-            },
-            {
-                  "title": "Le nozze di Figaro",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1786,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "World premiere conducted from the keyboard by Mozart on 1 May 1786.",
-                  "commissionContext": "Commissioned by Emperor Joseph II for the Imperial Court Theatre. Librettist Lorenzo Da Ponte and Mozart famously adapted Beaumarchais' politically explosive French play, stripping out overt anti-aristocratic sedition to satisfy imperial censors while retaining its subversive social critique."
-            },
-            {
-                  "title": "Così fan tutte",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1790,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Wolfgang Amadeus Mozart",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Mozart's final Italian opera buffa collaboration with Lorenzo Da Ponte, premiered on 26 January 1790.",
-                  "commissionContext": "Commissioned directly by Emperor Joseph II following the successful court revivals of Figaro. Produced on imperial court treasury funds without commercial box-office pressures."
-            }
-      ]
+      {
+        "title": "Orfeo ed Euridice",
+        "composer": "Christoph Willibald Gluck",
+        "premiereYear": 1762,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Christoph Willibald Gluck",
+        "patronageType": "ROYAL_COURT",
+        "details": "World premiere of Gluck's reform opera on 5 October 1762, reducing virtuosic vocal display in favor of continuous dramatic expression.",
+        "commissionContext": "Commissioned by imperial theatre intendant Count Giacomo Durazzo to celebrate Emperor Francis I's name day at court."
+      },
+      {
+        "title": "Die Entführung aus dem Serail",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1782,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wolfgang Amadeus Mozart",
+        "patronageType": "ROYAL_COURT",
+        "details": "World premiere of Mozart's German Singspiel on 16 July 1782.",
+        "commissionContext": "Commissioned for Emperor Joseph II's German-language court ensemble (Nationalsingspiel) to promote vernacular opera alongside Italian repertory."
+      },
+      {
+        "title": "Le nozze di Figaro",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1786,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wolfgang Amadeus Mozart",
+        "patronageType": "ROYAL_COURT",
+        "details": "World premiere on 1 May 1786, directed from the keyboard by Mozart.",
+        "commissionContext": "Commissioned for the Imperial Court Theatre; librettist Lorenzo Da Ponte and Mozart adapted Beaumarchais's banned French play by omitting overt political polemic to secure imperial censorship approval."
+      },
+      {
+        "title": "Così fan tutte",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1790,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Wolfgang Amadeus Mozart",
+        "patronageType": "ROYAL_COURT",
+        "details": "World premiere on 26 January 1790, the third and final collaboration between Mozart and Lorenzo Da Ponte.",
+        "commissionContext": "Commissioned by Emperor Joseph II following the 1789 revival of Le nozze di Figaro and funded by the imperial court theatre administration."
+      }
+    ]
   },
   {
     "id": "burgtheater-vienna",
@@ -10203,25 +9533,25 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "buildingStatus": "HISTORIC_MONUMENT",
     "websiteUrl": "https://www.burgtheater.at/en",
     "predecessorVenue": "Altes Burgtheater am Michaelerplatz (1741–1888)",
-    "description": "The monumental Austrian National Theatre on Vienna's Ringstraße, facing the Rathaus. Opened in 1888 as the direct physical and institutional successor to the Imperial Court Theatre (Altes Burgtheater) on Michaelerplatz, where Mozart premiered Figaro and Così fan tutte.",
+    "description": "Austrian National Theatre on Vienna's Ringstraße opposite the Rathaus, designed by Gottfried Semper and Karl von Hasenauer. Opened in 1888, it succeeded the Altes Burgtheater on Michaelerplatz as the home of the former imperial court ensemble.",
     "inauguratedYear": 1888,
     "architect": "Gottfried Semper & Karl von Hasenauer",
     "architecturalStyle": "Italian High Renaissance / Ringstraße Historicism",
     "capacity": "1,175 seated",
-    "historicSignificance": "Austria’s foremost national stage and institutional heir to the Habsburg Imperial Court Theatre. Designed by master opera-house architect Gottfried Semper, featuring ceiling frescoes by Gustav Klimt depicting ancient and Elizabethan theatre history.",
-    "historicalLineage": "Direct institutional successor to the Old Burgtheater at Michaelerplatz (1741–1888). While grand opera in Vienna shifted primarily to the Wiener Staatsoper in 1869, the Burgtheater retained vital operatic connections: designed by Semper (architect of Dresden's Semperoper), sharing scenic workshops at the Semperdepot, and premiering landmark incidental music by Viennese opera composers, notably Erich Wolfgang Korngold.",
+    "historicSignificance": "Institutional successor to the Habsburg Imperial Court Theatre; its Ringstraße building features foyer ceiling paintings by Gustav Klimt depicting historical theatrical scenes.",
+    "historicalLineage": "Succeeded the Old Burgtheater at Michaelerplatz (1741–1888). Although Vienna's primary opera stage moved to the Court Opera (now Wiener Staatsoper) in 1869, the Burgtheater shared scenic workshops at the Semperdepot and commissioned incidental music from opera composers including Erich Wolfgang Korngold.",
     "historicPremieres": [
-            {
-                  "title": "Much Ado About Nothing (Incidental Music Op. 11)",
-                  "composer": "Erich Wolfgang Korngold",
-                  "premiereYear": 1920,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Franz Schalk",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "World premiere of Korngold's complete theatrical incidental music for Shakespeare's comedy on 6 May 1920, composed the same year his opera masterpiece Die tote Stadt took the musical world by storm.",
-                  "commissionContext": "Commissioned by the Burgtheater under the directorship of Albert Heine. Korngold, Vienna's reigning young opera prodigy, expanded the score into a full chamber orchestral suite conducted by Vienna State Opera director Franz Schalk."
-            }
-      ]
+      {
+        "title": "Much Ado About Nothing (Incidental Music Op. 11)",
+        "composer": "Erich Wolfgang Korngold",
+        "premiereYear": 1920,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Erich Wolfgang Korngold",
+        "patronageType": "CIVIC_STATE",
+        "details": "Premiered by the Burgtheater ensemble at Schlosstheater Schönbrunn on 6 May 1920, conducted by the composer; written the same year as his opera Die tote Stadt.",
+        "commissionContext": "Originally composed in 1918–1919 and acquired for a Burgtheater production directed by Albert Heine; Korngold later arranged the incidental music into a concert suite."
+      }
+    ]
   },
   {
     "id": "palazzo-bardi-florence",
@@ -10234,24 +9564,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "description": "The historic residence of Count Giovanni de' Bardi along Via de' Bardi. In the late 16th century, the Florentine Camerata gathered here—a circle of humanists, poets, and musicians including Vincenzo Galilei, Giulio Caccini, and Ottavio Rinuccini. Seeking to recreate the emotional catharsis of Ancient Greek drama, they rejected complex polyphony and pioneered monody (expressive solo singing), laying the intellectual and musical foundations of opera.",
-    "inauguratedYear": 1573,
+    "description": "Fifteenth-century Florentine palace (built c. 1430s) owned by Count Giovanni de' Bardi at Via de' Benci 5, where the Florentine Camerata met in the 1570s and 1580s. This circle of humanists, poets, and musicians—including Vincenzo Galilei, Giulio Caccini, and Ottavio Rinuccini—advocated solo accompanied singing (monody) modeled on ancient Greek tragedy.",
+    "inauguratedYear": 1430,
     "architect": "Filippo Brunelleschi (attributed 15th-c. design)",
     "architecturalStyle": "Florentine Renaissance Palazzo & Humanist Academy",
     "capacity": "Private Aristocratic Salon (approx. 50 noble scholars)",
-    "historicSignificance": "Birthplace of the Florentine Camerata and operatic theory. Vincenzo Galilei conducted his revolutionary experiments in monodic singing here, demonstrating that a single expressive melodic line mirrored speech far more powerfully than choral polyphony.",
-    "historicalLineage": "Preserved today as a registered historical monument in Florence's Oltrarno quarter. When Count Bardi relocated to Rome in 1592, leadership of the operatic circle passed to Jacopo Corsi, who went on to finance and co-produce the first staged opera.",
+    "historicSignificance": "Meeting place of the Florentine Camerata, where Vincenzo Galilei's experiments with monody and critique of Renaissance polyphony shaped early operatic theory.",
+    "historicalLineage": "Preserved as a historic palace in Florence's Santa Croce district. After Count Bardi moved to Rome in 1592, patronage of the Florentine musical circle shifted to Jacopo Corsi.",
     "historicPremieres": [
-            {
-                  "title": "Il Conte Ugolino (Dante, Inferno XXXIII)",
-                  "composer": "Vincenzo Galilei",
-                  "premiereYear": 1582,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "Groundbreaking musical experiment performed by Vincenzo Galilei singing Dante's verse accompanied on the viola; proved that solo monody could convey visceral tragic pathos.",
-                  "commissionContext": "Commissioned and hosted by Count Giovanni de' Bardi for the Camerata meetings. Galilei's theoretical treatise Dialogo della musica antica et della moderna established the aesthetic blueprint for operatic recitative."
-            }
-      ]
+      {
+        "title": "Il Conte Ugolino (Dante, Inferno XXXIII)",
+        "composer": "Vincenzo Galilei",
+        "premiereYear": 1582,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "Early monodic setting of Dante's verse sung by Vincenzo Galilei with viol accompaniment before the Camerata.",
+        "commissionContext": "Hosted by Count Giovanni de' Bardi for Camerata gatherings alongside Galilei's treatise Dialogo della musica antica et della moderna (1581)."
+      }
+    ]
   },
   {
     "id": "palazzo-corsi-florence",
@@ -10264,24 +9594,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "description": "The aristocratic residence of Jacopo Corsi along Via de' Tornabuoni. During Carnival in 1598, Corsi, composer Jacopo Peri, and poet Ottavio Rinuccini staged Dafne in this palace, creating the very first opera in world history. Corsi bankrolled the production, contributed music, and performed in the continuo.",
-    "inauguratedYear": 1598,
+    "description": "Fifteenth-century Florentine palace built in the 1460s for the Tornabuoni family and later owned by Jacopo Corsi on Via de' Tornabuoni. During the Carnival of 1598, Corsi hosted and co-composed Dafne with Jacopo Peri and poet Ottavio Rinuccini, also performing in the continuo ensemble.",
+    "inauguratedYear": 1469,
     "architect": "Michelozzo di Bartolomeo & Bernardo Buontalenti",
     "architecturalStyle": "Florentine Renaissance Palazzo with Mannerist Loggia",
     "capacity": "Private Palace Salon (approx. 80 invited nobles)",
-    "historicSignificance": "World premiere of Jacopo Peri's Dafne (1598), universally documented as history's first favola in musica (opera). Demonstrated that an entire theatrical drama could be sung throughout in dramatic recitative.",
-    "historicalLineage": "Preserved on Via de' Tornabuoni in the heart of Florence. The sensational acclaim of Dafne within Florentine aristocratic circles led directly to the Medici court commission of Euridice for the royal wedding of 1600.",
+    "historicSignificance": "Site of the 1598 premiere of Peri and Corsi's Dafne, the earliest documented opera (favola in musica), demonstrating that an entire stage drama could be set to continuous recitative and song.",
+    "historicalLineage": "Survives on Via de' Tornabuoni in central Florence. The reception of Dafne among Florentine patrons led directly to the Medici court commission of Euridice in 1600.",
     "historicPremieres": [
-            {
-                  "title": "Dafne (Favola in musica)",
-                  "composer": "Jacopo Peri & Jacopo Corsi",
-                  "premiereYear": 1598,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "The first opera in history. Staged during the Carnival of 1598 before an elite gathering of Florentine humanists and aristocrats, with Jacopo Peri singing Apollo.",
-                  "commissionContext": "Financed, hosted, and co-composed by Jacopo Corsi with poet Ottavio Rinuccini and singer-composer Jacopo Peri. Conceived as a practical realization of the Camerata's classical ideals, proving music could sustain continuous dramatic dialogue."
-            }
-      ]
+      {
+        "title": "Dafne (Favola in musica)",
+        "composer": "Jacopo Peri & Jacopo Corsi",
+        "premiereYear": 1598,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "PRIVATE_BENEFACTOR",
+        "details": "Earliest documented opera, staged during the 1598 Carnival for Florentine humanists and nobles with Jacopo Peri in the title role of Apollo.",
+        "commissionContext": "Financed, hosted, and co-composed by Jacopo Corsi with librettist Ottavio Rinuccini and composer Jacopo Peri as a practical realization of Florentine monodic ideals."
+      }
+    ]
   },
   {
     "id": "palazzo-pitti-florence",
@@ -10295,35 +9625,24 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "HISTORIC_MONUMENT",
     "websiteUrl": "https://www.uffizi.it/en/pitti-palace",
-    "description": "The monumental residence of the Medici Grand Dukes of Tuscany. On 6 October 1600, inside the grand ducal apartments, Jacopo Peri's Euridice received its world premiere as the musical centerpiece of the dynastic wedding of Marie de' Medici to King Henry IV of France. It remains the earliest complete opera score surviving today.",
-    "inauguratedYear": 1600,
+    "description": "Begun in 1458 and enlarged from 1560 as the grand ducal palace of the Medici in Florence. Inside its ducal apartments on 6 October 1600, Jacopo Peri's Euridice received its first performance as part of the wedding celebrations for Marie de' Medici and King Henry IV of France.",
+    "inauguratedYear": 1458,
     "architect": "Filippo Brunelleschi & Bartolomeo Ammannati",
-    "architecturalStyle": "Monumental Tuscan Renaissance / Mannerist Ducal Palace",
+    "architecturalStyle": "Tuscan Renaissance / Mannerist Ducal Palace",
     "capacity": "Grand Ducal Chambers (approx. 200 royal dignitaries)",
-    "historicSignificance": "Site of the world premiere of Euridice (1600), the earliest surviving complete opera score. Marked the transition of opera from private intellectual experiment into supreme dynastic state spectacle.",
-    "historicalLineage": "Preserved intact as one of Italy's greatest monumental palace museum complexes. Grand Duke Ferdinando I de' Medici mounted Euridice as an instrument of European diplomacy, inspiring visiting dignitaries and rival courts across Italy to commission their own musical spectacles.",
+    "historicSignificance": "Site of the 1600 premiere of Euridice, the earliest opera whose complete musical score survives, marking the transition of sung drama into courtly state spectacle.",
+    "historicalLineage": "Preserved as a state museum complex in Florence. Grand Duke Ferdinando I de' Medici's 1600 wedding festivities encouraged visiting Italian courts to adopt sung drama for dynastic celebrations.",
     "historicPremieres": [
-            {
-                  "title": "Euridice",
-                  "composer": "Jacopo Peri & Giulio Caccini",
-                  "premiereYear": 1600,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Jacopo Peri",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Earliest surviving complete opera score in world history. Premiered on 6 October 1600 before the combined nobility of France and Italy during the royal wedding festivities of Marie de' Medici and King Henry IV of France.",
-                  "commissionContext": "Commissioned by Grand Duke Ferdinando I de' Medici with libretto by Ottavio Rinuccini. Jacopo Peri sang the role of Orfeo. Demonstrated to European courts the immense prestige of continuous sung musical drama."
-            },
-            {
-                  "title": "Il rapimento di Cefalo",
-                  "composer": "Giulio Caccini",
-                  "premiereYear": 1600,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Giulio Caccini",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Monumental court spectacle produced on 9 October 1600 during the royal Medici wedding celebrations in the Teatro Mediceo, attended by over 3,000 international dignitaries with sets and machinery by Bernardo Buontalenti.",
-                  "commissionContext": "Commissioned by the Medici grand ducal court to showcase cutting-edge Tuscan stagecraft, virtuosic monodic ornamentation, and vast choral ensembles."
-            }
-      ]
+      {
+        "title": "Euridice",
+        "composer": "Jacopo Peri & Giulio Caccini",
+        "premiereYear": 1600,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "ROYAL_COURT",
+        "details": "Earliest surviving complete opera score, premiered on 6 October 1600 during the wedding festivities of Marie de' Medici and King Henry IV of France.",
+        "commissionContext": "Commissioned by Grand Duke Ferdinando I de' Medici to a libretto by Ottavio Rinuccini, with Jacopo Peri singing Orfeo and incorporating several numbers by Giulio Caccini."
+      }
+    ]
   },
   {
     "id": "palazzo-ducale-mantova",
@@ -10336,35 +9655,33 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "description": "The monumental Renaissance palace complex of the Gonzaga dukes in Mantua. In February 1607, inside the ducal apartments for the noble Accademia degli Invaghiti, Claudio Monteverdi unveiled L'Orfeo, universally regarded as the foundational masterpiece that established opera as an enduring musical art form. Driven by the fierce cultural prestige race among Italy's fragmented duchies, Duke Vincenzo I Gonzaga and Prince Francesco Gonzaga mounted this private court spectacle to outshine rival dynasties in Florence and Ferrara.",
-    "inauguratedYear": 1607,
+    "description": "Palace complex begun in the early 14th century and expanded by the Gonzaga dukes in Mantua. In February 1607, in a room of the ducal apartments for the Accademia degli Invaghiti, Claudio Monteverdi presented L'Orfeo under the patronage of Duke Vincenzo I Gonzaga and Prince Francesco Gonzaga.",
+    "inauguratedYear": 1308,
     "architect": "Giovan Battista Bertani & Antonio Maria Viani",
     "architecturalStyle": "Renaissance Ducal Palace & Hall of Mirrors",
     "capacity": "Private Ducal Court (approx. 200 invited nobles)",
-    "historicSignificance": "Birthplace of full-length dramatic opera; Monteverdi spent 22 years in Gonzaga ducal service here before taking up the post of Maestro di Cappella at San Marco in Venice. Performances were strictly private court affairs reserved for invited aristocrats, diplomats, and court intellectuals.",
-    "historicalLineage": "Preserved intact today as an Italian State Museum and UNESCO World Heritage monument. Monteverdi created his foundational court masterpieces here under Gonzaga ducal patronage before transitioning decades later to public commercial stages in Venice.",
+    "historicSignificance": "Premiere venue of Monteverdi's L'Orfeo (1607) and L'Arianna (1608); Monteverdi served the Gonzaga court for over two decades before moving to San Marco in Venice in 1613.",
+    "historicalLineage": "Preserved as an Italian state museum and part of the UNESCO World Heritage-listed cities of Mantua and Sabbioneta.",
     "historicPremieres": [
-            {
-                  "title": "L'Orfeo (Favola in musica)",
-                  "composer": "Claudio Monteverdi",
-                  "premiereYear": 1607,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Claudio Monteverdi",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "World premiere for the Carnival season on 24 February 1607; universally recognized as the earliest operatic masterwork in the active international repertoire.",
-                  "commissionContext": "Commissioned by Prince Francesco Gonzaga for the aristocratic Accademia degli Invaghiti. Funded entirely from the ducal treasury as a dynastic prestige statement competing with the Medici court in Florence, performed exclusively for invited court nobles without public admission."
-            },
-            {
-                  "title": "L'Arianna",
-                  "composer": "Claudio Monteverdi",
-                  "premiereYear": 1608,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Claudio Monteverdi",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Commissioned for the royal wedding of Francesco Gonzaga and Infanta Margherita of Savoy; only the immortal 'Lamento d'Arianna' survives.",
-                  "commissionContext": "A lavish dynastic celebration uniting the houses of Gonzaga and Savoy, performed before thousands of visiting European dignitaries in a temporary court pavilion."
-            }
-      ]
+      {
+        "title": "L'Orfeo (Favola in musica)",
+        "composer": "Claudio Monteverdi",
+        "premiereYear": 1607,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "ROYAL_COURT",
+        "details": "World premiere during Carnival on 24 February 1607; the earliest opera that remains regularly performed in the modern repertory.",
+        "commissionContext": "Commissioned by Prince Francesco Gonzaga for the aristocratic Accademia degli Invaghiti and funded by the ducal court for an invited noble audience."
+      },
+      {
+        "title": "L'Arianna",
+        "composer": "Claudio Monteverdi",
+        "premiereYear": 1608,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "ROYAL_COURT",
+        "details": "Staged in May 1608 for the marriage of Francesco Gonzaga and Margherita of Savoy; only the solo lament 'Lamento d'Arianna' survives in music.",
+        "commissionContext": "Commissioned by the Gonzaga court for dynastic wedding festivities and performed in a temporary court theatre before visiting nobility."
+      }
+    ]
   },
   {
     "id": "teatro-san-cassiano-venice",
@@ -10379,45 +9696,32 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "buildingStatus": "DEMOLISHED_LOST_SITE",
     "demolishedYear": 1812,
     "websiteUrl": "https://www.teatrosancassiano.it/en",
-    "description": "The sacred birthplace of public opera. In 1637, the patrician Tron family opened Teatro San Cassiano to paying ticket-holders, sparking an international cultural revolution by taking opera out of exclusive aristocratic palaces and opening it to the public box office.",
+    "description": "Venetian theatre owned by the patrician Tron family that opened to paying audiences in 1637. By selling admission tickets and renting boxes, it moved opera out of private court settings and established the commercial opera house model.",
     "inauguratedYear": 1637,
-    "architect": "Francesco Tron & Berto di San Cassiano",
-    "architecturalStyle": "First Tiered Public Proscenium Horseshoe with Palchetti Boxes",
+    "architecturalStyle": "Tiered Public Proscenium Horseshoe Theatre with Private Boxes",
     "capacity": "Approx. 400–500 seats across 5 tiers of boxes",
-    "historicSignificance": "World's first public commercial paying opera house in history. Demolished in 1812 under Napoleonic administration. Currently the subject of an international historical reconstruction project.",
-    "historicalLineage": "Demolished in 1812. The ongoing Teatro San Cassiano Reconstruction Project is actively working to recreate the 1637 theatre on its historical site in Venice as a fully functioning Baroque opera laboratory.",
+    "historicSignificance": "Earliest documented public commercial opera house (opened 1637); demolished in 1812 during Napoleonic rule.",
+    "historicalLineage": "Demolished in 1812; its site and archival records are the focus of a contemporary historical reconstruction initiative in Venice.",
     "historicPremieres": [
-            {
-                  "title": "L'Andromeda",
-                  "composer": "Francesco Manelli",
-                  "premiereYear": 1637,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Francesco Manelli",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "The historic inaugural opera that launched commercial public opera for ticket-paying audiences.",
-                  "commissionContext": "Created by impresarios Benedetto Ferrari and Francesco Manelli, who rented the Tron family theatre during Carnival, selling admission tickets and rented private boxes. This established the commercial box-office impresario model that defined European opera for centuries."
-            },
-            {
-                  "title": "Le nozze di Teti e di Peleo",
-                  "composer": "Francesco Cavalli",
-                  "premiereYear": 1639,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Francesco Cavalli",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Earliest surviving Venetian opera score for a public commercial stage.",
-                  "commissionContext": "Cavalli pioneered fast-paced dramatic pacing, smaller orchestras, and memorable arias specifically adapted for the commercial theatre's budget and audience taste."
-            },
-            {
-                  "title": "Il ritorno d'Ulisse in patria",
-                  "composer": "Claudio Monteverdi",
-                  "premiereYear": 1640,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Claudio Monteverdi",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Monteverdi's sensational public opera comeback in Venice during the 1639–1640 Carnival season.",
-                  "commissionContext": "After decades in noble court service, the 72-year-old Monteverdi embraced Venice's vibrant commercial market, composing directly for ticket-buying Venetian republicans and visiting Carnival tourists."
-            }
-      ]
+      {
+        "title": "L'Andromeda",
+        "composer": "Francesco Manelli",
+        "premiereYear": 1637,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Inaugural work of the 1637 Carnival season, the first documented opera performed in a public, ticketed theatre.",
+        "commissionContext": "Staged by poet-impresario Benedetto Ferrari and composer Francesco Manelli, who leased the Tron theatre and introduced ticket sales and box subscriptions."
+      },
+      {
+        "title": "Le nozze di Teti e di Peleo",
+        "composer": "Francesco Cavalli",
+        "premiereYear": 1639,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Earliest surviving musical score for a Venetian public opera, premiered during the 1639 Carnival season.",
+        "commissionContext": "Written for commercial Venetian audiences with concise dramatic scenes, smaller orchestral forces, and lyrical arias suited to impresario budgets."
+      }
+    ]
   },
   {
     "id": "teatro-delle-quattro-fontane-barberini",
@@ -10431,34 +9735,33 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "HISTORIC_MONUMENT",
     "websiteUrl": "https://www.barberinicorsini.org/en/",
-    "description": "The monumental private theatre built by Cardinal Francesco Barberini inside Palazzo Barberini. Seating up to 3,000 spectators, it marked the zenith of Roman baroque papal opera, staging sacred moral allegories and saintly hagiographies with spectacular stage machinery and scenic illusions engineered by Gian Lorenzo Bernini.",
+    "description": "Private court theatre established by Cardinal Francesco Barberini at Palazzo Barberini in Rome, expanding by 1639 into a freestanding theatre accommodating up to 3,000 spectators. It staged religious allegories and hagiographical operas with stage machinery and scenic effects designed by Gian Lorenzo Bernini.",
     "inauguratedYear": 1632,
-    "architect": "Gian Lorenzo Bernini, Carlo Maderno & Pietro da Cortona",
+    "architect": "Gian Lorenzo Bernini & Pietro da Cortona",
     "architecturalStyle": "Roman High Baroque Palace Theatre",
-    "capacity": "3,000 spectators (Papal Court & International Dignitaries)",
-    "historicSignificance": "Summit of 17th-century Roman Counter-Reformation opera and scenic engineering. Premiered Stefano Landi's Il Sant'Alessio in 1632, combining religious hagiography, moral allegory, virtuoso castrati, and Gian Lorenzo Bernini's revolutionary mechanical stage illusions.",
-    "historicalLineage": "Palazzo Barberini is preserved today as Italy's Galleria Nazionale d'Arte Antica. The theatrical complex exemplified how Roman papal dynasties used monumental musical drama to project theological authority and cultural magnificence during the Baroque era.",
+    "capacity": "Up to 3,000 spectators (1639 freestanding theatre)",
+    "historicSignificance": "Center of 17th-century Roman papal opera patronage, notably hosting Stefano Landi's Il Sant'Alessio (1632) and early comic opera experiments.",
+    "historicalLineage": "Palazzo Barberini now houses Italy's Galleria Nazionale d'Arte Antica, preserving the palace setting in which the Barberini family sponsored Baroque musical drama.",
     "historicPremieres": [
-            {
-                  "title": "Il Sant'Alessio",
-                  "composer": "Stefano Landi",
-                  "premiereYear": 1632,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Stefano Landi",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Historic sacred opera detailing the ascetic life and trials of Saint Alexis, featuring an all-male cast of virtuoso castrati and Gian Lorenzo Bernini's spectacular stage machinery depicting flying angels and demonic descents.",
-                  "commissionContext": "Commissioned by Cardinal Francesco Barberini to inaugurate the Barberini palace theatre during Carnival in 1632. The libretto was penned by Giulio Rospigliosi (the future Pope Clement IX)."
-            },
-            {
-                  "title": "Chi soffre, speri",
-                  "composer": "Virgilio Mazzocchi & Marco Marazzoli",
-                  "premiereYear": 1639,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Considered the first comic opera in history, featuring Bernini's famous intermedio with two genuine carriages moving across a realistic recreation of Carnival in Rome.",
-                  "commissionContext": "Commissioned by the Barberini papal court with libretto by Giulio Rospigliosi, attended by Cardinal Mazarin and John Milton during his Italian tour."
-            }
-      ]
+      {
+        "title": "Il Sant'Alessio",
+        "composer": "Stefano Landi",
+        "premiereYear": 1632,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "ROYAL_COURT",
+        "details": "Religious opera on the life of Saint Alexis performed by an all-male cast including castrato singers, with flying and transformation machinery engineered by Gian Lorenzo Bernini.",
+        "commissionContext": "Commissioned by Cardinal Francesco Barberini to inaugurate the Barberini palace theatre during Carnival in 1632, to a libretto by Giulio Rospigliosi (later Pope Clement IX)."
+      },
+      {
+        "title": "Chi soffre, speri",
+        "composer": "Virgilio Mazzocchi & Marco Marazzoli",
+        "premiereYear": 1639,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "ROYAL_COURT",
+        "details": "Early Roman comic opera featuring an intermedio designed by Bernini depicting a Carnival street scene with moving carriages.",
+        "commissionContext": "Commissioned by the Barberini papal court with a libretto by Giulio Rospigliosi; attended by Cardinal Mazarin and John Milton during his Italian tour."
+      }
+    ]
   },
   {
     "id": "teatro-apollo-rome",
@@ -10473,35 +9776,34 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "buildingStatus": "DEMOLISHED_LOST_SITE",
     "demolishedYear": 1888,
     "successorVenue": "Teatro Costanzi / Teatro dell'Opera di Roma (1880)",
-    "description": "The premier 19th-century opera house of papal Rome, situated on the banks of the Tiber River at Tor di Nona. Built on the foundations of Queen Christina of Sweden's 1671 theatre, it served as the grand stage where Giuseppe Verdi premiered Il trovatore and Un ballo in maschera.",
+    "description": "Principal 19th-century opera house of Rome, situated on the Tiber bank at Tor di Nona on the site of Queen Christina of Sweden's 1671 theatre. Rebuilt in 1795, it hosted the world premieres of Verdi's Il trovatore and Un ballo in maschera.",
     "inauguratedYear": 1795,
-    "architect": "Giuseppe Valadier",
+    "architect": "Felice Giorgi (1795) / Giuseppe Valadier (1830 remodeling)",
     "architecturalStyle": "Neoclassical Proscenium with Horseshoe Boxes",
-    "capacity": "1,400 seats",
-    "historicSignificance": "Rome's preeminent 19th-century lyric theatre. Demolished in 1888 to build the Lungotevere flood walls along the River Tiber. Its artistic mantle was inherited by the Teatro dell'Opera di Roma (Teatro Costanzi).",
-    "historicalLineage": "Demolished in 1888 during Rome's post-unification modernization of the Tiber embankments. A marble commemorative stele marks the site today near Ponte Sant'Angelo. Its operatic archives and legacy transitioned to the Teatro dell'Opera di Roma.",
+    "historicSignificance": "Leading Roman opera house until its demolition in 1888 for the Tiber flood embankments, after which the Teatro Costanzi (Teatro dell'Opera di Roma) assumed its role.",
+    "historicalLineage": "Demolished in 1888 during construction of the Lungotevere embankments; a commemorative stele marks the former site near Ponte Sant'Angelo, and its institutional role passed to the Teatro dell'Opera di Roma.",
     "historicPremieres": [
-            {
-                  "title": "Il trovatore",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1853,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Emilio Angelini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Rapturous world premiere where tickets sold out days in advance despite heavy Tiber flooding in Rome.",
-                  "commissionContext": "Commissioned by Roman theatrical impresario Camillo Jacovacci. Operas at Teatro Apollo operated under papal commercial concession, requiring rigorous navigation of Roman box office economics and church moral censorship."
-            },
-            {
-                  "title": "Un ballo in maschera",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1859,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Emilio Angelini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere following fierce censorship clashes after the Felice Orsini assassination attempt on Napoleon III.",
-                  "commissionContext": "Papal censors in Rome barred depicting the regicide of King Gustav III of Sweden on stage. Verdi and impresario Jacovacci relocated the action from Stockholm to colonial Boston, Massachusetts, transforming the monarch into the British governor Riccardo."
-            }
-      ]
+      {
+        "title": "Il trovatore",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1853,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Emilio Angelini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere on 19 January 1853, drawing sold-out audiences despite Tiber flooding in Rome.",
+        "commissionContext": "Commissioned by Roman impresario Camillo Jacovacci under the papal theatre concession system, subject to papal censorship oversight."
+      },
+      {
+        "title": "Un ballo in maschera",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1859,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Emilio Angelini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere on 17 February 1859 following extensive censorship negotiations over its regicide plot.",
+        "commissionContext": "After papal censors rejected a depiction of the assassination of King Gustav III of Sweden, Verdi and Jacovacci transferred the setting from Stockholm to colonial Boston, changing the monarch into Governor Riccardo."
+      }
+    ]
   },
   {
     "id": "his-majestys-theatre-london",
@@ -10514,51 +9816,51 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 5,
     "venueType": "HISTORIC_GEM",
     "websiteUrl": "https://lwtheatres.co.uk/theatres/his-majestys-theatre/",
-    "description": "Founded in 1705 by architect and dramatist Sir John Vanbrugh as London’s dedicated Italian Opera House (The Queen's / King's Theatre in the Haymarket). For over a century, it stood as the undisputed capital of Italian opera in Great Britain, where Handel reigned as resident composer and director, where Mozart's masterworks received their British debuts, and where Verdi conducted his only London world premiere.",
+    "description": "Founded in 1705 by Sir John Vanbrugh in the Haymarket as the Queen's (later King's / His Majesty's) Theatre, serving as London's principal venue for Italian opera for over a century. George Frideric Handel directed and premiered numerous operas here, and the present 1897 building stands on the same site.",
     "inauguratedYear": 1705,
     "architect": "Sir John Vanbrugh (1705) / C. J. Phipps (1897)",
     "architecturalStyle": "French Renaissance Revival Proscenium on Historic Baroque Site",
     "capacity": "1,216 seats",
-    "historicSignificance": "London’s preeminent 18th- and 19th-century Italian opera house; historic cradle of Handel's operatic triumphs (Rinaldo, Giulio Cesare), the world premiere of Verdi’s I masnadieri conducted by the composer for Queen Victoria, the British premieres of Mozart's Don Giovanni and The Magic Flute, and the first complete London Ring cycle (1882).",
+    "historicSignificance": "Site of Handel's London opera premieres (including Rinaldo and Giulio Cesare), the British premieres of Mozart's Don Giovanni and Die Zauberflöte, the world premiere of Verdi's I masnadieri (1847), and the first complete London Ring cycle (1882).",
     "historicPremieres": [
-            {
-                  "title": "Rinaldo",
-                  "composer": "George Frideric Handel",
-                  "premiereYear": 1711,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "George Frideric Handel",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Handel's sensational London operatic debut; the first Italian opera composed specifically for the London stage, featuring the immortal aria 'Lascia ch'io pianga'.",
-                  "commissionContext": "Staged under Queen Anne's reign at the Queen's Theatre by impresario Aaron Hill and Handel, launching London's enduring 18th-century craze for Italian opera."
-            },
-            {
-                  "title": "Giulio Cesare in Egitto",
-                  "composer": "George Frideric Handel",
-                  "premiereYear": 1724,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "George Frideric Handel",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Handel's crowning heroic masterpiece starring the legendary castrato Senesino as Cesare and Francesca Cuzzoni as Cleopatra.",
-                  "commissionContext": "Composed for the Royal Academy of Music, a joint-stock operatic venture supported by British aristocratic subscribers and King George I."
-            },
-            {
-                  "title": "Don Giovanni",
-                  "composer": "Wolfgang Amadeus Mozart",
-                  "premiereYear": 1817,
-                  "type": "NATIONAL_PREMIERE",
-                  "details": "Historic British premiere conducted by Michael Kelly; ignited a sensation that dominated London's 1817 musical season."
-            },
-            {
-                  "title": "I masnadieri",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1847,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Giuseppe Verdi",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere conducted personally by Giuseppe Verdi, starring Jenny Lind as Amalia, with Queen Victoria and Prince Albert in the royal box.",
-                  "commissionContext": "Commissioned by theatrical impresario Benjamin Lumley for Her Majesty's Theatre; the only opera Verdi ever composed specifically for London."
-            }
-      ]
+      {
+        "title": "Rinaldo",
+        "composer": "George Frideric Handel",
+        "premiereYear": 1711,
+        "type": "WORLD_PREMIERE",
+        "conductor": "George Frideric Handel",
+        "patronageType": "ROYAL_COURT",
+        "details": "Handel's first opera written for the London stage, premiered on 24 February 1711 and featuring the aria 'Lascia ch'io pianga'.",
+        "commissionContext": "Staged during Queen Anne's reign at the Queen's Theatre under impresario Aaron Hill, inaugurating sustained London seasons of Italian opera."
+      },
+      {
+        "title": "Giulio Cesare in Egitto",
+        "composer": "George Frideric Handel",
+        "premiereYear": 1724,
+        "type": "WORLD_PREMIERE",
+        "conductor": "George Frideric Handel",
+        "patronageType": "ROYAL_COURT",
+        "details": "Heroic opera seria premiered on 20 February 1724 with castrato Senesino as Cesare and soprano Francesca Cuzzoni as Cleopatra.",
+        "commissionContext": "Composed for the Royal Academy of Music, a joint-stock operatic enterprise supported by aristocratic subscribers and King George I."
+      },
+      {
+        "title": "Don Giovanni",
+        "composer": "Wolfgang Amadeus Mozart",
+        "premiereYear": 1817,
+        "type": "NATIONAL_PREMIERE",
+        "details": "First British staging of Mozart's opera, presented in Italian during the 1817 season."
+      },
+      {
+        "title": "I masnadieri",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1847,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Giuseppe Verdi",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere on 22 July 1847 conducted by Verdi, with Jenny Lind as Amalia, attended by Queen Victoria and Prince Albert.",
+        "commissionContext": "Commissioned by impresario Benjamin Lumley for Her Majesty's Theatre; Verdi's only opera written for London."
+      }
+    ]
   },
   {
     "id": "opernhaus-eszterhaza",
@@ -10572,77 +9874,76 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "buildingStatus": "DEMOLISHED_LOST_SITE",
     "websiteUrl": "https://eszterhaza.hu/en",
-    "description": "The fabled 400-seat private court opera house constructed by Prince Nikolaus 'the Magnificent' Esterházy at his lavish palace, celebrated across 18th-century Europe as the 'Hungarian Versailles'. For nearly three decades, Joseph Haydn served here as resident court Kapellmeister, conducting over a thousand operatic performances and premiering virtually his entire output of Italian operas.",
+    "description": "A 400-seat private court opera house built by Prince Nikolaus \"the Magnificent\" Esterházy at Eszterháza Palace, often compared in the 18th century to Versailles. Joseph Haydn served here as court Kapellmeister, directing more than a thousand operatic performances and premiering most of his Italian operas.",
     "inauguratedYear": 1768,
-    "architect": "Melchior Hefele & Prince Nikolaus Esterházy I",
+    "architect": "Johann Ferdinand Mödlhammer & Melchior Hefele",
     "architecturalStyle": "Late Baroque & Rococo Princely Court Opera House",
     "capacity": "400 seats",
-    "historicSignificance": "The supreme private court opera laboratory of the Classical era; venue of Joseph Haydn's operatic world premieres (Lo speziale, L'infedeltà delusa, Il mondo della luna, Armida, Orlando paladino). Prompted Empress Maria Theresa's famous declaration: 'If I want to hear good opera, I go to Eszterháza.'",
-    "historicalLineage": "Inaugurated in 1768 with Haydn's Lo speziale. After a devastating fire in November 1779, Prince Nikolaus rebuilt the theatre even more sumptuously, reopening in 1781 with La fedeltà premiata. Following Prince Nikolaus's death in 1790, the resident opera company was disbanded, and the freestanding theatre building was eventually demolished in the 19th century. The surrounding Eszterháza Palace complex survives as a magnificent UNESCO World Heritage museum and concert venue.",
+    "historicSignificance": "Central Classical-era court opera venue where Haydn premiered Lo speziale, L'infedeltà delusa, Il mondo della luna, Orlando paladino, and Armida, drawing Empress Maria Theresa's remark: 'If I want to hear good opera, I go to Eszterháza.'",
+    "historicalLineage": "Opened in 1768 with Haydn's Lo speziale, burned in November 1779, and reopened in reconstructed form in February 1781 with La fedeltà premiata. After Prince Nikolaus's death in 1790 the opera company was dissolved and the theatre was later demolished; the Eszterháza Palace complex survives within a UNESCO World Heritage Site.",
     "historicPremieres": [
-            {
-                  "title": "Lo speziale (The Apothecary)",
-                  "composer": "Joseph Haydn",
-                  "premiereYear": 1768,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Joseph Haydn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Inaugural opera buffa premiere opening the new Eszterháza Opera House in autumn 1768, with libretto by Carlo Goldoni.",
-                  "commissionContext": "Commissioned by Prince Nikolaus Esterházy to inaugurate his newly constructed 400-seat court opera house at Eszterháza Palace."
-            },
-            {
-                  "title": "L'infedeltà delusa",
-                  "composer": "Joseph Haydn",
-                  "premiereYear": 1773,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Joseph Haydn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Staged on 1 September 1773 for the imperial visit of Holy Roman Empress Maria Theresa, who declared: 'If I want to hear good opera, I go to Eszterháza.'",
-                  "commissionContext": "Commissioned by Prince Nikolaus Esterházy for the state visit of Empress Maria Theresa to Eszterháza Palace."
-            },
-            {
-                  "title": "Il mondo della luna (The World on the Moon)",
-                  "composer": "Joseph Haydn",
-                  "premiereYear": 1777,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Joseph Haydn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Dramma giocoso premiere with libretto by Carlo Goldoni, composed for the wedding celebrations of Count Peter Esterházy.",
-                  "commissionContext": "Commissioned by Prince Nikolaus Esterházy for aristocratic wedding festivities at the court theatre."
-            },
-            {
-                  "title": "La fedeltà premiata",
-                  "composer": "Joseph Haydn",
-                  "premiereYear": 1781,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Joseph Haydn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Inaugural gala premiere of the rebuilt Eszterháza Opera House on 25 February 1781 following the devastating 1779 fire.",
-                  "commissionContext": "Composed by Haydn to celebrate the grand reopening of the newly reconstructed Eszterháza Opera House."
-            },
-            {
-                  "title": "Orlando paladino",
-                  "composer": "Joseph Haydn",
-                  "premiereYear": 1782,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Joseph Haydn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Haydn's most widely performed opera during his lifetime, receiving dozens of productions across Europe.",
-                  "commissionContext": "Commissioned by Prince Nikolaus Esterházy for the expected visit of Archduke Paul of Russia and Maria Feodorovna."
-            },
-            {
-                  "title": "Armida",
-                  "composer": "Joseph Haydn",
-                  "premiereYear": 1784,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Joseph Haydn",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Haydn's supreme heroic opera seria based on Tasso's Jerusalem Delivered, performed 54 times at Eszterháza between 1784 and 1788.",
-                  "commissionContext": "Commissioned by Prince Nikolaus Esterházy as the centerpiece of the court's 1784 operatic season."
-            }
-      ]
-  }
-,
+      {
+        "title": "Lo speziale (The Apothecary)",
+        "composer": "Joseph Haydn",
+        "premiereYear": 1768,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Joseph Haydn",
+        "patronageType": "ROYAL_COURT",
+        "details": "Opera buffa to a libretto adapted from Carlo Goldoni, inaugurating the new court opera house in autumn 1768.",
+        "commissionContext": "Commissioned by Prince Nikolaus Esterházy to open his newly constructed 400-seat court opera house at Eszterháza Palace."
+      },
+      {
+        "title": "L'infedeltà delusa",
+        "composer": "Joseph Haydn",
+        "premiereYear": 1773,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Joseph Haydn",
+        "patronageType": "ROYAL_COURT",
+        "details": "Premiered in 1773 and staged on 1 September 1773 for the state visit of Empress Maria Theresa.",
+        "commissionContext": "Commissioned by Prince Nikolaus Esterházy and performed during Empress Maria Theresa's visit to Eszterháza Palace."
+      },
+      {
+        "title": "Il mondo della luna (The World on the Moon)",
+        "composer": "Joseph Haydn",
+        "premiereYear": 1777,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Joseph Haydn",
+        "patronageType": "ROYAL_COURT",
+        "details": "Dramma giocoso to a libretto by Carlo Goldoni, composed for Esterházy family wedding celebrations.",
+        "commissionContext": "Commissioned by Prince Nikolaus Esterházy for aristocratic wedding festivities at the court theatre."
+      },
+      {
+        "title": "La fedeltà premiata",
+        "composer": "Joseph Haydn",
+        "premiereYear": 1781,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Joseph Haydn",
+        "patronageType": "ROYAL_COURT",
+        "details": "Dramma pastorale giocoso premiered on 25 February 1781 to inaugurate the rebuilt opera house following the 1779 fire.",
+        "commissionContext": "Composed by Haydn for the reopening of the reconstructed Eszterháza Opera House."
+      },
+      {
+        "title": "Orlando paladino",
+        "composer": "Joseph Haydn",
+        "premiereYear": 1782,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Joseph Haydn",
+        "patronageType": "ROYAL_COURT",
+        "details": "Dramma eroicomico premiered in December 1782, which became Haydn's most frequently staged opera during his lifetime.",
+        "commissionContext": "Commissioned by Prince Nikolaus Esterházy for an anticipated visit by Grand Duke Paul of Russia and Maria Feodorovna."
+      },
+      {
+        "title": "Armida",
+        "composer": "Joseph Haydn",
+        "premiereYear": 1784,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Joseph Haydn",
+        "patronageType": "ROYAL_COURT",
+        "details": "Heroic opera seria after Torquato Tasso's Gerusalemme liberata, performed 54 times at Eszterháza between 1784 and 1788.",
+        "commissionContext": "Commissioned by Prince Nikolaus Esterházy as the main production of the court's 1784 operatic season."
+      }
+    ]
+  },
   {
     "id": "teatro-argentina-rome",
     "name": "Teatro Argentina",
@@ -10658,43 +9959,35 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Gerolamo Theodoli",
     "websiteUrl": "https://teatrodiroma.net",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "historicSignificance": "Rome’s most celebrated 18th-century opera house; fabled site of the world premiere of Rossini’s Il barbiere di Siviglia (1816) and Verdi’s I due Foscari (1844) and La battaglia di Legnano (1849).",
-    "description": "Inaugurated on 31 January 1732 with Domenico Sarro’s Berenice, Teatro Argentina was commissioned by Duke Giuseppe Sforza Cesarini on the ancient site of the Curia of Pompey in Largo di Torre Argentina. Throughout the 18th and 19th centuries, it stood at the pinnacle of Roman lyric drama. It achieved immortality on 20 February 1816 when Gioachino Rossini premiered Il barbiere di Siviglia—a tumultuous opening night that swiftly became the most beloved comic opera in history. Giuseppe Verdi chose the Argentina for the world premieres of I due Foscari (1844) and his fiery patriotic anthem La battaglia di Legnano (1849) during the Roman Republic.",
+    "historicSignificance": "Premiere venue of Rossini's Il barbiere di Siviglia (1816) and Verdi's I due Foscari (1844) and La battaglia di Legnano (1849).",
+    "description": "Commissioned by Duke Giuseppe Sforza Cesarini on the site of the ancient Curia of Pompey in Largo di Torre Argentina and inaugurated on 31 January 1732 with Domenico Sarro's Berenice. Throughout the 18th and 19th centuries it served as a major Roman opera venue before shifting primarily to spoken drama.",
     "historicPremieres": [
-            {
-                  "title": "L’Olimpiade",
-                  "composer": "Giovanni Battista Pergolesi",
-                  "premiereYear": 1735,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "PRIVATE_BENEFACTOR",
-                  "details": "Landmark 18th-century opera seria based on Metastasio’s celebrated libretto."
-            },
-            {
-                  "title": "Il barbiere di Siviglia (Almaviva, o sia L’inutile precauzione)",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1816,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gioachino Rossini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Historic world premiere of the supreme masterpiece of Italian opera buffa."
-            },
-            {
-                  "title": "I due Foscari",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1844,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Verdi’s Venetian tragic masterwork based on Lord Byron’s historical drama."
-            },
-            {
-                  "title": "La battaglia di Legnano",
-                  "composer": "Giuseppe Verdi",
-                  "premiereYear": 1849,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "Incendiary patriotic opera premiered during the 1849 Roman Republic, inciting mass chants of Viva Verdi!"
-            }
-      ]
+      {
+        "title": "Il barbiere di Siviglia (Almaviva, o sia L’inutile precauzione)",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1816,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Gioachino Rossini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere of Rossini's opera buffa on 20 February 1816 under the initial title Almaviva, o sia L'inutile precauzione."
+      },
+      {
+        "title": "I due Foscari",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1844,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Tragic opera in three acts based on Lord Byron's verse drama The Two Foscari."
+      },
+      {
+        "title": "La battaglia di Legnano",
+        "composer": "Giuseppe Verdi",
+        "premiereYear": 1849,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "CIVIC_STATE",
+        "details": "Patriotic Risorgimento opera premiered on 27 January 1849 shortly before the proclamation of the Roman Republic."
+      }
+    ]
   },
   {
     "id": "teatro-valle-rome",
@@ -10708,38 +10001,38 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "HISTORIC_GEM",
     "capacity": "500",
     "inauguratedYear": 1727,
-    "architect": "Tommaso Morelli / Francesco Salvi",
+    "architect": "Tommaso Morelli & Gaspare Salvi",
     "websiteUrl": "https://teatrodiroma.net",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "historicSignificance": "Rome’s oldest surviving theatre building; legendary birthplace of Rossini’s La Cenerentola (1817) and major Bel Canto premieres.",
-    "description": "Commissioned in 1726 by Count Camillo Capranica and designed by Tommaso Morelli, Teatro Valle is Rome’s oldest surviving theatre hall, situated between the Pantheon and Piazza Navona. Rebuilt in brick and stone with neoclassical elegance by Francesco Salvi in 1791, the intimate wooden horseshoe auditorium became Rome’s undisputed temple for opera buffa and dramma giocoso. On 25 January 1817, Gioachino Rossini unveiled La Cenerentola (Cinderella) here, composed in just three weeks. The theatre also fostered Gaetano Donizetti with premieres of Torquato Tasso (1833) and Il furioso all’isola di San Domingo (1833).",
+    "historicSignificance": "Rome's oldest surviving theatre building; site of the world premieres of Rossini's La Cenerentola (1817) and Donizetti's Il furioso all'isola di San Domingo and Torquato Tasso (1833).",
+    "description": "Commissioned in 1726 by Count Camillo Capranica and designed by Tommaso Morelli between the Pantheon and Piazza Navona, opening in 1727. Renovated in 1791 and rebuilt in masonry in 1818–1822 under Giuseppe Valadier and Gaspare Salvi with a horseshoe auditorium, it served as Rome's leading 18th- and early 19th-century stage for opera buffa and dramma giocoso.",
     "historicPremieres": [
-            {
-                  "title": "Torvaldo e Dorliska",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1815,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Dramma semiserio composed for the opening of the 1815 Roman carnival season."
-            },
-            {
-                  "title": "La Cenerentola (Ossia La bontà in trionfo)",
-                  "composer": "Gioachino Rossini",
-                  "premiereYear": 1817,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Gioachino Rossini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere of Rossini’s beloved Cinderella masterpiece."
-            },
-            {
-                  "title": "Torquato Tasso",
-                  "composer": "Gaetano Donizetti",
-                  "premiereYear": 1833,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Bel canto melodramma based on the tragic life of Renaissance poet Torquato Tasso."
-            }
-      ]
+      {
+        "title": "Torvaldo e Dorliska",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1815,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Dramma semiserio composed for the opening of the 1815–1816 Roman Carnival season."
+      },
+      {
+        "title": "La Cenerentola (Ossia La bontà in trionfo)",
+        "composer": "Gioachino Rossini",
+        "premiereYear": 1817,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Gioachino Rossini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere of Rossini's dramma giocoso on 25 January 1817."
+      },
+      {
+        "title": "Torquato Tasso",
+        "composer": "Gaetano Donizetti",
+        "premiereYear": 1833,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Melodramma based on episodes from the life of Renaissance poet Torquato Tasso."
+      }
+    ]
   },
   {
     "id": "terme-di-caracalla-rome",
@@ -10747,7 +10040,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "city": "Rome",
     "country": "Italy",
     "region": "Europe",
-    "latitude": 41.8790,
+    "latitude": 41.879,
     "longitude": 12.4925,
     "tier": 3,
     "venueType": "FESTIVAL",
@@ -10757,19 +10050,18 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Imperial Roman Ruins (Emperor Caracalla, 216 AD)",
     "websiteUrl": "https://www.operaroma.it/en/caracalla/",
     "buildingStatus": "ACTIVE_OPERA_HOUSE",
-    "historicSignificance": "Legendary open-air summer opera stage of Teatro dell’Opera di Roma set against ancient Roman ruins; site of the historic original Three Tenors Concert (1990).",
-    "description": "Since 1937, the colossal ruins of the 3rd-century imperial Baths of Caracalla have served as the summer stage for Teatro dell’Opera di Roma. With the ancient red-brick caldarium walls providing a dramatic 30-meter backdrop under the Roman night sky, Caracalla is world-renowned for monumental productions of Verdi’s Aida, Nabucco, and Puccini’s Madama Butterfly. On 7 July 1990, on the eve of the FIFA World Cup Final, it gained global immortality when Luciano Pavarotti, Plácido Domingo, and José Carreras joined conductor Zubin Mehta for the first-ever Three Tenors concert—a broadcast heard by 800 million people that became the best-selling classical album of all time.",
+    "historicSignificance": "Open-air summer opera venue of the Teatro dell’Opera di Roma since 1937 and the site of the first Three Tenors concert in 1990.",
+    "description": "Since 1937, the ruins of the 3rd-century imperial Baths of Caracalla have served as the open-air summer venue of the Teatro dell’Opera di Roma, using the 30-meter brick walls of the ancient complex as a backdrop for productions of repertory works such as Verdi's Aida and Nabucco and Puccini's Madama Butterfly. On 7 July 1990, on the eve of the FIFA World Cup Final, Luciano Pavarotti, Plácido Domingo, and José Carreras performed here with conductor Zubin Mehta in the inaugural Three Tenors concert.",
     "historicPremieres": [
-            {
-                  "title": "The Original Three Tenors Concert",
-                  "composer": "Carreras, Domingo, Pavarotti (Conducted by Zubin Mehta)",
-                  "premiereYear": 1990,
-                  "type": "HISTORIC_STAGING",
-                  "conductor": "Zubin Mehta",
-                  "patronageType": "FESTIVAL_COMMISSION",
-                  "details": "Historic 1990 inaugural Three Tenors concert watched live by 800 million global viewers."
-            }
-      ]
+      {
+        "title": "The Original Three Tenors Concert",
+        "composer": "Carreras, Domingo, Pavarotti (Conducted by Zubin Mehta)",
+        "premiereYear": 1990,
+        "type": "HISTORIC_STAGING",
+        "conductor": "Zubin Mehta",
+        "details": "Inaugural concert by José Carreras, Plácido Domingo, and Luciano Pavarotti with Zubin Mehta on 7 July 1990, broadcast internationally via television."
+      }
+    ]
   },
   {
     "id": "teatro-dal-verme-milan",
@@ -10786,27 +10078,27 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Giuseppe Pestagalli",
     "websiteUrl": "https://www.ipomeriggi.it/",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "historicSignificance": "Milanese lyric monument; fabled birthplace of Leoncavallo’s Pagliacci (1892, conducted by Arturo Toscanini) and Giacomo Puccini’s debut opera Le Villi (1884).",
-    "description": "Commissioned by Count Francesco Dal Verme and opened in 1872 on the site of the former Politeama Ciniselli, Teatro Dal Verme served as Milan’s premier alternative lyric stage to Teatro alla Scala. Designed as a grand horseshoe opera house with exceptional acoustics, it was the proving ground for the Italian Giovane Scuola and Verismo movement. On 21 May 1892, Ruggero Leoncavallo’s Pagliacci received its historic world premiere here under the baton of a 25-year-old Arturo Toscanini. Eight years earlier, on 31 May 1884, an unknown Giacomo Puccini saw his operatic debut Le Villi premiere here, financed by subscriptions organized by Arrigo Boito, which immediately earned him his legendary contract with publisher Giulio Ricordi.",
+    "historicSignificance": "Milanese venue of the world premieres of Giacomo Puccini's first opera, Le Villi (1884), and Ruggero Leoncavallo's Pagliacci (1892).",
+    "description": "Commissioned by Count Francesco Dal Verme and inaugurated in 1872 on the site of the Politeama Ciniselli, serving as Milan's principal alternative opera house to Teatro alla Scala. During the late 19th century its horseshoe auditorium hosted key premieres of the Giovane Scuola and verismo repertory.",
     "historicPremieres": [
-            {
-                  "title": "Le Villi",
-                  "composer": "Giacomo Puccini",
-                  "premiereYear": 1884,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "World premiere of Puccini’s debut opera, launching his legendary lifelong contract with Casa Ricordi."
-            },
-            {
-                  "title": "Pagliacci",
-                  "composer": "Ruggero Leoncavallo",
-                  "premiereYear": 1892,
-                  "type": "WORLD_PREMIERE",
-                  "conductor": "Arturo Toscanini",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Sensational world premiere of the supreme verismo double-bill masterwork, conducting debut for 25-year-old Toscanini."
-            }
-      ]
+      {
+        "title": "Le Villi",
+        "composer": "Giacomo Puccini",
+        "premiereYear": 1884,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere of Puccini's first opera on 31 May 1884, financed by public subscription with Arrigo Boito's support and leading to his publishing contract with Giulio Ricordi."
+      },
+      {
+        "title": "Pagliacci",
+        "composer": "Ruggero Leoncavallo",
+        "premiereYear": 1892,
+        "type": "WORLD_PREMIERE",
+        "conductor": "Arturo Toscanini",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "World premiere of Leoncavallo's verismo opera on 21 May 1892, conducted by 25-year-old Arturo Toscanini."
+      }
+    ]
   },
   {
     "id": "teatro-de-la-zarzuela-madrid",
@@ -10823,34 +10115,26 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Jerónimo de la Gándara",
     "websiteUrl": "https://teatrodelazarzuela.inaem.gob.es/",
     "buildingStatus": "ACTIVE_OPERA_HOUSE",
-    "historicSignificance": "Spain’s national theatre for Spanish lyric opera and zarzuela; founded in 1856 to celebrate indigenous musical heritage.",
-    "description": "Inaugurated on 10 October 1856 (the birthday of Queen Isabel II), Teatro de la Zarzuela was founded by composer Francisco Asenjo Barbieri, the Gaztambide brothers, and a society of Spanish lyric authors to establish a permanent grand home for Spain’s national musical theatre against the aristocratic monopoly of Italian opera at the Teatro Real. Modelled on La Scala in an Italian horseshoe plan, the theatre was declared a National Monument of Spain. It has witnessed the world premieres of virtually all masterworks of the zarzuela repertoire, including Barbieri’s Pan y toros (1864) and El barberillo de Lavapiés (1874), Chapí’s La revoltosa (1897), and Bretón’s La verbena de la Paloma (1894).",
+    "historicSignificance": "Spain's national theatre for zarzuela and Spanish-language lyric drama, founded in 1856.",
+    "description": "Inaugurated on 10 October 1856, the Teatro de la Zarzuela was founded by composer Francisco Asenjo Barbieri, Joaquín Gaztambide, and a society of Spanish lyric authors to provide a permanent stage for Spanish musical theatre outside the Italian-opera monopoly of the Teatro Real. Built on an Italian horseshoe plan modeled on La Scala and designated a National Monument of Spain, it hosted the premieres of core zarzuela works by Barbieri and Ruperto Chapí.",
     "historicPremieres": [
-            {
-                  "title": "Pan y toros",
-                  "composer": "Francisco Asenjo Barbieri",
-                  "premiereYear": 1864,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Epic three-act historical zarzuela set in Goya-era Madrid."
-            },
-            {
-                  "title": "El barberillo de Lavapiés",
-                  "composer": "Francisco Asenjo Barbieri",
-                  "premiereYear": 1874,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "The pinnacle masterpiece of Spanish zarzuela grande."
-            },
-            {
-                  "title": "La verbena de la Paloma",
-                  "composer": "Tomás Bretón",
-                  "premiereYear": 1894,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "COMMERCIAL_IMPRESARIO",
-                  "details": "Spain’s most beloved sainete lírico celebrating Madrid popular life."
-            }
-      ]
+      {
+        "title": "Pan y toros",
+        "composer": "Francisco Asenjo Barbieri",
+        "premiereYear": 1864,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Three-act historical zarzuela set in late-18th-century Madrid."
+      },
+      {
+        "title": "El barberillo de Lavapiés",
+        "composer": "Francisco Asenjo Barbieri",
+        "premiereYear": 1874,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "COMMERCIAL_IMPRESARIO",
+        "details": "Three-act comic zarzuela by Francisco Asenjo Barbieri."
+      }
+    ]
   },
   {
     "id": "teatro-de-la-maestranza-seville",
@@ -10864,20 +10148,20 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "venueType": "MAJOR_OPERA_HOUSE",
     "capacity": "1,800",
     "inauguratedYear": 1991,
-    "architect": "Aurelio del Pozo / Luis Navalón",
+    "architect": "Aurelio del Pozo & Luis Marín",
     "websiteUrl": "https://teatrodelamaestranza.es",
     "buildingStatus": "ACTIVE_OPERA_HOUSE",
-    "historicSignificance": "Andalusia’s premier opera house located on the banks of the Guadalquivir in Seville—the legendary setting of over 100 classic operas.",
-    "description": "Inaugurated in 1991 for the Seville Expo ’92, Teatro de la Maestranza stands opposite the iconic Torre del Oro on the banks of the Guadalquivir River. Built behind the neoclassical 1854 artillery barracks facade (Real Maestranza de Artillería), this magnificent 1,800-seat lyric theatre finally gave Seville—the setting for more than 100 of history’s greatest operas, including Mozart’s Don Giovanni and Le nozze di Figaro, Bizet’s Carmen, Rossini’s Il barbiere di Siviglia, and Beethoven’s Fidelio—its own world-class opera house. Today, it hosts full operatic seasons, international co-productions, and the Real Orquesta Sinfónica de Sevilla.",
+    "historicSignificance": "Principal opera house of Andalusia, providing Seville—the setting for operas by Mozart, Rossini, Beethoven, and Bizet—with a dedicated opera stage.",
+    "description": "Inaugurated in 1991 ahead of the 1992 Seville Expo, the Teatro de la Maestranza stands opposite the Torre del Oro on the Guadalquivir River behind the 1854 Neoclassical artillery barracks facade of the Real Maestranza de Artillería. Its 1,800-seat auditorium hosts full opera seasons, international co-productions, and concerts by the Real Orquesta Sinfónica de Sevilla.",
     "historicPremieres": [
-            {
-                  "title": "Inaugural Gala: Plácido Domingo & Victoria de los Ángeles",
-                  "composer": "Mozart, Bizet, Rossini, Verdi",
-                  "premiereYear": 1991,
-                  "type": "INAUGURAL_STAGING",
-                  "details": "Gala opening celebrating Seville’s incomparable status as opera’s favorite dramatic backdrop."
-            }
-      ]
+      {
+        "title": "Inaugural Gala Concert",
+        "composer": "Mozart, Bizet, Rossini, Verdi",
+        "premiereYear": 1991,
+        "type": "INAUGURAL_STAGING",
+        "details": "Inaugural gala concert featuring Plácido Domingo, Alfredo Kraus, Montserrat Caballé, and José Carreras in excerpts from operas set in Seville."
+      }
+    ]
   },
   {
     "id": "real-coliseo-de-carlos-iii-escorial",
@@ -10894,18 +10178,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Jaime Marquet",
     "websiteUrl": "https://comunidad.madrid/actividades/2017/real-coliseo-carlos-iii",
     "buildingStatus": "HISTORIC_MONUMENT",
-    "historicSignificance": "The oldest covered royal court theatre in Spain (1771); designed for the Bourbon Court of King Charles III.",
-    "description": "Commissioned in 1770 by King Charles III of Spain and designed by French architect Jaime Marquet, the Real Coliseo de Carlos III in San Lorenzo de El Escorial opened in 1771 as Spain’s first enclosed, purpose-built royal court playhouse. Built to entertain the Spanish royal family and diplomatic corps during their autumn residencies at the Escorial Monastery, the theatre combines Bourbon neoclassical symmetry with an intimate, horseshoe Italianate interior with painted wooden ceilings. Restored in the 20th century, it is the only surviving 18th-century royal court theatre in Spain, hosting early music, baroque opera, and chamber recitals.",
-    "historicPremieres": [
-            {
-                  "title": "La Briseida",
-                  "composer": "Antonio Rodríguez de Hita",
-                  "premiereYear": 1771,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "ROYAL_COURT",
-                  "details": "Royal court production staged for King Charles III and the royal household."
-            }
-      ]
+    "historicSignificance": "Oldest surviving enclosed 18th-century royal court theatre in Spain, built for the Bourbon court of King Charles III.",
+    "description": "Commissioned in 1770 by King Charles III of Spain and designed by French architect Jaime Marquet, opening in 1771 for royal autumn residencies at the Escorial. The building pairs a neoclassical exterior with a horseshoe interior featuring tiered galleries and painted wooden ceilings, and now hosts early music, Baroque opera, and chamber recitals."
   },
   {
     "id": "grand-theatre-de-geneve",
@@ -10917,23 +10191,23 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 6.1425,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "capacity": "1,488",
+    "capacity": "1,488 seats",
     "inauguratedYear": 1879,
     "architect": "Jacques-Élysée Goss",
     "websiteUrl": "https://gtg.ch/en",
     "buildingStatus": "ACTIVE_OPERA_HOUSE",
-    "historicSignificance": "French-speaking Switzerland’s premier Class-A opera house; fabled 19th-century Beaux-Arts temple of lyric drama.",
-    "description": "Inaugurated in 1879 with Rossini’s Guillaume Tell, the Grand Théâtre de Genève is French-speaking Switzerland’s largest and most prestigious opera house. Facing the Place Neuve with an opulent Beaux-Arts facade inspired by the Palais Garnier, the theatre was rebuilt after a devastating 1951 stage fire and reopened in 1962. Renowned for its world-class resident chorus, the Orchestre de la Suisse Romande in the pit, and daring international stage directors, it has hosted landmark productions and world premieres, including Frank Martin’s Monsieur de Pourceaugnac (1963) and major modern commissions.",
+    "historicSignificance": "Largest opera house in French-speaking Switzerland, hosting modern commissions including Frank Martin's Monsieur de Pourceaugnac.",
+    "description": "Inaugurated in 1879 with Rossini's Guillaume Tell on Place Neuve, featuring a Beaux-Arts facade modeled on the Palais Garnier; the interior was rebuilt and reopened in 1962 after a 1951 fire. Home to a resident chorus and regular collaborations with the Orchestre de la Suisse Romande.",
     "historicPremieres": [
-            {
-                  "title": "Monsieur de Pourceaugnac",
-                  "composer": "Frank Martin",
-                  "premiereYear": 1963,
-                  "type": "WORLD_PREMIERE",
-                  "patronageType": "CIVIC_STATE",
-                  "details": "World premiere of the Swiss master’s comic opera based on Molière."
-            }
-      ]
+      {
+        "title": "Monsieur de Pourceaugnac",
+        "composer": "Frank Martin",
+        "premiereYear": 1963,
+        "type": "WORLD_PREMIERE",
+        "patronageType": "CIVIC_STATE",
+        "details": "World premiere of Frank Martin's comic opera after Molière's comédie-ballet."
+      }
+    ]
   },
   {
     "id": "holland-festival-amsterdam",
@@ -10942,27 +10216,26 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "country": "Netherlands",
     "region": "Europe",
     "latitude": 52.3762,
-    "longitude": 4.9080,
+    "longitude": 4.908,
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "capacity": "2,000",
+    "capacity": "Varies by venue (up to 3,500 at Gashouder)",
     "inauguratedYear": 1947,
     "architect": "Citywide (Muziekgebouw aan ’t IJ, Gashouder, ITA)",
     "websiteUrl": "https://www.hollandfestival.nl/en",
     "buildingStatus": "ACTIVE_OPERA_HOUSE",
-    "historicSignificance": "The Netherlands’ foremost international performing arts festival since 1947; landmark presenter of monumental avant-garde and contemporary opera.",
-    "description": "Founded in 1947, the Holland Festival is the oldest and largest performing arts festival in the Netherlands. Each June, Amsterdam transforms into a world hub for international opera, music theatre, and groundbreaking contemporary productions across landmark venues including the Muziekgebouw aan ’t IJ, the Gashouder, and ITA. The festival has premiered and presented legendary operatic masterworks by Pierre Boulez, Karlheinz Stockhausen (including aus LICHT), and John Adams, serving as the progressive artistic pulse of the Low Countries.",
+    "historicSignificance": "The principal international performing arts festival in the Netherlands since 1947, notable for presenting large-scale avant-garde and contemporary opera.",
+    "description": "Founded in 1947, the Holland Festival is the oldest annual performing arts festival in the Netherlands. Held each June across Amsterdam venues including the Muziekgebouw aan ’t IJ, the Gashouder, and Internationaal Theater Amsterdam, it programs international opera, music theatre, and contemporary stage works by composers such as Pierre Boulez, Karlheinz Stockhausen, and John Adams.",
     "historicPremieres": [
-            {
-                  "title": "aus LICHT (Stockhausen Cycle Staging)",
-                  "composer": "Karlheinz Stockhausen",
-                  "premiereYear": 2019,
-                  "type": "HISTORIC_STAGING",
-                  "patronageType": "FESTIVAL_COMMISSION",
-                  "details": "Monumental 3-day marathon staging of Stockhausen’s operatic epic at the Gashouder."
-            }
-      ]
+      {
+        "title": "aus LICHT (Stockhausen Cycle Staging)",
+        "composer": "Karlheinz Stockhausen",
+        "premiereYear": 2019,
+        "type": "HISTORIC_STAGING",
+        "patronageType": "FESTIVAL_COMMISSION",
+        "details": "Three-day staged presentation of excerpts from Karlheinz Stockhausen's seven-opera cycle LICHT at the Gashouder."
+      }
+    ]
   }
-
 ];

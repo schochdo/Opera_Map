@@ -23,7 +23,7 @@ export const HISTORICAL_ERAS: EraDefinition[] = [
     label: 'All Historical Eras',
     shortLabel: 'All Eras',
     yearRange: 'Antiquity – Present',
-    description: 'All 376 world stages and landmark sites across all epochs',
+    description: 'All 395 world stages and historical sites across all epochs',
   },
   {
     id: 'ANTIQUITY',
@@ -44,28 +44,28 @@ export const HISTORICAL_ERAS: EraDefinition[] = [
     label: '18th Century (Baroque & Enlightenment)',
     shortLabel: '18th Century (1700–1799)',
     yearRange: '1700 – 1799',
-    description: 'Royal court theatres, Bibiena jewel boxes & imperial stages (Versailles, Drottningholm, La Scala, La Fenice)',
+    description: 'Royal court theatres, Bibiena-designed halls, and imperial stages (Versailles, Drottningholm, La Scala, La Fenice)',
   },
   {
     id: '19TH_CENTURY',
     label: '19th Century (Romantic & Golden Age)',
     shortLabel: '19th Century (1800–1899)',
     yearRange: '1800 – 1899',
-    description: 'Grand opera temples & historicist palaces (Palais Garnier, Vienna, Covent Garden, Bolshoi, Central City)',
+    description: 'Nineteenth-century grand opera houses and historicist civic theatres (Palais Garnier, Vienna, Covent Garden, Bolshoi, Central City)',
   },
   {
     id: '20TH_CENTURY',
     label: '20th Century (Modernist & Post-War)',
     shortLabel: '20th Century (1900–1999)',
     yearRange: '1900 – 1999',
-    description: 'Modernist monuments, civic houses & iconic summer sheds (Met Lincoln Center, Sydney, Tanglewood, Ravinia)',
+    description: 'Modernist halls, civic houses, and open-air summer pavilions (Met Lincoln Center, Sydney, Tanglewood, Ravinia)',
   },
   {
     id: '21ST_CENTURY',
     label: '21st Century (Contemporary Landmarks)',
     shortLabel: '21st Century (2000–Present)',
     yearRange: '2000 – Present',
-    description: 'Contemporary marvels, acoustic tents & high-tech halls (Aspen Benedict Tent, Oslo, Guangzhou, Elbphilharmonie)',
+    description: 'Twenty-first-century opera halls, acoustic tents, and contemporary auditoriums (Aspen Benedict Tent, Oslo, Guangzhou, Elbphilharmonie)',
   },
 ];
 
@@ -113,7 +113,7 @@ export const ARCHITECTURAL_STYLES: StyleDefinition[] = [
   {
     id: 'NEOCLASSICAL_BEAUXARTS',
     label: 'Neoclassical & Beaux-Arts Palaces',
-    description: 'Monumental 19th-century proscenium opera palaces & colonnades',
+    description: 'Nineteenth-century proscenium opera houses and colonnaded Beaux-Arts theatres',
   },
   {
     id: 'ART_NOUVEAU_DECO',
@@ -258,9 +258,9 @@ export const MASTER_ARCHITECTS: MasterArchitect[] = [
   {
     id: 'SNOHETTA',
     name: 'Snøhetta',
-    displayName: 'Snøhetta (2)',
-    notableWorks: 'Oslo Opera House, King Fahad Cultural Centre Riyadh',
-    count: 2,
+    displayName: 'Snøhetta (1)',
+    notableWorks: 'Oslo Opera House',
+    count: 1,
   },
   {
     id: 'UTZON',
@@ -272,9 +272,9 @@ export const MASTER_ARCHITECTS: MasterArchitect[] = [
   {
     id: 'WEESE',
     name: 'Harry Weese',
-    displayName: 'Harry Weese (2)',
-    notableWorks: 'Benedict Music Tent Aspen, Marcus Center Milwaukee',
-    count: 2,
+    displayName: 'Harry Weese (1)',
+    notableWorks: 'Marcus Center Milwaukee',
+    count: 1,
   },
 ];
 
@@ -473,7 +473,7 @@ export const PATRONAGE_MODELS: PatronageFilter[] = [
     label: 'Private Benefactors & Patron Societies',
     shortLabel: 'Private Benefactors',
     badgeLabel: '🏰 Private Benefactor / Patron Society',
-    description: 'Funded by visionary philanthropic patrons, patron certificates, or private family trusts (e.g. Bayreuth Festspiele, Glyndebourne)',
+    description: 'Funded by philanthropic patrons, patron certificates, or private family trusts (e.g. Bayreuth Festspiele, Glyndebourne)',
     icon: '🏰',
   },
   {
@@ -489,7 +489,7 @@ export const PATRONAGE_MODELS: PatronageFilter[] = [
     label: 'International Festival Commissions',
     shortLabel: 'Festival Commission',
     badgeLabel: '🌟 International Festival Commission',
-    description: 'Bespoke prestige commissions created specifically for prestigious summer or biennial festivals (e.g. Venice Biennale, Salzburg Festival, Aldeburgh)',
+    description: 'Commissions created specifically for seasonal summer or biennial festivals (e.g. Venice Biennale, Salzburg Festival, Aldeburgh)',
     icon: '🌟',
   },
 ];
