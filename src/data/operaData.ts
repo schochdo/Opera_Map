@@ -354,7 +354,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 2.3316,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://www.operadeparis.fr/en",
+    "websiteUrl": "https://www.operadeparis.fr/en/visits/palais-garnier",
     "description": "Designed by Charles Garnier and opened in 1875 as the principal house of the Paris Opéra. Notable for its polychrome marble Grand Staircase, seven-ton bronze chandelier, and 1964 auditorium ceiling painted by Marc Chagall.",
     "inauguratedYear": 1875,
     "architect": "Charles Garnier",
@@ -416,7 +416,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 2.3698,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://www.operadeparis.fr/en",
+    "websiteUrl": "https://www.operadeparis.fr/en/visits/opera-bastille",
     "description": "Designed by Carlos Ott and inaugurated in 1989 to mark the bicentennial of the French Revolution. Equipped with modular sliding and elevating stage wagons behind a 2,700-seat main auditorium, it functions as the primary large-scale opera house of the Opéra National de Paris.",
     "inauguratedYear": 1989,
     "architect": "Carlos Ott",
@@ -1972,7 +1972,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 14.4233,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://www.narodni-divadlo.cz/en",
+    "websiteUrl": "https://www.narodni-divadlo.cz/en/stages/estates-theatre",
     "description": "Opened in 1783 in Prague's Old Town, the Estates Theatre features a neoclassical turquoise-and-gold horseshoe auditorium. It is the only surviving theatre where Wolfgang Amadeus Mozart conducted premieres of his own operas.",
     "inauguratedYear": 1783,
     "architect": "Anton Haffenecker",
@@ -2371,7 +2371,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "WATG (Wimberly Allison Tong & Goo)",
     "architecturalStyle": "Contemporary Omani Limestone Theatre with Inlaid Teak & Rosewood",
     "capacity": "1,100 seats",
-    "historicSignificance": "First dedicated opera house on the Arabian Peninsula, hosting international touring opera companies and regional music."
+    "historicSignificance": "First dedicated opera house on the Arabian Peninsula, hosting international touring opera companies and regional music.",
+    "websiteUrl": "https://www.rohmuscat.org.om/"
   },
   {
     "id": "theatro-municipal-sao-paulo",
@@ -2581,7 +2582,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 4,
     "venueType": "HISTORIC_GEM",
     "seasonalOnly": false,
-    "websiteUrl": "https://www.artscape.co.za",
     "description": "Inaugurated in 1892 in the Cape Colony, the Port Elizabeth Opera House is the oldest operating theatre in Africa. Designated a South African National Monument, it has staged opera, classical music, and spoken drama since the late nineteenth century.",
     "inauguratedYear": 1892,
     "architect": "George William Smith",
@@ -2696,7 +2696,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "websiteUrl": "https://spoletousa.org",
+    "websiteUrl": "https://spoleto.org/",
     "description": "Founded in 1977 by Pulitzer Prize-winning composer Gian Carlo Menotti as the American counterpart to the Festival dei Due Mondi in Spoleto, Italy. The festival stages rarely performed works and newly commissioned operas in historic and civic theatres across Charleston, including the Gaillard Center (renovated in 2015) and the Dock Street Theatre (originally opened in 1736 and reconstructed in 1937).",
     "inauguratedYear": 1977,
     "architect": "David M. Schwarz (Gaillard 2015) / Historic 1736 Dock Street",
@@ -3182,7 +3182,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
         "details": "Inaugural opera performance on 7 January 1897, staged by an imported Italian opera troupe.",
         "commissionContext": "Financed during the Amazon Rubber Boom; later served as the setting for the heroine's destination in Daniel Catán's Florencia en el Amazonas."
       }
-    ]
+    ],
+    "websiteUrl": "https://cultura.am.gov.br/espacos-culturais/teatros/teatro-amazonas/"
   },
   {
     "id": "teatro-malibran",
@@ -3375,7 +3376,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 14.4139,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://www.narodni-divadlo.cz/en",
+    "websiteUrl": "https://www.narodni-divadlo.cz/en/stages/the-national-theatre",
     "description": "Neo-Renaissance theatre on the Vltava River in Prague, opened in 1881 and rebuilt in 1883 after a fire. Financed largely by public subscription under the motto 'Národ sobě' (A Nation unto Itself).",
     "inauguratedYear": 1881,
     "architect": "Josef Zítek & Josef Schulz",
@@ -3608,7 +3609,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 9.7411,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://staatstheater-hannover.de/en_EN/staatsoper",
+    "websiteUrl": "https://staatstheater-hannover.de/de_DE/staatsoper",
     "description": "Inaugurated in 1852 to designs by Georg Ludwig Friedrich Laves on Georgstraße in Hanover. Serves as the home of the Staatsoper Hannover, presenting standard repertory alongside contemporary productions.",
     "inauguratedYear": 1852,
     "architect": "Georg Ludwig Friedrich Laves",
@@ -4313,7 +4314,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -43.1764,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "http://theatromunicipal.rj.gov.br/",
+    "websiteUrl": "https://theatromunicipal.rj.gov.br/",
     "description": "Opened in 1909 on Cinelândia square in central Rio de Janeiro. Modeled on Charles Garnier's Palais Garnier, the building incorporates gilded balconies, Carrara marble, and French crystal chandeliers.",
     "inauguratedYear": 1909,
     "architect": "Francisco de Oliveira Passos & Albert Guilbert",
@@ -4421,7 +4422,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -64.1873,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "http://cultura.cba.gov.ar/teatrodellibertador/",
+    "websiteUrl": "https://cultura.cba.gov.ar/teatrodellibertador/",
     "description": "Inaugurated in 1891 in Córdoba to Italian Renaissance Revival designs by Francesco Tamburini, who also drew the original plans for Buenos Aires's Teatro Colón. Houses a gilded cast-iron and masonry horseshoe auditorium.",
     "inauguratedYear": 1891,
     "architect": "Francesco Tamburini",
@@ -6237,7 +6238,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 36.2778,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://www.operabase.com/companies/syria/damascus-opera-house-1002334/en",
     "description": "Opened in 2004 on Umayyad Square in Damascus, the complex houses a 1,335-seat main opera auditorium finished with wood and brass acoustic paneling. It serves as Syria's national opera house and multi-hall performing arts center.",
     "inauguratedYear": 2004,
     "architect": "Collaborative Syrian-British architectural group",
@@ -6373,7 +6373,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 74.6078,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://ticket.kg/en",
     "description": "Founded in 1937 and housed since 1955 in a Neoclassical peristyle building facing Oak Park in central Bishkek, the theatre is named after composer Abdylas Maldybaev. It serves as Kyrgyzstan's principal institution for national opera and ballet.",
     "inauguratedYear": 1955,
     "architect": "Pavel Ivanov & A. I. Laburenko",
@@ -6407,7 +6406,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 68.7958,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "http://operabalet.tj",
     "description": "Completed in 1942 on Rudaki Avenue in Dushanbe, the Neoclassical building incorporates Persian column capitals and hand-carved gypsum plasterwork. It serves as Tajikistan's national theatre for opera, ballet, and symphonic music.",
     "inauguratedYear": 1942,
     "architect": "Dmitry Bilibin & V. Golli (Golitsyn)",
@@ -6441,7 +6439,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 49.8458,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://iticket.az/en/venues/azerbaijan-state-academic-opera-and-ballet-theatre",
     "description": "Built in 1910–1911 by architect Nikolai Bayev for the Mailov brothers, this Art Nouveau and Renaissance Revival theatre houses the Azerbaijan State Academic Opera and Ballet company. Its repertory features the foundational Azerbaijani works of Uzeyir Hajibeyov, whose 1908 Leyli and Majnun inaugurated mugham-opera.",
     "inauguratedYear": 1911,
     "architect": "Nikolai Bayev",
@@ -6577,7 +6574,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -82.3592,
     "tier": 1,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://www.operabase.com/companies/cuba/gran-teatro-de-la-habana-alicia-alonso-1002325/en",
     "description": "Originally inaugurated in 1838 as the Teatro Tacón and reconstructed in 1914 by Belgian architect Paul Belau facing the Capitolio in Havana. Hosted touring international singers in the 19th and early 20th centuries, including Adelina Patti, Enrico Caruso, and Luisa Tetrazzini.",
     "inauguratedYear": 1838,
     "architect": "Antonio Mayo (1838) / Paul Belau (1914)",
@@ -6706,7 +6702,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
         "type": "INAUGURAL_STAGING",
         "details": "Inaugural opera performance for the Republic of Panama on 1 October 1908."
       }
-    ]
+    ],
+    "websiteUrl": "https://teatronacional.org/"
   },
   {
     "id": "teatro-teresa-carreno-caracas",
@@ -6732,7 +6729,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
         "type": "WORLD_PREMIERE",
         "details": "Satirical Venezuelan comic opera with libretto based on texts by Aquiles Nazoa."
       }
-    ]
+    ],
+    "websiteUrl": "https://www.teatroteresacarreno.gob.ve/"
   },
   {
     "id": "asmara-theatre-eritrea",
@@ -6787,7 +6785,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -17.4339,
     "tier": 4,
     "venueType": "REGIONAL_HOUSE",
-    "websiteUrl": "https://culture.gouv.sn",
     "description": "Opened in 2011 in Dakar through a Senegalese-Chinese cooperation project, this 1,800-seat multi-purpose national theatre is named after percussionist Doudou Ndiaye Rose. It serves as West Africa's largest theatre, presenting Senegalese and international music, dance, drama, and civic events.",
     "inauguratedYear": 2011,
     "architecturalStyle": "Contemporary Theatre with Sahelian Motifs and Panoramic Glass Atrium",
@@ -7414,7 +7411,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
         "type": "WORLD_PREMIERE",
         "details": "Historical Russian court drama with music and choruses, set to a libretto written by Empress Catherine II."
       }
-    ]
+    ],
+    "websiteUrl": "https://www.hermitagemuseum.org/"
   },
   {
     "id": "yusupov-palace-theatre-st-petersburg",
@@ -7852,7 +7850,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
         "type": "INAUGURAL_STAGING",
         "details": "Inaugural performance establishing the Romanian State Opera of Timișoara."
       }
-    ]
+    ],
+    "websiteUrl": "https://www.ort.ro/"
   },
   {
     "id": "romanian-national-opera-iasi",
@@ -7952,7 +7951,6 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": 41.6669,
     "tier": 2,
     "venueType": "MAJOR_OPERA_HOUSE",
-    "websiteUrl": "https://gobatumi.com/public/en",
     "description": "Serving as the main opera venue of Adjara on Georgia's Black Sea coast, the Batumi State Musical Centre (established 2004) occupies a 1953 Soviet-era building reconstructed and reopened in 2011 by Vakhtang Khmaladze with a classical colonnade and a 1,100-seat auditorium. It stages Georgian national operas alongside international repertoire and summer festivals.",
     "inauguratedYear": 2011,
     "architect": "Vakhtang Khmaladze",
@@ -8688,7 +8686,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Aflalo & Gasperini Arquitetos",
     "architecturalStyle": "Brutalist Concrete Mountain Amphitheater & Sculpture Park",
     "capacity": "814 seats",
-    "historicSignificance": "Centerpiece of the winter festival founded in 1970, bringing together student orchestral fellows and guest conductors for vocal, choral, and symphonic instruction and public concerts."
+    "historicSignificance": "Centerpiece of the winter festival founded in 1970, bringing together student orchestral fellows and guest conductors for vocal, choral, and symphonic instruction and public concerts.",
+    "websiteUrl": "https://www.festivalcamposdojordao.org.br/"
   },
   {
     "id": "teatro-juarez-guanajuato",
@@ -9304,7 +9303,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "architect": "Portuguese Royal Master Masons",
     "architecturalStyle": "Gothic, Manueline, and Moorish Royal Palace Hall",
     "capacity": "160 seats (Sala dos Cisnes)",
-    "historicSignificance": "Venue of Portugal's oldest summer music festival (founded 1957), presenting chamber operas, piano recitals, and vocal programmes across Sintra's historic palaces and estates."
+    "historicSignificance": "Venue of Portugal's oldest summer music festival (founded 1957), presenting chamber operas, piano recitals, and vocal programmes across Sintra's historic palaces and estates.",
+    "websiteUrl": "https://festivaldesintra.pt/"
   },
   {
     "id": "harpa-reykjavik-arts-festival",
@@ -9317,7 +9317,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "tier": 3,
     "venueType": "FESTIVAL",
     "seasonalOnly": true,
-    "websiteUrl": "https://www.harpa.is/en/",
+    "websiteUrl": "https://www.listahatid.is/en",
     "description": "A waterfront concert and conference hall in Reykjavik opened in 2011, enclosed in a geometric glass facade designed by Olafur Eliasson and housing the main Eldborg concert auditorium.",
     "inauguratedYear": 2011,
     "architect": "Henning Larsen Architects & Olafur Eliasson / Artec",
@@ -9681,7 +9681,8 @@ export const OPERA_HOUSES: OperaHouse[] = [
         "details": "Staged in May 1608 for the marriage of Francesco Gonzaga and Margherita of Savoy; only the solo lament 'Lamento d'Arianna' survives in music.",
         "commissionContext": "Commissioned by the Gonzaga court for dynastic wedding festivities and performed in a temporary court theatre before visiting nobility."
       }
-    ]
+    ],
+    "websiteUrl": "https://mantovaducale.cultura.gov.it/"
   },
   {
     "id": "teatro-san-cassiano-venice",
@@ -9815,7 +9816,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "longitude": -0.1317,
     "tier": 5,
     "venueType": "HISTORIC_GEM",
-    "websiteUrl": "https://lwtheatres.co.uk/theatres/his-majestys-theatre/",
+    "websiteUrl": "https://lwtheatres.co.uk/theatres/his-majestys/",
     "description": "Founded in 1705 by Sir John Vanbrugh in the Haymarket as the Queen's (later King's / His Majesty's) Theatre, serving as London's principal venue for Italian opera for over a century. George Frideric Handel directed and premiered numerous operas here, and the present 1897 building stands on the same site.",
     "inauguratedYear": 1705,
     "architect": "Sir John Vanbrugh (1705) / C. J. Phipps (1897)",
@@ -10176,7 +10177,7 @@ export const OPERA_HOUSES: OperaHouse[] = [
     "capacity": "292",
     "inauguratedYear": 1771,
     "architect": "Jaime Marquet",
-    "websiteUrl": "https://comunidad.madrid/actividades/2017/real-coliseo-carlos-iii",
+    "websiteUrl": "https://www.comunidad.madrid/centros/real-coliseo-carlos-iii-san-lorenzo-escorial",
     "buildingStatus": "HISTORIC_MONUMENT",
     "historicSignificance": "Oldest surviving enclosed 18th-century royal court theatre in Spain, built for the Bourbon court of King Charles III.",
     "description": "Commissioned in 1770 by King Charles III of Spain and designed by French architect Jaime Marquet, opening in 1771 for royal autumn residencies at the Escorial. The building pairs a neoclassical exterior with a horseshoe interior featuring tiered galleries and painted wooden ceilings, and now hosts early music, Baroque opera, and chamber recitals."
