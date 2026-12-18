@@ -867,11 +867,21 @@ export const OperaUIOverlay: React.FC = () => {
                     <p className="text-sm md:text-base text-amber-300 font-garamond font-medium mt-0.5">
                       {selectedHouse.city}, {selectedHouse.country}
                     </p>
-                    <div className="mt-2">
+                    <div className="mt-2 flex flex-wrap items-center gap-2">
                       <span className={`inline-flex items-center gap-2 rounded-md px-2.5 py-1 text-xs md:text-sm font-cinzel font-bold tracking-wider border ${getDossierTierBadgeClass(selectedHouse.tier)}`}>
                         <TierPinIcon tier={selectedHouse.tier} size={16} className="shrink-0" />
                         {getTierBadgeText(selectedHouse.tier)}
                       </span>
+                      {selectedHouse.websiteUrl && (
+                        <a
+                          href={selectedHouse.websiteUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-md border border-amber-400 bg-gradient-to-r from-[#8d1720] to-[#b31d2c] px-2.5 py-1 text-xs md:text-sm font-cinzel font-bold tracking-wider text-amber-100 shadow-md hover:from-[#a31a26] hover:to-[#c82233] transition cursor-pointer"
+                        >
+                          Official Website <ExternalLink className="h-3.5 w-3.5 text-amber-200" />
+                        </a>
+                      )}
                     </div>
                   </div>
 
@@ -1114,19 +1124,6 @@ export const OperaUIOverlay: React.FC = () => {
                 )}
               </div>
 
-              {/* Pinned Bottom Website Button (Only displayed when a valid official website exists) */}
-              {selectedHouse.websiteUrl && (
-                <div className="pt-2 border-t border-slate-700 shrink-0">
-                  <a
-                    href={selectedHouse.websiteUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 rounded-lg border border-amber-400 bg-gradient-to-r from-[#8d1720] to-[#b31d2c] py-2.5 md:py-3 text-sm md:text-base font-cinzel font-bold tracking-wider text-amber-100 shadow-md hover:from-[#a31a26] hover:to-[#c82233] transition cursor-pointer"
-                  >
-                    Visit Official Website <ExternalLink className="h-4 w-4 text-amber-200" />
-                  </a>
-                </div>
-              )}
             </div>
           </aside>
         )}
