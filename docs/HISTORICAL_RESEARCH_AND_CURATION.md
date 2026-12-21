@@ -265,14 +265,14 @@ These venues have no active successor theatre built on their geographic footprin
   • Premieres: Mozart (Figaro, Così, Entführung), Gluck (Orfeo ed Euridice)
   • Successor: Burgtheater on the Ringstraße (Drama Theatre, 1888)
   • Map Coordinates: 48.2078° N, 16.3664° E
-  • Web Archive: https://www.burgtheater.at/en/history-burgtheater
+  • Web Archive: https://www.burgtheater.at/en
 
 [Palazzo Ducale di Mantova (Accademia degli Invaghiti), Mantua]
   • Active: 1607 (Intact Renaissance Ducal Palace Monument)
   • Premieres: Monteverdi (L'Orfeo, L'Arianna)
   • Successor: None; preserved as Italian State Museum
   • Map Coordinates: 45.1606° N, 10.7981° E
-  • Web Archive: https://mantovaducale.beniculturali.it/en/
+  • Web Archive: https://mantovaducale.cultura.gov.it/
 
 [Teatro San Cassiano, Venice]
   • Active: 1637–1812 (Demolished 1812 under Napoleonic administration)
@@ -286,7 +286,7 @@ These venues have no active successor theatre built on their geographic footprin
   • Premieres: Verdi (Il trovatore, Un ballo in maschera)
   • Successor: Teatro Costanzi / Teatro dell'Opera di Roma (1880)
   • Map Coordinates: 41.9015° N, 12.4674° E
-  • Web Archive: https://www.operaroma.it/en/theatre/history/
+  • Web Archive: https://www.operaroma.it/en/luoghi/teatro-costanzi/
 ```
 
 ### B. Active Houses with Inherited Lineage (Predecessor Annotations)
