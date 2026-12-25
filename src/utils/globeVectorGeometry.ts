@@ -214,6 +214,30 @@ function refineConformingMesh(
   return curTriangles;
 }
 
+// Whisper-subtle 7-tone architectural mineral washes keyed to Natural Earth MAPCOLOR7 (1..7).
+// Multiplied over the fine alabaster paper texture (#e6e3dc) so neighboring countries separate
+// gracefully like a hand-tinted museum atlas without ever looking loud or saturated.
+const COUNTRY_MINERAL_TINTS: Record<number, THREE.Color> = {
+  1: new THREE.Color('#fcfaf5'), // Warm Alabaster (Czechia, Sweden, Portugal, India)
+  2: new THREE.Color('#f4efe6'), // Ivory Limestone (Germany, Russia)
+  3: new THREE.Color('#dfe8df'), // Pale Mineral Sage (Austria, Poland, Belgium, Argentina)
+  4: new THREE.Color('#dce6ef'), // Cool Mist-Slate (USA, Spain, Netherlands, China)
+  5: new THREE.Color('#f5eedb'), // Soft Pale Champagne (Switzerland, Norway, Brazil)
+  6: new THREE.Color('#efe3e1'), // Florentine Rose-Travertine (Italy, UK, Canada, Mexico)
+  7: new THREE.Color('#e4e5ee'), // Silver Quartz-Linen (France)
+};
+const ANTARCTICA_TINT = new THREE.Color('#f5f7fa');
+const DEFAULT_COUNTRY_TINT = COUNTRY_MINERAL_TINTS[2];
+
+function getCountryTint(feature: any): THREE.Color {
+  const p = feature?.properties;
+  if (p?.ADMIN === 'Antarctica' || p?.NAME === 'Antarctica') {
+    return ANTARCTICA_TINT;
+  }
+  const idx = typeof p?.MAPCOLOR7 === 'number' ? p.MAPCOLOR7 : 0;
+  return COUNTRY_MINERAL_TINTS[idx] || DEFAULT_COUNTRY_TINT;
+}
+
 /**
  * Builds 3D spherical mesh for Antarctica's continental ice sheet and the South Pole.
  * Uses South Polar stereographic projection to avoid equirectangular polar singularities
@@ -222,9 +246,11 @@ function refineConformingMesh(
 function buildAntarcticaPolarCap(
   outerRing: [number, number][],
   radius: number,
+  tint: THREE.Color,
   positions: number[],
   normals: number[],
-  uvs: number[]
+  uvs: number[],
+  colors: number[]
 ) {
   // 1. Extract the continuous 360-degree coastline loop, omitting the artificial GIS slit to the South Pole
   const coast: [number, number][] = [];
@@ -298,6 +324,7 @@ function buildAntarcticaPolarCap(
       const u3 = 0.5 + Math.atan2(n3.x, n3.z) / (2 * Math.PI);
       const v3 = 0.5 + Math.asin(Math.max(-1, Math.min(1, n3.y))) / Math.PI;
       uvs.push(u1, v1, u2, v2, u3, v3);
+      colors.push(tint.r, tint.g, tint.b, tint.r, tint.g, tint.b, tint.r, tint.g, tint.b);
     }
   } catch (err) {
     // Silently skip on error
@@ -305,7 +332,8 @@ function buildAntarcticaPolarCap(
 }
 
 /**
- * Builds 3D spherical continent geometry with clean triangulation and geodetic subdivision.
+ * Builds 3D spherical continent geometry with clean triangulation, geodetic subdivision,
+ * and subtle per-country vertex tinting derived from Natural Earth MAPCOLOR7.
  * Subdividing triangles ensures the 3D mesh tightly conforms to the sphere surface without sagitta clipping.
  */
 export function buildContinentsGeometry(
@@ -316,6 +344,7 @@ export function buildContinentsGeometry(
   const positions: number[] = [];
   const normals: number[] = [];
   const uvs: number[] = [];
+  const colors: number[] = [];
 
   if (!countriesGeojson?.features) {
     return new THREE.BufferGeometry();
@@ -324,6 +353,7 @@ export function buildContinentsGeometry(
   countriesGeojson.features.forEach((feature: any) => {
     const geom = feature.geometry;
     if (!geom) return;
+    const tint = getCountryTint(feature);
 
     const polyList =
       geom.type === 'Polygon'
@@ -342,7 +372,7 @@ export function buildContinentsGeometry(
           feature.properties?.NAME === 'Antarctica') &&
         outerRing.some((pt: any) => pt[1] < -85)
       ) {
-        buildAntarcticaPolarCap(outerRing, radius, positions, normals, uvs);
+        buildAntarcticaPolarCap(outerRing, radius, tint, positions, normals, uvs, colors);
         return;
       }
 
@@ -406,6 +436,7 @@ export function buildContinentsGeometry(
           const u3 = 0.5 + Math.atan2(n3.x, n3.z) / (2 * Math.PI);
           const v3 = 0.5 + Math.asin(Math.max(-1, Math.min(1, n3.y))) / Math.PI;
           uvs.push(u1, v1, u2, v2, u3, v3);
+          colors.push(tint.r, tint.g, tint.b, tint.r, tint.g, tint.b, tint.r, tint.g, tint.b);
         }
       } catch (err) {
         // Silently skip malformed polygon geometries
@@ -417,6 +448,7 @@ export function buildContinentsGeometry(
   geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
   geometry.setAttribute('normal', new THREE.Float32BufferAttribute(normals, 3));
   geometry.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+  geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
   return geometry;
 }
 

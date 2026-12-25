@@ -89,3 +89,38 @@ export function computeDispersedPositions(
 
   return positionMap;
 }
+
+export const OVERVIEW_DISPERSION = {
+  minDistance: 0.024,
+  maxDisplacement: 0.016,
+} as const;
+
+export const CLOSEUP_DISPERSION = {
+  minDistance: 0.0072,
+  maxDisplacement: 0.0055,
+} as const;
+
+/**
+ * Computes a smooth [0, 1] convergence factor from camera distance to globe center.
+ * 0 = global/overview zoom (dist >= 5.3, full overview dispersion for readability)
+ * 1 = close-up zoom (dist <= 3.65, pins converge toward true geographic coordinates while keeping same-city venues clickable)
+ */
+export function getPinConvergenceFactor(cameraDistance: number): number {
+  const t = THREE.MathUtils.clamp((5.3 - cameraDistance) / (5.3 - 3.65), 0, 1);
+  // Smoothstep easing for gradual, drift-free transition
+  return t * t * (3 - 2 * t);
+}
+
+/**
+ * Interpolates between overview and close-up surface vectors while keeping the result locked to the sphere surface.
+ */
+export function interpolateSpherePosition(
+  overview: THREE.Vector3,
+  closeup: THREE.Vector3,
+  t: number,
+  surfaceRadius: number,
+  out: THREE.Vector3
+): THREE.Vector3 {
+  out.lerpVectors(overview, closeup, t).normalize().multiplyScalar(surfaceRadius);
+  return out;
+}

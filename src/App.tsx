@@ -3,7 +3,8 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls, Stars } from '@react-three/drei';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import * as THREE from 'three';
-import { Globe } from './components/Globe';
+import { GLOBE_RADIUS, Globe } from './components/Globe';
+import { CartographicLabelsRenderer } from './components/CartographicLabels';
 import { OperaUIOverlay } from './components/OperaUIOverlay';
 import { useOperaStore } from './store/useOperaStore';
 import { latLongToVector3 } from './components/GlobeLandmark';
@@ -69,9 +70,9 @@ const CameraRig: React.FC<{ controlsRef: React.RefObject<OrbitControlsImpl> }> =
       controlsRef.current.target.set(0, 0, 0);
 
       const dist = camera.position.length();
-      // Near surface (dist ~4.5): factor is ~0.2, rotating slow and steady
-      // Far surface (dist ~8.5): factor is ~0.9
-      const factor = THREE.MathUtils.clamp((dist - 3.2) / 5.5, 0.18, 1.0);
+      // Near surface (dist ~3.45–4.5): gentle controlled rotation speed
+      // Far surface (dist ~8.5): full orbit speed
+      const factor = THREE.MathUtils.clamp((dist - 3.2) / 5.5, 0.09, 1.0);
       controlsRef.current.rotateSpeed = 0.38 * factor;
     }
 
@@ -92,8 +93,8 @@ const CameraRig: React.FC<{ controlsRef: React.RefObject<OrbitControlsImpl> }> =
       const currDir = currPos.clone().normalize();
 
       const angle = currDir.angleTo(targetDir);
-      // Maintain comfortable close inspection viewing zoom between 4.7 and 5.6
-      const targetDist = THREE.MathUtils.clamp(currDist, 4.7, 5.6);
+      // Maintain comfortable close inspection viewing zoom between 4.2 and 5.1
+      const targetDist = THREE.MathUtils.clamp(currDist, 4.2, 5.1);
       const distDiff = Math.abs(currDist - targetDist);
 
       if (angle < 0.003 && distDiff < 0.02) {
@@ -124,14 +125,16 @@ const CameraRig: React.FC<{ controlsRef: React.RefObject<OrbitControlsImpl> }> =
   return (
     <directionalLight
       ref={headlightRef}
-      intensity={0.75}
-      color="#f7ebd2"
+      intensity={0.95}
+      color="#f8f9fc"
     />
   );
 };
 
 export const App: React.FC = () => {
   const controlsRef = useRef<OrbitControlsImpl>(null);
+  const labelCanvasRef = useRef<HTMLCanvasElement>(null);
+  const livePinPositionsRef = useRef<Map<string, THREE.Vector3>>(new Map());
   const stopCameraAnimation = useOperaStore((state) => state.stopCameraAnimation);
   const stopAutoRotate = useOperaStore((state) => state.stopAutoRotate);
   const isAutoRotating = useOperaStore((state) => state.isAutoRotating);
@@ -172,7 +175,7 @@ export const App: React.FC = () => {
             antialias: true,
             alpha: true,
             toneMapping: THREE.ACESFilmicToneMapping,
-            toneMappingExposure: 0.9,
+            toneMappingExposure: 0.96,
           }}
           onPointerMissed={() => {
             setSelectedHouse(null);
@@ -181,37 +184,37 @@ export const App: React.FC = () => {
           {/* Subtle distant starlight in deep space */}
           <Stars radius={55} depth={45} count={1400} factor={2.5} saturation={0} fade speed={0.4} />
 
-          {/* BALANCED CARTOGRAPHIC STUDIO LIGHTING RIG — Warm key with gentle cool fill */}
-          <ambientLight intensity={0.6} color="#e8eef6" />
+          {/* GALLERY-NEUTRAL CARTOGRAPHIC LIGHTING RIG — Matte alabaster clarity without white glare or warm brown cast */}
+          <ambientLight intensity={0.7} color="#eef2f8" />
 
-          {/* Warm Top Key Light (Illuminates northern hemisphere with gentle dimensionality) */}
+          {/* Neutral Top Key Light */}
           <directionalLight
             position={[0, 16, 4]}
             intensity={0.45}
-            color="#f5e6c8"
+            color="#fffdf9"
           />
 
-          {/* Cool Bottom Fill Light (Illuminates southern hemisphere) */}
+          {/* Subtle Cool Bottom Fill Light */}
           <directionalLight
             position={[0, -16, 4]}
             intensity={0.35}
-            color="#b8cce0"
+            color="#c8d8ec"
           />
 
           {/* Balanced East/West Cross-Lights (Soft edge illumination when spinning) */}
           <directionalLight
             position={[16, 0, -6]}
-            intensity={0.3}
-            color="#d8e4f0"
+            intensity={0.35}
+            color="#e4ecf6"
           />
           <directionalLight
             position={[-16, 0, -6]}
-            intensity={0.3}
-            color="#d8e4f0"
+            intensity={0.35}
+            color="#e4ecf6"
           />
 
           {/* 3D Globe */}
-          <Globe />
+          <Globe livePinPositionsRef={livePinPositionsRef} />
 
           {/* Orbit Controls (Smooth inertia, distance-scaled speed) */}
           <OrbitControls
@@ -219,7 +222,7 @@ export const App: React.FC = () => {
             enablePan={false}
             enableDamping={true}
             dampingFactor={0.06}
-            minDistance={3.8}
+            minDistance={3.45}
             maxDistance={12}
             rotateSpeed={0.42}
             zoomSpeed={0.55}
@@ -232,7 +235,20 @@ export const App: React.FC = () => {
           />
 
           <CameraRig controlsRef={controlsRef} />
+
+          {/* Frame-locked HiDPI Cartographic Typography Layer */}
+          <CartographicLabelsRenderer
+            canvasRef={labelCanvasRef}
+            livePinPositionsRef={livePinPositionsRef}
+            globeRadius={GLOBE_RADIUS}
+          />
         </Canvas>
+
+        {/* Crisp Retina 2D Cartographic Labels Overlay (Oceans, Countries, US/CA States, Cities) */}
+        <canvas
+          ref={labelCanvasRef}
+          className="pointer-events-none absolute inset-0 z-[1] h-full w-full"
+        />
       </div>
 
       {/* THEATRICAL UI OVERLAY */}

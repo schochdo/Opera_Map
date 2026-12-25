@@ -1,17 +1,31 @@
 import React, { useRef, useMemo, useState, useEffect } from 'react';
-import type { ThreeEvent } from '@react-three/fiber';
+import { useFrame, type ThreeEvent } from '@react-three/fiber';
 import * as THREE from 'three';
 import { useOperaStore } from '../store/useOperaStore';
 import { GlobeLandmark } from './GlobeLandmark';
 import { GlobeContinents } from './GlobeContinents';
 import { CountryBorders } from './CountryBorders';
 import { createGlobeTexture } from '../utils/globeTexture';
-import { computeDispersedPositions } from '../utils/globeCoordinates';
+import {
+  CLOSEUP_DISPERSION,
+  OVERVIEW_DISPERSION,
+  computeDispersedPositions,
+  getPinConvergenceFactor,
+  interpolateSpherePosition,
+} from '../utils/globeCoordinates';
 
-const GLOBE_RADIUS = 3.2;
+export const GLOBE_RADIUS = 3.2;
+const PIN_SURFACE_RADIUS = GLOBE_RADIUS + 0.005;
 
-export const Globe: React.FC = () => {
+interface GlobeProps {
+  livePinPositionsRef?: React.MutableRefObject<Map<string, THREE.Vector3>>;
+}
+
+export const Globe: React.FC<GlobeProps> = ({ livePinPositionsRef }) => {
   const globeGroupRef = useRef<THREE.Group>(null);
+  const internalLiveRef = useRef<Map<string, THREE.Vector3>>(new Map());
+  const activeLiveRef = livePinPositionsRef || internalLiveRef;
+  const lastConvergenceRef = useRef(-1);
   const isLandLoaded = useOperaStore((state) => state.isLandLoaded);
   const selectedTiers = useOperaStore((state) => state.selectedTiers);
   const selectedEra = useOperaStore((state) => state.selectedEra);
@@ -59,9 +73,10 @@ export const Globe: React.FC = () => {
     if (e.point && filteredHouses.length > 0) {
       let closestHouseId: string | null = null;
       let minDistance = Infinity;
+      const liveMap = activeLiveRef.current;
 
       for (const house of filteredHouses) {
-        const pos = landmarkPositions.get(house.id);
+        const pos = liveMap.get(house.id);
         if (!pos) continue;
         const d = e.point.distanceTo(pos);
         if (d < minDistance) {
@@ -70,8 +85,10 @@ export const Globe: React.FC = () => {
         }
       }
 
-      // Forgiving radius: ~0.048 in 3D units (~15 pixels in screen space)
-      if (closestHouseId && minDistance < 0.048) {
+      // Scale forgiving click radius smoothly with zoom convergence so close-up clusters stay exact
+      const t = Math.max(0, lastConvergenceRef.current);
+      const clickThreshold = THREE.MathUtils.lerp(0.048, 0.015, t);
+      if (closestHouseId && minDistance < clickThreshold) {
         setSelectedHouse(closestHouseId);
         return;
       }
@@ -84,9 +101,10 @@ export const Globe: React.FC = () => {
     if (e.point && filteredHouses.length > 0) {
       let closestHouseId: string | null = null;
       let minDistance = Infinity;
+      const liveMap = activeLiveRef.current;
 
       for (const house of filteredHouses) {
-        const pos = landmarkPositions.get(house.id);
+        const pos = liveMap.get(house.id);
         if (!pos) continue;
         const d = e.point.distanceTo(pos);
         if (d < minDistance) {
@@ -95,7 +113,9 @@ export const Globe: React.FC = () => {
         }
       }
 
-      if (closestHouseId && minDistance < 0.042) {
+      const t = Math.max(0, lastConvergenceRef.current);
+      const hoverThreshold = THREE.MathUtils.lerp(0.042, 0.013, t);
+      if (closestHouseId && minDistance < hoverThreshold) {
         if (hoveredHouseId !== closestHouseId) {
           setHoveredHouse(closestHouseId);
         }
@@ -110,10 +130,45 @@ export const Globe: React.FC = () => {
     document.body.style.cursor = 'auto';
   };
 
-  // Compute stable, accurate 3D positions with comfortable clearance (strictly on land at actual location, static and never jumping)
-  const landmarkPositions = useMemo(() => {
-    return computeDispersedPositions(houses, GLOBE_RADIUS, 0.024, 0.016);
-  }, [houses]);
+  // Compute overview and close-up dispersed 3D positions once:
+  // As the user zooms in, pins smoothly converge toward their actual geographic positions while
+  // preserving just enough clearance so same-city venues remain individually clickable.
+  const { overviewPositions, closeupPositions, livePositions } = useMemo(() => {
+    const overview = computeDispersedPositions(
+      houses,
+      GLOBE_RADIUS,
+      OVERVIEW_DISPERSION.minDistance,
+      OVERVIEW_DISPERSION.maxDisplacement
+    );
+    const closeup = computeDispersedPositions(
+      houses,
+      GLOBE_RADIUS,
+      CLOSEUP_DISPERSION.minDistance,
+      CLOSEUP_DISPERSION.maxDisplacement
+    );
+    const live = new Map<string, THREE.Vector3>();
+    overview.forEach((pos, id) => {
+      live.set(id, pos.clone());
+    });
+    activeLiveRef.current = live;
+    lastConvergenceRef.current = -1;
+    return { overviewPositions: overview, closeupPositions: closeup, livePositions: live };
+  }, [houses, activeLiveRef]);
+
+  // Smoothly interpolate live pin vectors in place when zoom distance changes
+  useFrame(({ camera }) => {
+    const t = getPinConvergenceFactor(camera.position.length());
+    if (Math.abs(t - lastConvergenceRef.current) < 0.0005) return;
+    lastConvergenceRef.current = t;
+
+    livePositions.forEach((liveVec, id) => {
+      const ov = overviewPositions.get(id);
+      const cu = closeupPositions.get(id);
+      if (ov && cu) {
+        interpolateSpherePosition(ov, cu, t, PIN_SURFACE_RADIUS, liveVec);
+      }
+    });
+  });
 
   // Create globe texture with continents and cartographic boundaries
   const globeTexture = useMemo(() => {
@@ -187,7 +242,7 @@ export const Globe: React.FC = () => {
             key={house.id}
             house={house}
             globeRadius={GLOBE_RADIUS}
-            positionOverride={landmarkPositions.get(house.id)}
+            livePosition={livePositions.get(house.id)}
           />
         ))}
     </group>

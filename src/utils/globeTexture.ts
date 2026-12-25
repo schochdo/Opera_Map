@@ -1,9 +1,9 @@
 import * as THREE from 'three';
 
 /**
- * Generates the nautical sapphire ocean texture with gold cartographic orientation
- * lines and classical typography labels for global oceans.
- * Continents and lakes are rendered as crisp 3D vector geometry meshes.
+ * Generates the smooth latitude-graded sapphire ocean texture.
+ * Continents, lakes, borders, and crisp HiDPI ocean/country/city labels are
+ * rendered separately as vector/screen-space layers so text stays razor-sharp at every zoom level.
  */
 export function createGlobeTexture(onLoaded?: () => void): THREE.CanvasTexture {
   const width = 4096;
@@ -17,53 +17,19 @@ export function createGlobeTexture(onLoaded?: () => void): THREE.CanvasTexture {
     return new THREE.CanvasTexture(canvas);
   }
 
-  // Convert lat/lng to canvas pixel coordinates
-  const toXY = (lat: number, lng: number) => {
-    const x = ((lng + 180) / 360) * width;
-    const y = ((90 - lat) / 180) * height;
-    return { x, y };
-  };
-
-  const drawBaseTexture = (countryGeojson?: any) => {
-    // 1. DEEP SLATE-SAPPHIRE OCEAN (Smooth latitude-based gradient from pole to equator)
-    // Using a vertical linear gradient guarantees identical polar color along the entire top/bottom edge,
-    // completely eliminating sphere texture pole pinch artifacts.
-    const oceanGrad = ctx.createLinearGradient(0, 0, 0, height);
-    oceanGrad.addColorStop(0, '#112236'); // Deep polar midnight navy at North Pole (y = 0)
-    oceanGrad.addColorStop(0.24, '#182e47'); // High-latitude boreal slate
-    oceanGrad.addColorStop(0.38, '#1e3752'); // Muted temperate sapphire
-    oceanGrad.addColorStop(0.5, '#264566'); // Refined slate-blue at Equator (y = height / 2)
-    oceanGrad.addColorStop(0.62, '#1e3752'); // Muted temperate sapphire
-    oceanGrad.addColorStop(0.76, '#182e47'); // High-latitude southern slate
-    oceanGrad.addColorStop(1, '#112236'); // Deep polar midnight navy at South Pole (y = height)
-    ctx.fillStyle = oceanGrad;
-    ctx.fillRect(0, 0, width, height);
-
-    // 2. STATELY CLASSICAL OCEAN LABELS (Wide open ocean basins with complete clearance from all land & pins)
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.font = '600 24px "Cinzel", "Lora", Georgia, serif';
-    ctx.fillStyle = 'rgba(215, 228, 244, 0.58)';
-
-    const oceans = [
-      { text: 'Atlantic Ocean', lat: 20, lng: -40 },
-      { text: 'Pacific Ocean', lat: 26, lng: -172 },
-      { text: 'Indian Ocean', lat: -20, lng: 75 },
-    ];
-
-    oceans.forEach((oc) => {
-      const pos = toXY(oc.lat, oc.lng);
-      ctx.fillText(oc.text, pos.x, pos.y);
-      // Seamlessly wrap text across the 180° antimeridian texture seam
-      if (pos.x < 300) {
-        ctx.fillText(oc.text, pos.x + width, pos.y);
-      } else if (pos.x > width - 300) {
-        ctx.fillText(oc.text, pos.x - width, pos.y);
-      }
-    });
-  };
-
-  drawBaseTexture();
+  // DEEP SLATE-SAPPHIRE OCEAN (Smooth latitude-based gradient from pole to equator)
+  // Using a vertical linear gradient guarantees identical polar color along the entire top/bottom edge,
+  // completely eliminating sphere texture pole pinch artifacts.
+  const oceanGrad = ctx.createLinearGradient(0, 0, 0, height);
+  oceanGrad.addColorStop(0, '#13263d'); // Deep polar midnight navy at North Pole (y = 0)
+  oceanGrad.addColorStop(0.24, '#19314c'); // High-latitude boreal slate
+  oceanGrad.addColorStop(0.38, '#1f3b5b'); // Refined temperate sapphire
+  oceanGrad.addColorStop(0.5, '#274970'); // Luminous slate-sapphire at Equator (y = height / 2)
+  oceanGrad.addColorStop(0.62, '#1f3b5b'); // Refined temperate sapphire
+  oceanGrad.addColorStop(0.76, '#19314c'); // High-latitude southern slate
+  oceanGrad.addColorStop(1, '#13263d'); // Deep polar midnight navy at South Pole (y = height)
+  ctx.fillStyle = oceanGrad;
+  ctx.fillRect(0, 0, width, height);
 
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;

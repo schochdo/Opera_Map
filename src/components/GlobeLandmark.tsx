@@ -95,15 +95,23 @@ interface LandmarkProps {
   house: OperaHouse;
   globeRadius: number;
   positionOverride?: THREE.Vector3;
+  livePosition?: THREE.Vector3;
 }
+
+const UP_Y = new THREE.Vector3(0, 1, 0);
+const UP_Z = new THREE.Vector3(0, 0, 1);
 
 export const GlobeLandmark: React.FC<LandmarkProps> = ({
   house,
   globeRadius,
   positionOverride,
+  livePosition,
 }) => {
   const groupRef = useRef<THREE.Group>(null);
   const pinGroupRef = useRef<THREE.Group>(null);
+  const shadowRef = useRef<THREE.Mesh>(null);
+  const scratchNormalRef = useRef(new THREE.Vector3());
+  const lastPosRef = useRef(new THREE.Vector3(NaN, NaN, NaN));
   const selectedHouseId = useOperaStore((state) => state.selectedHouseId);
   const hoveredHouseId = useOperaStore((state) => state.hoveredHouseId);
   const setSelectedHouse = useOperaStore((state) => state.setSelectedHouse);
@@ -117,23 +125,47 @@ export const GlobeLandmark: React.FC<LandmarkProps> = ({
   );
 
   const basePosition = useMemo(() => {
+    if (livePosition) return livePosition;
     if (positionOverride) return positionOverride;
     return latLongToVector3(house.latitude, house.longitude, globeRadius + 0.005);
-  }, [house.latitude, house.longitude, globeRadius, positionOverride]);
+  }, [house.latitude, house.longitude, globeRadius, positionOverride, livePosition]);
 
   const { shadowQuaternion, normal, pinQuaternion } = useMemo(() => {
     const norm = basePosition.clone().normalize();
-    const shadowQ = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 0, 1), norm);
-    const pinQ = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), norm);
+    const shadowQ = new THREE.Quaternion().setFromUnitVectors(UP_Z, norm);
+    const pinQ = new THREE.Quaternion().setFromUnitVectors(UP_Y, norm);
     return { shadowQuaternion: shadowQ, normal: norm, pinQuaternion: pinQ };
   }, [basePosition]);
 
-  // Dynamic camera distance-scaled sizing and smooth in-place hover feedback (zero heap allocation)
+  // Dynamic camera distance-scaled sizing and smooth zoom-adaptive position convergence (zero heap allocation)
   useFrame(({ camera, clock }) => {
     if (!groupRef.current) return;
 
-    const dist = camera.position.distanceTo(basePosition);
-    const zoomFactor = THREE.MathUtils.clamp(0.42 + dist * 0.18, 0.88, 2.25);
+    const pos = livePosition || basePosition;
+    if (
+      lastPosRef.current.x !== pos.x ||
+      lastPosRef.current.y !== pos.y ||
+      lastPosRef.current.z !== pos.z
+    ) {
+      groupRef.current.position.copy(pos);
+      lastPosRef.current.copy(pos);
+
+      const norm = scratchNormalRef.current.copy(pos).normalize();
+      if (pinGroupRef.current) {
+        pinGroupRef.current.quaternion.setFromUnitVectors(UP_Y, norm);
+      }
+      if (shadowRef.current) {
+        shadowRef.current.position.copy(norm).multiplyScalar(0.001);
+        shadowRef.current.quaternion.setFromUnitVectors(UP_Z, norm);
+      }
+    }
+
+    const dist = camera.position.distanceTo(pos);
+    // Smoothly shrink pins below dist 2.55 so close-up city clusters stay sleek and individually clickable
+    const zoomFactor =
+      dist < 2.55
+        ? THREE.MathUtils.clamp(0.22 + dist * 0.259, 0.27, 0.88)
+        : THREE.MathUtils.clamp(0.42 + dist * 0.18, 0.88, 2.25);
 
     if (isSelected) {
       const pulse = 1.25 + Math.sin(clock.getElapsedTime() * 4) * 0.08;
@@ -210,7 +242,7 @@ export const GlobeLandmark: React.FC<LandmarkProps> = ({
       }}
     >
       {/* 1. Grounded needle puncture point on globe surface (zero rings, clean pinpoint) */}
-      <mesh position={normal.clone().multiplyScalar(0.001)} quaternion={shadowQuaternion}>
+      <mesh ref={shadowRef} position={normal.clone().multiplyScalar(0.001)} quaternion={shadowQuaternion}>
         <circleGeometry args={[needleR * 1.2, 10]} />
         <meshBasicMaterial color="#020408" transparent opacity={0.4} depthWrite={false} />
       </mesh>
@@ -281,7 +313,7 @@ export const GlobeLandmark: React.FC<LandmarkProps> = ({
         {isHovered && (
           <Html
             center
-            zIndexRange={[100, 0]}
+            zIndexRange={[100, 10]}
             position={[0, tipY + headRadius + 0.024, 0]}
             style={{ pointerEvents: 'none' }}
           >

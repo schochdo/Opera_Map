@@ -24,8 +24,8 @@ export function createPapierMacheTextures(): {
   bumpCanvas.height = size;
   const bumpCtx = bumpCanvas.getContext('2d')!;
 
-  // 1. BASE WARM ARCHIVAL PARCHMENT TONE (#d6cab6)
-  colorCtx.fillStyle = '#d6cab6';
+  // 1. BASE FINE ALABASTER PAPER TONE (#e6e3dc — neutral architectural base for subtle per-country mineral tints)
+  colorCtx.fillStyle = '#e6e3dc';
   colorCtx.fillRect(0, 0, size, size);
 
   bumpCtx.fillStyle = '#808080'; // 50% neutral gray baseline
@@ -53,11 +53,11 @@ export function createPapierMacheTextures(): {
       // Color mottling
       const grad = colorCtx.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, rad);
       if (isDark) {
-        grad.addColorStop(0, `rgba(170, 152, 126, ${alpha})`);
-        grad.addColorStop(1, 'rgba(170, 152, 126, 0)');
+        grad.addColorStop(0, `rgba(212, 209, 201, ${alpha})`);
+        grad.addColorStop(1, 'rgba(212, 209, 201, 0)');
       } else {
-        grad.addColorStop(0, `rgba(232, 222, 204, ${alpha * 1.15})`);
-        grad.addColorStop(1, 'rgba(232, 222, 204, 0)');
+        grad.addColorStop(0, `rgba(244, 242, 237, ${alpha * 1.15})`);
+        grad.addColorStop(1, 'rgba(244, 242, 237, 0)');
       }
       colorCtx.fillStyle = grad;
       colorCtx.beginPath();
