@@ -399,7 +399,7 @@ export const OperaUIOverlay: React.FC = () => {
       {/* 1. TOP HEADER: FLUSH ACROSS TOP, LEFT, AND RIGHT EDGES        */}
       {/* ------------------------------------------------------------- */}
       <header
-        className="pointer-events-auto flex items-center justify-between gap-2 border-b border-amber-500/50 px-3.5 sm:px-6 py-2 sm:py-2.5 shadow-2xl backdrop-blur-md shrink-0 w-full z-30"
+        className="pointer-events-auto flex items-center justify-between gap-2 border-b border-amber-500/50 px-3.5 sm:px-6 py-2 sm:py-2.5 shadow-2xl shrink-0 w-full z-30"
         style={{
           ...panelBg,
           paddingTop: 'max(0.5rem, env(safe-area-inset-top, 0px))',
