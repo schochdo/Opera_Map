@@ -124,8 +124,8 @@ const CameraRig: React.FC<{ controlsRef: React.RefObject<OrbitControlsImpl> }> =
   return (
     <directionalLight
       ref={headlightRef}
-      intensity={1.8}
-      color="#fffdf8"
+      intensity={0.75}
+      color="#f7ebd2"
     />
   );
 };
@@ -168,7 +168,12 @@ export const App: React.FC = () => {
       <div className="absolute inset-0 z-0">
         <Canvas
           camera={{ position: [4.54, 5.20, -1.13], fov: 42 }}
-          gl={{ antialias: true, alpha: true }}
+          gl={{
+            antialias: true,
+            alpha: true,
+            toneMapping: THREE.ACESFilmicToneMapping,
+            toneMappingExposure: 0.9,
+          }}
           onPointerMissed={() => {
             setSelectedHouse(null);
           }}
@@ -176,33 +181,33 @@ export const App: React.FC = () => {
           {/* Subtle distant starlight in deep space */}
           <Stars radius={55} depth={45} count={1400} factor={2.5} saturation={0} fade speed={0.4} />
 
-          {/* RADIANT CARTOGRAPHIC STUDIO LIGHTING RIG — Crisp, Radiant, 100% Even Day Lighting */}
-          <ambientLight intensity={1.6} color="#ffffff" />
+          {/* BALANCED CARTOGRAPHIC STUDIO LIGHTING RIG — Warm key with gentle cool fill */}
+          <ambientLight intensity={0.6} color="#e8eef6" />
 
-          {/* Balanced Top Light (Illuminates northern hemisphere) */}
+          {/* Warm Top Key Light (Illuminates northern hemisphere with gentle dimensionality) */}
           <directionalLight
             position={[0, 16, 4]}
-            intensity={0.9}
-            color="#fffcf5"
+            intensity={0.45}
+            color="#f5e6c8"
           />
 
-          {/* Balanced Bottom Fill Light (Illuminates southern hemisphere) */}
+          {/* Cool Bottom Fill Light (Illuminates southern hemisphere) */}
           <directionalLight
             position={[0, -16, 4]}
-            intensity={0.8}
-            color="#fef8eb"
+            intensity={0.35}
+            color="#b8cce0"
           />
 
-          {/* Balanced East/West Cross-Lights (Eliminates edge shading when spinning) */}
+          {/* Balanced East/West Cross-Lights (Soft edge illumination when spinning) */}
           <directionalLight
             position={[16, 0, -6]}
-            intensity={0.7}
-            color="#ffffff"
+            intensity={0.3}
+            color="#d8e4f0"
           />
           <directionalLight
             position={[-16, 0, -6]}
-            intensity={0.7}
-            color="#ffffff"
+            intensity={0.3}
+            color="#d8e4f0"
           />
 
           {/* 3D Globe */}

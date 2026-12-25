@@ -60,8 +60,8 @@ export const GlobeContinents: React.FC<GlobeContinentsProps> = ({ globeRadius })
             map={paperTexture}
             bumpMap={paperBumpMap}
             bumpScale={0.016}
-            color="#f5eee2"
-            roughness={0.92}
+            color="#dfd4c2"
+            roughness={0.94}
             metalness={0.01}
             side={THREE.DoubleSide}
           />
@@ -72,7 +72,7 @@ export const GlobeContinents: React.FC<GlobeContinentsProps> = ({ globeRadius })
       {lakesGeo && (
         <mesh geometry={lakesGeo}>
           <meshStandardMaterial
-            color="#2c4d6e"
+            color="#1e3752"
             roughness={0.65}
             metalness={0.02}
             side={THREE.DoubleSide}

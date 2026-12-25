@@ -24,8 +24,8 @@ export function createPapierMacheTextures(): {
   bumpCanvas.height = size;
   const bumpCtx = bumpCanvas.getContext('2d')!;
 
-  // 1. BASE LIGHT TAN PAPER TONE (#f5eee2)
-  colorCtx.fillStyle = '#f5eee2';
+  // 1. BASE WARM ARCHIVAL PARCHMENT TONE (#d6cab6)
+  colorCtx.fillStyle = '#d6cab6';
   colorCtx.fillRect(0, 0, size, size);
 
   bumpCtx.fillStyle = '#808080'; // 50% neutral gray baseline
@@ -53,11 +53,11 @@ export function createPapierMacheTextures(): {
       // Color mottling
       const grad = colorCtx.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, rad);
       if (isDark) {
-        grad.addColorStop(0, `rgba(215, 198, 172, ${alpha})`);
-        grad.addColorStop(1, 'rgba(215, 198, 172, 0)');
+        grad.addColorStop(0, `rgba(170, 152, 126, ${alpha})`);
+        grad.addColorStop(1, 'rgba(170, 152, 126, 0)');
       } else {
-        grad.addColorStop(0, `rgba(255, 255, 252, ${alpha * 1.25})`);
-        grad.addColorStop(1, 'rgba(255, 255, 252, 0)');
+        grad.addColorStop(0, `rgba(232, 222, 204, ${alpha * 1.15})`);
+        grad.addColorStop(1, 'rgba(232, 222, 204, 0)');
       }
       colorCtx.fillStyle = grad;
       colorCtx.beginPath();
